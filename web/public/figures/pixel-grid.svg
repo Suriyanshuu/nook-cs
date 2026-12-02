@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 284">
+  <title>A small picture: a grid of 4 pixels across and 3 pixels down</title>
+  <text class="dg-text" x="196" y="22" text-anchor="middle" font-weight="700">4 pixels across</text>
+  <g class="dg-text" text-anchor="middle">
+    <text x="100" y="52">1</text><text x="164" y="52">2</text><text x="228" y="52">3</text><text x="292" y="52">4</text>
+    <text x="48" y="91">1</text><text x="48" y="147">2</text><text x="48" y="203">3</text>
+  </g>
+  <rect class="dg-box" x="70" y="60" width="60" height="50" rx="4"/><rect class="dg-on" x="134" y="60" width="60" height="50" rx="4"/><rect class="dg-box" x="198" y="60" width="60" height="50" rx="4"/><rect class="dg-on" x="262" y="60" width="60" height="50" rx="4"/>
+  <rect class="dg-on" x="70" y="116" width="60" height="50" rx="4"/><rect class="dg-box" x="134" y="116" width="60" height="50" rx="4"/><rect class="dg-on" x="198" y="116" width="60" height="50" rx="4"/><rect class="dg-box" x="262" y="116" width="60" height="50" rx="4"/>
+  <rect class="dg-box" x="70" y="172" width="60" height="50" rx="4"/><rect class="dg-on" x="134" y="172" width="60" height="50" rx="4"/><rect class="dg-box" x="198" y="172" width="60" height="50" rx="4"/><rect class="dg-on" x="262" y="172" width="60" height="50" rx="4"/>
+  <text class="dg-text" x="48" y="250" font-weight="700">3 pixels down</text>
+  <text class="dg-text" x="48" y="276">Resolution: 4 × 3</text>
+</svg>

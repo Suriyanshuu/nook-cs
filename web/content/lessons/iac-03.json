@@ -1,0 +1,192 @@
+{
+  "id": "iac-03",
+  "moduleId": "inside-a-computer",
+  "number": 3,
+  "title": "Ports and cables",
+  "timeRangeMinutes": [
+    8,
+    12
+  ],
+  "objectives": [
+    "You will be able to say what a port and a cable are.",
+    "You will be able to name the USB port."
+  ],
+  "recap": [
+    {
+      "stem": "Which part connects the processor, memory and storage?",
+      "options": [
+        "The motherboard",
+        "The power supply",
+        "The screen"
+      ],
+      "correctIndex": 0,
+      "whyCorrect": "The processor, memory and storage are all plugged into the motherboard.",
+      "whyWrong": {
+        "1": "The power supply gives electricity. The motherboard connects the parts.",
+        "2": "The screen is an output device. The motherboard connects the parts."
+      },
+      "hint": "It is the main board inside a computer."
+    }
+  ],
+  "terms": [
+    {
+      "term": "port",
+      "everyday": "A place where ships stop.",
+      "cs": "A socket on a computer where you plug in a cable."
+    },
+    {
+      "term": "cable",
+      "cs": "A wire with a plug at each end that connects two devices."
+    },
+    {
+      "term": "USB",
+      "cs": "A common type of port and cable. USB connects devices such as a keyboard, a mouse or a phone charger."
+    }
+  ],
+  "concept": [
+    {
+      "heading": "Ports and cables",
+      "text": [
+        "A port is a socket on the outside of a computer.",
+        "A cable has a plug at each end.",
+        "You plug one end of the cable into a port and the other end into a device.",
+        "Then information or electricity can move between the computer and the device."
+      ],
+      "figure": {
+        "src": "figures/port-cable-device.svg",
+        "alt": "A computer has a port. A cable has a plug at each end. One plug goes into the port and the other goes into a device. Information or electricity moves along the cable.",
+        "caption": "A cable joins a port on the computer to a device."
+      }
+    },
+    {
+      "heading": "Common ports",
+      "text": [
+        "Each type of port has its own shape.",
+        "A plug fits only into a port of the same type.",
+        "USB is the most common type of port."
+      ],
+      "table": {
+        "caption": "Common ports and what they connect",
+        "head": [
+          "Port",
+          "What it connects"
+        ],
+        "rows": [
+          [
+            "USB",
+            "Keyboard, mouse, phone charger, memory stick"
+          ],
+          [
+            "HDMI",
+            "Screen or television"
+          ],
+          [
+            "Headphone port",
+            "Headphones or speakers"
+          ],
+          [
+            "Power port",
+            "The charger or power cable"
+          ]
+        ]
+      }
+    }
+  ],
+  "workedExample": [
+    {
+      "label": "The task",
+      "text": "You want to connect a second screen to a laptop."
+    },
+    {
+      "label": "Find the port",
+      "text": "Look at the table. A screen connects to an HDMI port."
+    },
+    {
+      "label": "Plug in",
+      "text": "You plug one end of an HDMI cable into the laptop and the other end into the screen."
+    },
+    {
+      "label": "The result",
+      "text": "The laptop sends output to the second screen through the cable."
+    }
+  ],
+  "yourTurn": {
+    "instructions": "Follow these steps in order.",
+    "steps": [
+      "Read the device: a mouse with a cable.",
+      "Find the port that the mouse plugs into. Use the table on the second Concept part.",
+      "Type the name of the port in the box. Then press Check my answer."
+    ],
+    "answers": [
+      "usb",
+      "a usb port",
+      "usb port",
+      "the usb port"
+    ],
+    "successCriterion": "Your answer names the port that a mouse plugs into.",
+    "hints": [
+      "Look at the table on the second Concept part of this lesson.",
+      "The name of the port has 3 letters."
+    ],
+    "solution": "USB. A mouse plugs into a USB port."
+  },
+  "check": [
+    {
+      "stem": "What is a port?",
+      "options": [
+        "A socket where you plug in a cable",
+        "A wire with a plug at each end",
+        "A type of screen"
+      ],
+      "correctIndex": 0,
+      "whyCorrect": "A port is a socket on a computer where you plug in a cable.",
+      "whyWrong": {
+        "1": "A wire with a plug at each end is a cable. A cable plugs into a port.",
+        "2": "A screen is an output device, not a port."
+      },
+      "hint": "Look at the first Concept part of this lesson."
+    },
+    {
+      "stem": "Which port connects a computer to a television?",
+      "options": [
+        "USB",
+        "HDMI",
+        "Headphone port"
+      ],
+      "correctIndex": 1,
+      "whyCorrect": "An HDMI port connects a computer to a screen or a television.",
+      "whyWrong": {
+        "0": "USB connects devices such as a keyboard or a mouse.",
+        "2": "A headphone port connects headphones or speakers."
+      },
+      "hint": "Look at the table on the second Concept part of this lesson."
+    },
+    {
+      "stem": "Why does a plug fit only into one type of port?",
+      "options": [
+        "Each type of port has its own shape",
+        "Ports are all the same",
+        "A plug fits into any port"
+      ],
+      "correctIndex": 0,
+      "whyCorrect": "Each type of port has its own shape, so a plug fits only into a port of the same type.",
+      "whyWrong": {
+        "1": "Ports are different. Each type has its own shape.",
+        "2": "A plug fits only into a port of the same type."
+      },
+      "hint": "Look at the shapes of the ports on a computer near you."
+    }
+  ],
+  "extra": {
+    "title": "Connections without a cable",
+    "themed": false,
+    "body": "Some devices connect without a cable, for example with Wi-Fi or Bluetooth.\n\nModule 8 explains Wi-Fi."
+  },
+  "finished": {
+    "learned": [
+      "A port is a socket where you plug in a cable.",
+      "A cable connects two devices.",
+      "USB is the most common type of port."
+    ]
+  }
+}

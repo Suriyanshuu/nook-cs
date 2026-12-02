@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 250">
+  <title>The word CAB is stored as three character codes</title>
+  <rect class="dg-box" x="20" y="4" width="300" height="44" rx="6"/>
+  <text class="dg-text" x="170" y="32" text-anchor="middle">Word: CAB</text>
+  <path class="dg-line" d="M170 48 V76"/><path class="dg-arrow" d="M162 74 H178 L170 86 Z"/>
+  <rect class="dg-box-accent" x="4" y="88" width="104" height="78" rx="6"/>
+  <text class="dg-text" x="56" y="114" text-anchor="middle">C</text>
+  <text class="dg-text" x="56" y="138" text-anchor="middle" font-weight="700">67</text>
+  <text class="dg-text" x="56" y="158" text-anchor="middle">1 byte</text>
+  <rect class="dg-box-accent" x="118" y="88" width="104" height="78" rx="6"/>
+  <text class="dg-text" x="170" y="114" text-anchor="middle">A</text>
+  <text class="dg-text" x="170" y="138" text-anchor="middle" font-weight="700">65</text>
+  <text class="dg-text" x="170" y="158" text-anchor="middle">1 byte</text>
+  <rect class="dg-box-accent" x="232" y="88" width="104" height="78" rx="6"/>
+  <text class="dg-text" x="284" y="114" text-anchor="middle">B</text>
+  <text class="dg-text" x="284" y="138" text-anchor="middle" font-weight="700">66</text>
+  <text class="dg-text" x="284" y="158" text-anchor="middle">1 byte</text>
+  <path class="dg-line" d="M170 166 V194"/><path class="dg-arrow" d="M162 192 H178 L170 204 Z"/>
+  <rect class="dg-on" x="20" y="206" width="300" height="40" rx="6"/>
+  <text class="dg-text-on" x="170" y="232" text-anchor="middle" font-weight="700">List: 67, 65, 66</text>
+</svg>

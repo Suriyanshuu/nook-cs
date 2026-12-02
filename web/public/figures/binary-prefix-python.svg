@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 348">
+  <title>print shows 1011 without the prefix 0b, and 11 with it</title>
+  <text class="dg-text" x="4" y="22" font-weight="700">Without the prefix 0b</text>
+  <rect class="dg-box" x="4" y="30" width="332" height="44" rx="6"/>
+  <text fill="var(--text)" font-size="18" x="170" y="59" text-anchor="middle" font-family="var(--font-code)">print(1011)</text>
+  <line class="dg-line" x1="170" y1="78" x2="170" y2="96"/>
+  <polygon class="dg-arrow" points="161,94 179,94 170,108"/>
+  <text class="dg-text" x="188" y="98">shows</text>
+  <rect class="dg-box" x="4" y="110" width="332" height="56" rx="6"/>
+  <text fill="var(--text)" font-size="18" x="170" y="134" text-anchor="middle" font-family="var(--font-code)">1011</text>
+  <text class="dg-text" x="170" y="156" text-anchor="middle">one thousand and eleven</text>
+  <text class="dg-text" x="4" y="200" font-weight="700">With the prefix 0b</text>
+  <rect class="dg-box" x="4" y="208" width="332" height="44" rx="6"/>
+  <text fill="var(--text)" font-size="18" x="170" y="237" text-anchor="middle" font-family="var(--font-code)">print(0b1011)</text>
+  <line class="dg-line" x1="170" y1="256" x2="170" y2="274"/>
+  <polygon class="dg-arrow" points="161,272 179,272 170,286"/>
+  <text class="dg-text" x="188" y="276">shows</text>
+  <rect class="dg-box-accent" x="4" y="288" width="332" height="56" rx="6"/>
+  <text fill="var(--text)" font-size="18" x="170" y="312" text-anchor="middle" font-family="var(--font-code)">11</text>
+  <text class="dg-text" x="170" y="334" text-anchor="middle">eleven</text>
+</svg>

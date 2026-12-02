@@ -1,0 +1,25 @@
+{
+  "id": "inside-a-computer",
+  "number": 3,
+  "title": "Inside a computer",
+  "description": "Learn the main parts inside a computer and how they are connected.",
+  "buildsOn": [
+    "what-a-computer-does"
+  ],
+  "icon": [
+    "01010",
+    "11111",
+    "01110",
+    "11111",
+    "01010"
+  ],
+  "timeRangeMinutes": [
+    24,
+    36
+  ],
+  "lessons": [
+    "iac-01",
+    "iac-02",
+    "iac-03"
+  ]
+}

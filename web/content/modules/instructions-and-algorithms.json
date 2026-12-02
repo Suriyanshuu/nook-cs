@@ -1,0 +1,25 @@
+{
+  "id": "instructions-and-algorithms",
+  "number": 7,
+  "title": "Instructions and algorithms",
+  "description": "Learn how to write exact steps, why their order matters, and how to find a wrong step.",
+  "buildsOn": [
+    "what-a-computer-does"
+  ],
+  "icon": [
+    "10000",
+    "11000",
+    "11100",
+    "11110",
+    "11111"
+  ],
+  "timeRangeMinutes": [
+    24,
+    36
+  ],
+  "lessons": [
+    "alg-01",
+    "alg-02",
+    "alg-03"
+  ]
+}

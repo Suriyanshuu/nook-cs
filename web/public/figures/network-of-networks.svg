@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 348 192">
+  <title>Three networks all connected to the internet</title>
+  <line class="dg-line" x1="154" y1="22" x2="214" y2="82"/>
+  <line class="dg-line" x1="154" y1="66" x2="214" y2="92"/>
+  <line class="dg-line" x1="154" y1="110" x2="214" y2="102"/>
+  <rect class="dg-box" x="4" y="4" width="150" height="36" rx="6"/>
+  <text class="dg-text" x="79" y="29" text-anchor="middle">Home network</text>
+  <rect class="dg-box" x="4" y="48" width="150" height="36" rx="6"/>
+  <text class="dg-text" x="79" y="73" text-anchor="middle">School network</text>
+  <rect class="dg-box" x="4" y="92" width="150" height="36" rx="6"/>
+  <text class="dg-text" x="79" y="117" text-anchor="middle">Office network</text>
+  <rect class="dg-box-accent" x="214" y="62" width="130" height="60" rx="6"/>
+  <text class="dg-text" x="279" y="97" text-anchor="middle" font-weight="700">Internet</text>
+  <text class="dg-text" x="174" y="164" text-anchor="middle">The internet connects</text>
+  <text class="dg-text" x="174" y="186" text-anchor="middle">networks all over the world</text>
+</svg>

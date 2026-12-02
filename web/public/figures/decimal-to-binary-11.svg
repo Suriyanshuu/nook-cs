@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 348 196">
+  <title>Converting 11 to binary with a place-value table</title>
+  <text class="dg-text" x="4" y="32" font-weight="700">Place value</text>
+  <rect class="dg-box" x="120" y="4" width="53" height="44" rx="6"/>
+  <text class="dg-text" x="146.5" y="32" text-anchor="middle" font-weight="700">8</text>
+  <rect class="dg-box" x="177" y="4" width="53" height="44" rx="6"/>
+  <text class="dg-text" x="203.5" y="32" text-anchor="middle" font-weight="700">4</text>
+  <rect class="dg-box" x="234" y="4" width="53" height="44" rx="6"/>
+  <text class="dg-text" x="260.5" y="32" text-anchor="middle" font-weight="700">2</text>
+  <rect class="dg-box" x="291" y="4" width="53" height="44" rx="6"/>
+  <text class="dg-text" x="317.5" y="32" text-anchor="middle" font-weight="700">1</text>
+  <text class="dg-text" x="4" y="80" font-weight="700">Number</text>
+  <rect class="dg-box" x="120" y="52" width="53" height="44" rx="6"/>
+  <text class="dg-text" x="146.5" y="80" text-anchor="middle">11</text>
+  <rect class="dg-box" x="177" y="52" width="53" height="44" rx="6"/>
+  <text class="dg-text" x="203.5" y="80" text-anchor="middle">3</text>
+  <rect class="dg-box" x="234" y="52" width="53" height="44" rx="6"/>
+  <text class="dg-text" x="260.5" y="80" text-anchor="middle">3</text>
+  <rect class="dg-box" x="291" y="52" width="53" height="44" rx="6"/>
+  <text class="dg-text" x="317.5" y="80" text-anchor="middle">1</text>
+  <text class="dg-text" x="4" y="128" font-weight="700">Bit</text>
+  <rect class="dg-on" x="120" y="100" width="53" height="44" rx="6"/>
+  <text class="dg-text-on" x="146.5" y="128" text-anchor="middle" font-weight="700">1</text>
+  <rect class="dg-box" x="177" y="100" width="53" height="44" rx="6"/>
+  <text class="dg-text" x="203.5" y="128" text-anchor="middle" font-weight="700">0</text>
+  <rect class="dg-on" x="234" y="100" width="53" height="44" rx="6"/>
+  <text class="dg-text-on" x="260.5" y="128" text-anchor="middle" font-weight="700">1</text>
+  <rect class="dg-on" x="291" y="100" width="53" height="44" rx="6"/>
+  <text class="dg-text-on" x="317.5" y="128" text-anchor="middle" font-weight="700">1</text>
+  <text class="dg-text" x="4" y="176" font-weight="700">Left over</text>
+  <rect class="dg-box" x="120" y="148" width="53" height="44" rx="6"/>
+  <text class="dg-text" x="146.5" y="176" text-anchor="middle">3</text>
+  <rect class="dg-box" x="177" y="148" width="53" height="44" rx="6"/>
+  <text class="dg-text" x="203.5" y="176" text-anchor="middle">3</text>
+  <rect class="dg-box" x="234" y="148" width="53" height="44" rx="6"/>
+  <text class="dg-text" x="260.5" y="176" text-anchor="middle">1</text>
+  <rect class="dg-box" x="291" y="148" width="53" height="44" rx="6"/>
+  <text class="dg-text" x="317.5" y="176" text-anchor="middle">0</text>
+</svg>

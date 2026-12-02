@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 316">
+  <title>Parts plugged into the motherboard, with the power supply</title>
+  <rect class="dg-box" x="4" y="4" width="332" height="196" rx="8"/>
+  <text class="dg-text" x="170" y="32" text-anchor="middle" font-weight="700">Motherboard</text>
+  <rect class="dg-box-accent" x="16" y="44" width="96" height="44" rx="6"/>
+  <text class="dg-text" x="64" y="73" text-anchor="middle">Processor</text>
+  <rect class="dg-box-accent" x="122" y="44" width="96" height="44" rx="6"/>
+  <text class="dg-text" x="170" y="73" text-anchor="middle">Memory</text>
+  <rect class="dg-box-accent" x="228" y="44" width="96" height="44" rx="6"/>
+  <text class="dg-text" x="276" y="73" text-anchor="middle">Storage</text>
+  <line class="dg-line" x1="64" y1="88" x2="64" y2="124"/>
+  <line class="dg-line" x1="170" y1="88" x2="170" y2="124"/>
+  <line class="dg-line" x1="276" y1="88" x2="276" y2="124"/>
+  <line class="dg-line" x1="64" y1="124" x2="276" y2="124"/>
+  <text class="dg-text" x="170" y="154" text-anchor="middle">Thin metal lines carry</text>
+  <text class="dg-text" x="170" y="178" text-anchor="middle">information between parts</text>
+  <line class="dg-line" x1="170" y1="244" x2="170" y2="214"/>
+  <polygon class="dg-arrow" points="161,216 179,216 170,202"/>
+  <rect class="dg-on" x="4" y="244" width="332" height="44" rx="6"/>
+  <text class="dg-text-on" x="170" y="273" text-anchor="middle">Power supply</text>
+  <text class="dg-text" x="170" y="308" text-anchor="middle">Gives electricity to every part</text>
+</svg>

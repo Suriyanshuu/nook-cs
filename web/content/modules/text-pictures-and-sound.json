@@ -1,0 +1,25 @@
+{
+  "id": "text-pictures-and-sound",
+  "number": 6,
+  "title": "Text, pictures and sound",
+  "description": "Learn how a computer stores letters, pictures and sound as numbers.",
+  "buildsOn": [
+    "binary-numbers"
+  ],
+  "icon": [
+    "10101",
+    "01010",
+    "10101",
+    "01010",
+    "10101"
+  ],
+  "timeRangeMinutes": [
+    24,
+    36
+  ],
+  "lessons": [
+    "tps-01",
+    "tps-02",
+    "tps-03"
+  ]
+}

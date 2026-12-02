@@ -1,0 +1,14 @@
+{
+  "cookies": [],
+  "origins": [
+    {
+      "origin": "http://127.0.0.1:5179",
+      "localStorage": [
+        {
+          "name": "calmcs.progress",
+          "value": "{\"lessons\": {\"wcd-04\": {\"part\": 1, \"answers\": {}, \"completed\": false, \"skipped\": true, \"updatedAt\": 1}}, \"days\": []}"
+        }
+      ]
+    }
+  ]
+}

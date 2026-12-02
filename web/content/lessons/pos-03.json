@@ -1,0 +1,171 @@
+{
+  "id": "pos-03",
+  "moduleId": "programs-and-the-operating-system",
+  "number": 3,
+  "title": "Installing and updating a program",
+  "timeRangeMinutes": [
+    8,
+    12
+  ],
+  "objectives": [
+    "You will be able to say what installing a program means.",
+    "You will be able to say what an update is."
+  ],
+  "recap": [
+    {
+      "stem": "What does the operating system do?",
+      "options": [
+        "It keeps files when the power is off",
+        "It runs the other programs",
+        "It connects a screen"
+      ],
+      "correctIndex": 1,
+      "whyCorrect": "The operating system is the main program. It runs the other programs.",
+      "whyWrong": {
+        "0": "Storage keeps files when the power is off. Storage is hardware.",
+        "2": "A screen shows output. The operating system is a program."
+      },
+      "hint": "It is the main program on a computer."
+    }
+  ],
+  "terms": [
+    {
+      "term": "install",
+      "everyday": "To put a machine in place, for example to install a washing machine.",
+      "cs": "To copy a program into storage so that you can run it."
+    },
+    {
+      "term": "update",
+      "everyday": "New information about something.",
+      "cs": "A new version of a program that replaces the old version."
+    }
+  ],
+  "concept": [
+    {
+      "heading": "Installing",
+      "text": [
+        "To install a program means to copy it into storage.",
+        "After that, you can run the program.",
+        "You install programs from a place that you can trust, for example the store of your operating system."
+      ],
+      "figure": {
+        "src": "figures/install-copy.svg",
+        "alt": "Step 1, install: the store of your operating system copies a program into storage. Step 2, run: the program in storage is running.",
+        "caption": "To install is to copy the program into storage. Then you run it."
+      }
+    },
+    {
+      "heading": "Updating",
+      "text": [
+        "An update is a new version of a program.",
+        "An update can fix mistakes in the program or add new features.",
+        "Some updates also close security problems.",
+        "The operating system can install updates when you agree."
+      ],
+      "figure": {
+        "src": "figures/update-replaces-old-version.svg",
+        "alt": "Flow chart from top to bottom. Start. An update is ready. Question: do you agree? If yes, install the new version, then end. If no, keep the old version, then end.",
+        "caption": "The new version replaces the old version only when you agree."
+      },
+      "comparison": {
+        "like": "An update is similar to a new edition of a printed book. The mistakes in the old edition are fixed.",
+        "difference": "A new book edition is a second copy. An update replaces the old version of the program."
+      }
+    }
+  ],
+  "workedExample": [
+    {
+      "label": "Find the program",
+      "text": "You open the store of your operating system and search for a drawing program."
+    },
+    {
+      "label": "Install",
+      "text": "You press Install. The program is copied into storage."
+    },
+    {
+      "label": "Run",
+      "text": "The icon of the program appears. You click it, and the program runs."
+    },
+    {
+      "label": "Update",
+      "text": "A month later, an update is ready. You agree, and the new version replaces the old version."
+    }
+  ],
+  "yourTurn": {
+    "instructions": "Follow these steps in order.",
+    "steps": [
+      "Read the example: a new version of a program replaces the old version.",
+      "Find the word for a new version of a program.",
+      "Type the word in the box. Then press Check my answer."
+    ],
+    "answers": [
+      "update",
+      "an update"
+    ],
+    "successCriterion": "Your answer is the word for a new version of a program.",
+    "hints": [
+      "Look at the second Concept part of this lesson.",
+      "The word starts with the letter u."
+    ],
+    "solution": "update. An update is a new version of a program that replaces the old version."
+  },
+  "check": [
+    {
+      "stem": "What does it mean to install a program?",
+      "options": [
+        "To delete it",
+        "To copy it into storage so you can run it",
+        "To print it"
+      ],
+      "correctIndex": 1,
+      "whyCorrect": "Installing copies a program into storage. After that, you can run it.",
+      "whyWrong": {
+        "0": "Deleting removes a program. Installing adds it.",
+        "2": "Printing makes a paper copy. Installing copies a program into storage."
+      },
+      "hint": "Look at the first Concept part of this lesson."
+    },
+    {
+      "stem": "What is an update?",
+      "options": [
+        "A new version of a program",
+        "A new keyboard",
+        "A new mouse"
+      ],
+      "correctIndex": 0,
+      "whyCorrect": "An update is a new version of a program. It replaces the old version.",
+      "whyWrong": {
+        "1": "A keyboard is hardware. An update is software.",
+        "2": "A mouse is hardware. An update is software."
+      },
+      "hint": "Updates can fix mistakes in a program."
+    },
+    {
+      "stem": "Where is a good place to install a program from?",
+      "options": [
+        "A message from a person you do not know",
+        "The store of your operating system",
+        "Any website"
+      ],
+      "correctIndex": 1,
+      "whyCorrect": "The store of your operating system checks programs before it offers them.",
+      "whyWrong": {
+        "0": "A message from a person you do not know can contain a harmful program.",
+        "2": "Some websites offer harmful programs. Use a place that you can trust."
+      },
+      "hint": "Choose a place that you can trust."
+    }
+  ],
+  "extra": {
+    "title": "Removing a program",
+    "themed": false,
+    "body": "To uninstall a program means to delete it from storage.\n\nAfter you uninstall a program, you cannot run it until you install it again."
+  },
+  "finished": {
+    "learned": [
+      "To install a program means to copy it into storage so that you can run it.",
+      "An update is a new version of a program that replaces the old version.",
+      "Install programs from a place that you can trust."
+    ]
+  }
+}

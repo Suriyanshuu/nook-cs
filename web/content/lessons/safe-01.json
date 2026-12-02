@@ -1,0 +1,187 @@
+{
+  "id": "safe-01",
+  "moduleId": "staying-safe-online",
+  "number": 1,
+  "title": "Strong passwords",
+  "timeRangeMinutes": [
+    8,
+    12
+  ],
+  "objectives": [
+    "You will be able to say what makes a password strong.",
+    "You will be able to choose the strongest password from a list."
+  ],
+  "recap": [
+    {
+      "stem": "What is the internet?",
+      "options": [
+        "The network that connects networks all over the world",
+        "A type of password",
+        "One computer"
+      ],
+      "correctIndex": 0,
+      "whyCorrect": "The internet connects networks all over the world.",
+      "whyWrong": {
+        "1": "The internet is a network, not a password.",
+        "2": "The internet connects millions of computers, not one."
+      },
+      "hint": "Module 8 explains the internet."
+    }
+  ],
+  "terms": [
+    {
+      "term": "password",
+      "cs": "A secret word or phrase that proves that an account is yours."
+    },
+    {
+      "term": "account",
+      "everyday": "A description of what happened, or a record of money at a bank.",
+      "cs": "Your own place on a website or a device, which you open with a user name and a password."
+    }
+  ],
+  "concept": [
+    {
+      "heading": "What makes a password strong",
+      "text": [
+        "A password is a secret word or phrase that opens your account.",
+        "A strong password is long, at least 12 letters, digits or symbols.",
+        "A strong password is not a word from a dictionary, a name or a birthday.",
+        "Three or four random words together make a long password, for example river-lamp-cloud-seven."
+      ],
+      "table": {
+        "caption": "Weak and strong passwords",
+        "head": [
+          "Password",
+          "Strong or weak",
+          "Why"
+        ],
+        "rows": [
+          [
+            "123456",
+            "Weak",
+            "Short and very common"
+          ],
+          [
+            "priya2005",
+            "Weak",
+            "A name and a year"
+          ],
+          [
+            "river-lamp-cloud-seven",
+            "Strong",
+            "Long, with 4 random words"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Keep each password different",
+      "text": [
+        "Use a different password for each account.",
+        "When one website loses its passwords, your other accounts stay safe.",
+        "A password manager is a program that stores all your passwords safely.",
+        "Never tell anyone your password, even a person who says they work for the website."
+      ],
+      "figure": {
+        "src": "figures/password-per-account.svg",
+        "alt": "Three accounts each have a different password: email has password 1, the shop website has password 2 and the video website has password 3. The shop website loses its passwords, so password 2 is lost. Email and the video website are still safe.",
+        "caption": "Each account has its own password. When one website loses its passwords, the other accounts stay safe."
+      }
+    }
+  ],
+  "workedExample": [
+    {
+      "label": "Choose words",
+      "text": "Pick 4 words at random, for example from objects around you: mango, bicycle, lamp, blue."
+    },
+    {
+      "label": "Join them",
+      "text": "Join the words with dashes: mango-bicycle-lamp-blue."
+    },
+    {
+      "figure": {
+        "src": "figures/password-four-words.svg",
+        "alt": "The example password mango-bicycle-lamp-blue in boxes. The words mango, bicycle, lamp and blue have 5, 7, 4 and 4 letters, with 1 dash between each word. 20 letters and 3 dashes make 23, which is more than 12, so it is long.",
+        "caption": "Count the letters and the dashes: 20 + 3 = 23."
+      },
+      "label": "Check the length",
+      "text": "Count the letters and dashes: 23. This is more than 12, so the password is long."
+    },
+    {
+      "label": "Use it once",
+      "text": "Use this password for one account only."
+    }
+  ],
+  "yourTurn": {
+    "instructions": "Follow these steps in order.",
+    "steps": [
+      "Read the 3 passwords: A. sunil1990  B. tiger-paper-moon-six  C. password.",
+      "Choose the strongest password.",
+      "Type its letter, A, B or C, in the box. Then press Check my answer."
+    ],
+    "answers": [
+      "b"
+    ],
+    "successCriterion": "Your answer is the letter of the longest password made of random words.",
+    "hints": [
+      "A strong password is at least 12 letters, digits or symbols long.",
+      "Names, years and the word password are weak."
+    ],
+    "solution": "B. tiger-paper-moon-six is long and made of 4 random words. The other passwords are a name with a year and a very common word."
+  },
+  "check": [
+    {
+      "stem": "Which password is the strongest?",
+      "options": [
+        "abc123",
+        "lamp-river-green-cat",
+        "rahul2001"
+      ],
+      "correctIndex": 1,
+      "whyCorrect": "lamp-river-green-cat is long and made of 4 random words.",
+      "whyWrong": {
+        "0": "abc123 is short and very common.",
+        "2": "rahul2001 is a name and a year, which other people can guess."
+      },
+      "hint": "Look at the table on the first Concept part of this lesson."
+    },
+    {
+      "stem": "Why use a different password for each account?",
+      "options": [
+        "When one website loses its passwords, your other accounts stay safe",
+        "Websites need it",
+        "It makes passwords shorter"
+      ],
+      "correctIndex": 0,
+      "whyCorrect": "If one password is stolen, it cannot open your other accounts.",
+      "whyWrong": {
+        "1": "The reason is safety. A stolen password opens only one account.",
+        "2": "Different passwords do not make them shorter."
+      },
+      "hint": "Look at the second Concept part of this lesson."
+    },
+    {
+      "stem": "A person on the phone says they work for your bank and asks for your password. What do you do?",
+      "options": [
+        "Tell them the password",
+        "Do not tell them, and end the call",
+        "Tell them half of the password"
+      ],
+      "correctIndex": 1,
+      "whyCorrect": "Never tell anyone your password, even a person who says they work for the website or the bank.",
+      "whyWrong": {
+        "0": "A real bank never asks for your password.",
+        "2": "Never tell any part of your password."
+      },
+      "hint": "Look at the last sentence of the second Concept part."
+    }
+  ],
+  "finished": {
+    "learned": [
+      "A strong password is long and is not a name, a birthday or a common word.",
+      "Use a different password for each account.",
+      "Never tell anyone your password."
+    ],
+    "nextLessonId": "safe-02"
+  }
+}

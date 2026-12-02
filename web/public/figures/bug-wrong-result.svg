@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 336">
+  <title>An algorithm with a bug gives a wrong result</title>
+  <rect class="dg-on" x="100" y="4" width="140" height="36" rx="18"/>
+  <text class="dg-text-on" x="170" y="28" text-anchor="middle" font-weight="700">Start</text>
+  <path class="dg-line" d="M170 40 V48"/><path class="dg-arrow" d="M163 46 H177 L170 58 Z"/>
+  <rect class="dg-box" x="60" y="58" width="220" height="36" rx="6"/>
+  <text class="dg-text" x="170" y="82" text-anchor="middle">1 Start with 0</text>
+  <path class="dg-line" d="M170 94 V102"/><path class="dg-arrow" d="M163 100 H177 L170 112 Z"/>
+  <rect class="dg-box" x="60" y="112" width="220" height="36" rx="6"/>
+  <text class="dg-text" x="170" y="136" text-anchor="middle">2 Add 10</text>
+  <path class="dg-line" d="M170 148 V156"/><path class="dg-arrow" d="M163 154 H177 L170 166 Z"/>
+  <rect class="dg-box" x="60" y="166" width="220" height="36" rx="6"/>
+  <text class="dg-text" x="170" y="190" text-anchor="middle">3 Add 1</text>
+  <path class="dg-line" d="M170 202 V210"/><path class="dg-arrow" d="M163 208 H177 L170 220 Z"/>
+  <rect class="dg-on" x="100" y="220" width="140" height="36" rx="18"/>
+  <text class="dg-text-on" x="170" y="244" text-anchor="middle" font-weight="700">End</text>
+  <rect class="dg-box-accent" x="4" y="272" width="332" height="60" rx="6"/>
+  <text class="dg-text" x="170" y="298" text-anchor="middle">Result: 11. You need: 20.</text>
+  <text class="dg-text" x="170" y="320" text-anchor="middle" font-weight="700">Wrong result, so this is a bug</text>
+</svg>

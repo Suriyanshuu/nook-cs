@@ -1,0 +1,201 @@
+{
+  "id": "wcd-04",
+  "moduleId": "what-a-computer-does",
+  "number": 4,
+  "title": "Your first Python program",
+  "timeRangeMinutes": [
+    10,
+    15
+  ],
+  "objectives": [
+    "You will be able to say what a Python program is.",
+    "You will be able to run a program with one print instruction.",
+    "You will be able to change the text that a print instruction shows."
+  ],
+  "recap": [
+    {
+      "stem": "You type a note and save it. Where is the note kept after the computer is switched off?",
+      "options": [
+        "In memory",
+        "On the screen",
+        "In storage"
+      ],
+      "correctIndex": 2,
+      "whyCorrect": "Saving copies the note into storage. Storage keeps files when the computer is switched off.",
+      "whyWrong": {
+        "0": "Memory is emptied when the computer is switched off.",
+        "1": "The screen shows output. It does not keep the note when the computer is switched off."
+      },
+      "hint": "Which part keeps files when the computer is switched off?"
+    }
+  ],
+  "terms": [
+    {
+      "term": "Python",
+      "everyday": "A type of large snake.",
+      "cs": "A programming language. A programming language is a set of words and symbols for writing instructions for a computer."
+    },
+    {
+      "term": "code",
+      "everyday": "A secret message, or a set of rules.",
+      "cs": "Instructions written in a programming language, for example Python."
+    },
+    {
+      "term": "run",
+      "everyday": "To move fast on foot.",
+      "cs": "To make the computer follow the instructions in some code, from the first line to the last."
+    }
+  ],
+  "concept": [
+    {
+      "heading": "Writing instructions in Python",
+      "text": [
+        "A computer needs instructions in an exact form.",
+        "People write these instructions in a programming language.",
+        "Python is a programming language.",
+        "Instructions written in a programming language are called code.",
+        "In this course, each line of Python code is one instruction."
+      ],
+      "figure": {
+        "src": "figures/python-code-lines.svg",
+        "alt": "Python code with two lines. The line print(\"Hi\") is instruction 1. The line print(\"Bye\") is instruction 2. Each line is one instruction.",
+        "caption": "Each line of Python code is one instruction."
+      }
+    },
+    {
+      "heading": "Running code and the print instruction",
+      "text": [
+        "To run code means to make the computer follow it.",
+        "The computer follows the code from the first line to the last line.",
+        "The instruction `print` shows text as output.",
+        "In Python, print shows text on the screen, not on a printer."
+      ],
+      "figure": {
+        "src": "figures/run-code-lines.svg",
+        "alt": "Two lines of code, print(\"One\") and print(\"Two\"). An arrow labelled Run the code leads down to the output on the screen: One, then Two. The computer follows the first line to the last line. The output is on the screen, not on a printer.",
+        "caption": "Running code follows the lines in order."
+      }
+    },
+    {
+      "heading": "Brackets and quote marks",
+      "text": [
+        "Here is an example: `print(\"Hello\")`, and its output is Hello.",
+        "The brackets ( and ) hold the information that print shows.",
+        "The quote marks \" and \" mark where the text starts and where it ends.",
+        "The quote marks are not part of the output.",
+        "Every opening bracket and every opening quote mark needs a closing one."
+      ],
+      "figure": {
+        "src": "figures/print-hello.svg",
+        "alt": "The code print(\"Hello\") above an arrow. The arrow leads to the output Hello on the screen. Brackets hold the text and quote marks mark the text.",
+        "caption": "The computer runs one print instruction and shows Hello."
+      }
+    }
+  ],
+  "workedExample": [
+    {
+      "label": "The code",
+      "text": "Here is a program with two lines of code.",
+      "code": "print(\"Hello\")\nprint(\"Goodbye\")"
+    },
+    {
+      "label": "Line 1",
+      "text": "Python runs line 1. The output is Hello."
+    },
+    {
+      "label": "Line 2",
+      "text": "Python runs line 2. The output is Goodbye, on a new line."
+    },
+    {
+      "label": "Full output",
+      "text": "Each print instruction shows its text on a new line. The full output is below.",
+      "code": "Hello\nGoodbye"
+    }
+  ],
+  "predictRun": {
+    "code": "print(\"Cat\")\nprint(\"Dog\")",
+    "options": [
+      "Cat\nDog",
+      "Dog\nCat",
+      "CatDog"
+    ],
+    "correctIndex": 0,
+    "explanation": "Python runs the lines in order. Line 1 shows Cat. Line 2 shows Dog on a new line.",
+    "expectedOutput": "Cat\nDog"
+  },
+  "yourTurn": {
+    "instructions": "Follow these steps in order.",
+    "steps": [
+      "Find the word Hello on line 1 of the code below.",
+      "Change Hello to Goodbye. Keep the quote marks and the brackets.",
+      "Press Run the code."
+    ],
+    "starterCode": "print(\"Hello\")",
+    "expectedOutput": "Goodbye",
+    "successCriterion": "The output is Goodbye.",
+    "hints": [
+      "Change only the letters between the two quote marks.",
+      "Line 1 should be: `print(\"Goodbye\")`"
+    ],
+    "solution": "print(\"Goodbye\")"
+  },
+  "check": [
+    {
+      "stem": "What is the output of this code: print(\"Sun\")",
+      "options": [
+        "Sun",
+        "\"Sun\"",
+        "print Sun"
+      ],
+      "correctIndex": 0,
+      "whyCorrect": "print shows the text between the quote marks. The quote marks are not part of the output.",
+      "whyWrong": {
+        "1": "The quote marks show where the text starts and ends. They are not part of the output.",
+        "2": "print is the instruction. It is not part of the output. Only the text between the quote marks is shown."
+      },
+      "hint": "Which part of the line is the text?"
+    },
+    {
+      "stem": "What does it mean to run code?",
+      "options": [
+        "To save the code in a file",
+        "To make the computer follow the code",
+        "To delete the code from storage"
+      ],
+      "correctIndex": 1,
+      "whyCorrect": "Running code means the computer follows it, from the first line to the last line.",
+      "whyWrong": {
+        "0": "Saving copies the code into storage. Running makes the computer follow it.",
+        "2": "Running does not delete code. The code stays the same after it runs."
+      },
+      "hint": "Look at the Words you will see part of this lesson."
+    },
+    {
+      "stem": "This code has an error: print(\"Hi\". What is missing?",
+      "options": [
+        "A closing quote mark \"",
+        "The word print",
+        "A closing bracket )"
+      ],
+      "correctIndex": 2,
+      "whyCorrect": "The line has an opening bracket ( but no closing bracket ). The correct line is print(\"Hi\").",
+      "whyWrong": {
+        "0": "There are two quote marks around Hi, so the quote marks are complete.",
+        "1": "The word print is at the start of the line."
+      },
+      "hint": "Count the opening and closing brackets."
+    }
+  ],
+  "extra": {
+    "title": "Printing numbers",
+    "themed": false,
+    "body": "print can also show numbers. Numbers do not need quote marks.\n\n`print(7)` shows 7.\n\n`print(2 + 3)` shows 5. Python adds the numbers first. Then it shows the result.\n\n`print(\"2 + 3\")` shows 2 + 3. The quote marks make it text, so Python does not add the numbers."
+  },
+  "finished": {
+    "learned": [
+      "Python is a programming language. Instructions in Python are called code.",
+      "print shows text as output.",
+      "You can change the text that print shows and run the code."
+    ]
+  }
+}

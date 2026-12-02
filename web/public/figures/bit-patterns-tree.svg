@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 172">
+  <title>Two bits give 4 patterns: each first bit splits into 2 second bits</title>
+  <rect class="dg-box" x="12" y="4" width="128" height="36" rx="6"/>
+  <text class="dg-text" x="76" y="28" text-anchor="middle">First bit 0</text>
+  <rect class="dg-box" x="160" y="4" width="128" height="36" rx="6"/>
+  <text class="dg-text" x="224" y="28" text-anchor="middle">First bit 1</text>
+  <path class="dg-line" d="M56 40 L39 76 M96 40 L113 76 M204 40 L187 76 M244 40 L261 76"/>
+  <rect class="dg-box-accent" x="7" y="76" width="64" height="36" rx="6"/>
+  <text class="dg-text" x="39" y="100" text-anchor="middle">00</text>
+  <rect class="dg-box-accent" x="81" y="76" width="64" height="36" rx="6"/>
+  <text class="dg-text" x="113" y="100" text-anchor="middle">01</text>
+  <rect class="dg-box-accent" x="155" y="76" width="64" height="36" rx="6"/>
+  <text class="dg-text" x="187" y="100" text-anchor="middle">10</text>
+  <rect class="dg-box-accent" x="229" y="76" width="64" height="36" rx="6"/>
+  <text class="dg-text" x="261" y="100" text-anchor="middle">11</text>
+  <rect class="dg-box" x="40" y="132" width="220" height="36" rx="6"/>
+  <text class="dg-text" x="150" y="156" text-anchor="middle" font-weight="700">4 patterns = 2 × 2</text>
+</svg>

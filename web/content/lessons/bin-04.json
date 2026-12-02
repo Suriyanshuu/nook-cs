@@ -1,0 +1,237 @@
+{
+  "id": "bin-04",
+  "moduleId": "binary-numbers",
+  "number": 4,
+  "title": "Bytes",
+  "timeRangeMinutes": [
+    10,
+    14
+  ],
+  "objectives": [
+    "You will be able to say what a byte is.",
+    "You will be able to say how many patterns one byte can store.",
+    "You will be able to say what a kilobyte is."
+  ],
+  "recap": [
+    {
+      "stem": "What is decimal 6 in 4-bit binary?",
+      "options": [
+        "0101",
+        "0110",
+        "1001"
+      ],
+      "correctIndex": 1,
+      "whyCorrect": "6 = 4 + 2. The bits in the 4 column and the 2 column are 1: 0110.",
+      "whyWrong": {
+        "0": "0101 is 4 + 1 = 5, not 6.",
+        "2": "1001 is 8 + 1 = 9, not 6."
+      },
+      "hint": "Start at place value 8. 6 is less than 8, so the first bit is 0."
+    }
+  ],
+  "terms": [
+    {
+      "term": "byte",
+      "everyday": "This word has no everyday meaning.",
+      "cs": "A group of 8 bits. One byte can store one of 256 different patterns."
+    },
+    {
+      "term": "kilobyte",
+      "everyday": "This word has no everyday meaning.",
+      "cs": "1000 bytes. Its short form is KB."
+    },
+    {
+      "term": "megabyte",
+      "everyday": "This word has no everyday meaning.",
+      "cs": "1000 kilobytes. Its short form is MB."
+    },
+    {
+      "term": "gigabyte",
+      "everyday": "This word has no everyday meaning.",
+      "cs": "1000 megabytes. Its short form is GB."
+    }
+  ],
+  "concept": [
+    {
+      "heading": "A byte is 8 bits",
+      "text": [
+        "Computers group bits into bytes, and one byte is 8 bits.",
+        "For example, 01000001 is one byte.",
+        "One byte can store 256 different patterns.",
+        "The patterns are the decimal numbers 0 to 255: 0 is 00000000 and 255 is 11111111.",
+        "In Python, `**` means \"to the power of\", so `2 ** 8` means 2 multiplied by itself 8 times."
+      ],
+      "figure": {
+        "src": "figures/byte-8-bits.svg",
+        "alt": "One byte is 8 bits, for example 01000001. A byte holds 256 patterns, from 0 (00000000) to 255 (11111111).",
+        "caption": "One byte is 8 bits and holds 256 patterns."
+      }
+    },
+    {
+      "heading": "Larger units",
+      "text": [
+        "A kilobyte (KB) is 1000 bytes.",
+        "A megabyte (MB) is 1000 kilobytes.",
+        "A gigabyte (GB) is 1000 megabytes.",
+        "Some programs use 1024 in place of 1000.",
+        "So the same file can show a slightly different size in two programs."
+      ],
+      "table": {
+        "caption": "Units of storage",
+        "head": [
+          "Unit",
+          "Short form",
+          "Size"
+        ],
+        "rows": [
+          [
+            "Byte",
+            "B",
+            "8 bits"
+          ],
+          [
+            "Kilobyte",
+            "KB",
+            "1000 bytes"
+          ],
+          [
+            "Megabyte",
+            "MB",
+            "1000 kilobytes"
+          ],
+          [
+            "Gigabyte",
+            "GB",
+            "1000 megabytes"
+          ]
+        ]
+      }
+    }
+  ],
+  "workedExample": [
+    {
+      "label": "A number for each letter",
+      "text": "Computers store each letter as a number. For example, the capital letter A is stored as the number 65."
+    },
+    {
+      "label": "Convert to binary",
+      "text": "65 = 64 + 1. In 8-bit binary, 65 is 01000001.",
+      "table": {
+        "caption": "The number 65 in 8 bits",
+        "head": [
+          "Place value",
+          "128",
+          "64",
+          "32",
+          "16",
+          "8",
+          "4",
+          "2",
+          "1"
+        ],
+        "rows": [
+          [
+            "Bit",
+            "0",
+            "1",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "1"
+          ]
+        ]
+      }
+    },
+    {
+      "label": "One byte",
+      "text": "01000001 has 8 bits, so the letter A uses one byte of storage. A text of 1000 letters uses about 1000 bytes, which is 1 kilobyte."
+    }
+  ],
+  "predictRun": {
+    "code": "print(2 ** 8)",
+    "options": [
+      "16",
+      "28",
+      "256"
+    ],
+    "correctIndex": 2,
+    "explanation": "`**` means \"to the power of\". 2 ** 8 means 2 multiplied by itself 8 times, which is 256.",
+    "expectedOutput": "256"
+  },
+  "yourTurn": {
+    "instructions": "Follow these steps in order.",
+    "steps": [
+      "Line 1 calculates how many patterns 4 bits can make.",
+      "Change the 4 to 8, so that line 1 calculates the patterns for one byte.",
+      "Press Run the code."
+    ],
+    "starterCode": "print(2 ** 4)",
+    "expectedOutput": "256",
+    "successCriterion": "The output is 256.",
+    "hints": [
+      "Change only the number after `**`.",
+      "Line 1 should be: `print(2 ** 8)`"
+    ],
+    "solution": "print(2 ** 8)"
+  },
+  "check": [
+    {
+      "stem": "How many bits are in one byte?",
+      "options": [
+        "2",
+        "1000",
+        "8"
+      ],
+      "correctIndex": 2,
+      "whyCorrect": "One byte is a group of 8 bits.",
+      "whyWrong": {
+        "0": "2 is the number of values one bit can have. A byte has 8 bits.",
+        "1": "1000 is the number of bytes in a kilobyte. A byte has 8 bits."
+      },
+      "hint": "Look at the Words you will see part of this lesson."
+    },
+    {
+      "stem": "What is the largest decimal number that one byte can store?",
+      "options": [
+        "255",
+        "256",
+        "8"
+      ],
+      "correctIndex": 0,
+      "whyCorrect": "One byte can store 256 patterns: the numbers 0 to 255. So the largest is 255.",
+      "whyWrong": {
+        "1": "One byte can store 256 different patterns. They start at 0, so the largest is 255.",
+        "2": "8 is the number of bits in a byte, not the largest number."
+      },
+      "hint": "The patterns start at 0."
+    },
+    {
+      "stem": "How many bytes are in one kilobyte?",
+      "options": [
+        "8",
+        "1000",
+        "100"
+      ],
+      "correctIndex": 1,
+      "whyCorrect": "A kilobyte is 1000 bytes. Some programs use 1024.",
+      "whyWrong": {
+        "0": "8 is the number of bits in one byte. A kilobyte is 1000 bytes.",
+        "2": "A kilobyte is 1000 bytes, not 100."
+      },
+      "hint": "Kilo means 1000, for example in kilogram."
+    }
+  ],
+  "extra": {
+    "title": "How big is a photo?",
+    "themed": false,
+    "body": "A photo from a phone camera is often about 3 megabytes.\n\n3 megabytes is about 3 000 000 bytes, which is about 24 000 000 bits.\n\nEach bit is one 0 or one 1 in storage."
+  },
+  "finished": {
+    "learned": [
+      "A byte is 8 bits. One byte can store the numbers 0 to 255.",
+      "A kilobyte is 1000 bytes."
+    ]
+  }
+}

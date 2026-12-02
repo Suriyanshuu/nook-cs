@@ -1,0 +1,213 @@
+{
+  "id": "wcd-02",
+  "moduleId": "what-a-computer-does",
+  "number": 2,
+  "title": "Processing input into output",
+  "timeRangeMinutes": [
+    10,
+    14
+  ],
+  "objectives": [
+    "You will be able to say what processing means.",
+    "You will be able to follow a short program of 3 instructions and give its output."
+  ],
+  "recap": [
+    {
+      "stem": "Which of these is an output device?",
+      "options": [
+        "Screen",
+        "Keyboard",
+        "Mouse"
+      ],
+      "correctIndex": 0,
+      "whyCorrect": "A screen shows text and pictures that come out of the computer.",
+      "whyWrong": {
+        "1": "A keyboard sends key presses into the computer, so it is an input device.",
+        "2": "A mouse sends movements and clicks into the computer, so it is an input device."
+      },
+      "hint": "Output comes out of the computer."
+    }
+  ],
+  "terms": [
+    {
+      "term": "process",
+      "everyday": "A series of actions to reach a result.",
+      "cs": "To change input into output by following instructions, for example adding two numbers."
+    },
+    {
+      "term": "instruction",
+      "everyday": "A sentence that tells a person what to do.",
+      "cs": "One step that the computer follows, for example \"add 3 to this number\"."
+    },
+    {
+      "term": "program",
+      "everyday": "A list of events, for example a concert program.",
+      "cs": "A list of instructions that the computer follows in order, from the first instruction to the last."
+    }
+  ],
+  "concept": [
+    {
+      "heading": "Between input and output",
+      "text": [
+        "Between input and output, the computer processes the information.",
+        "To process means to change input into output by following steps.",
+        "Each step is called an instruction.",
+        "For example, the input is 2 and 3, and the instruction is \"add the two numbers\".",
+        "The output is 5."
+      ],
+      "diagram": {
+        "src": "input-process-output",
+        "alt": "Three boxes from top to bottom. Input: 2 and 3. Process: add the two numbers. Output: 5. Arrows go from input to process to output.",
+        "caption": "Information moves in one direction: from input, through processing, to output.",
+        "labels": [
+          "Input",
+          "2 and 3",
+          "Process",
+          "add the two numbers",
+          "Output",
+          "5"
+        ]
+      }
+    },
+    {
+      "heading": "A program is a list of instructions",
+      "text": [
+        "A program is a list of instructions.",
+        "The computer follows the instructions in order, from the first instruction to the last instruction.",
+        "The computer does not skip an instruction and does not change the order.",
+        "If the order of the instructions changes, the output can change."
+      ],
+      "figure": {
+        "src": "figures/program-order.svg",
+        "alt": "A flow from Start to End in order from top to bottom. Instruction 1: take 5 coins. Instruction 2: add 2 coins. Instruction 3: count the coins. Arrows show the computer follows them in this order.",
+        "caption": "The computer follows the instructions from the first to the last."
+      },
+      "comparison": {
+        "like": "A program is similar to a recipe. A recipe is a list of steps that a person follows in order.",
+        "difference": "A person can guess a missing step in a recipe. A computer cannot guess. It follows only the instructions that are written."
+      },
+      "unplugged": "Write 3 instructions on paper: 1. Take 5 coins. 2. Add 2 coins. 3. Count the coins. Follow the instructions in order. You should have 7 coins."
+    }
+  ],
+  "workedExample": [
+    {
+      "label": "The program",
+      "text": "Here is a program with 3 instructions. 1. Take the number 4. 2. Multiply it by 2. 3. Add 1."
+    },
+    {
+      "label": "Instruction 1",
+      "text": "Take the number 4. The current number is 4."
+    },
+    {
+      "label": "Instruction 2",
+      "text": "Multiply the number by 2. 4 multiplied by 2 is 8. The current number is 8."
+    },
+    {
+      "label": "Instruction 3",
+      "text": "Add 1 to the number. 8 plus 1 is 9. The current number is 9."
+    },
+    {
+      "label": "Output",
+      "text": "There are no more instructions. The output is 9. The table shows the number after each instruction.",
+      "table": {
+        "caption": "The number after each instruction",
+        "head": [
+          "Instruction",
+          "Number after this instruction"
+        ],
+        "rows": [
+          [
+            "1. Take the number 4",
+            "4"
+          ],
+          [
+            "2. Multiply it by 2",
+            "8"
+          ],
+          [
+            "3. Add 1",
+            "9"
+          ]
+        ]
+      }
+    }
+  ],
+  "yourTurn": {
+    "instructions": "This program has 3 instructions. Follow them in order.",
+    "steps": [
+      "Start with the number 10.",
+      "Subtract 4.",
+      "Multiply the result by 2.",
+      "Type the final number in the box. Then press Check my answer."
+    ],
+    "answers": [
+      "12"
+    ],
+    "successCriterion": "Your answer is the number after instruction 3.",
+    "hints": [
+      "After instruction 2, the number is 6, because 10 minus 4 is 6.",
+      "Instruction 3 multiplies 6 by 2."
+    ],
+    "solution": "12. 10 minus 4 is 6. 6 multiplied by 2 is 12."
+  },
+  "check": [
+    {
+      "stem": "What does it mean to process information?",
+      "options": [
+        "To show text and pictures on a screen",
+        "To change input into output by following instructions",
+        "To press one key on a keyboard"
+      ],
+      "correctIndex": 1,
+      "whyCorrect": "Processing happens between input and output. The computer follows instructions to change the input.",
+      "whyWrong": {
+        "0": "Showing text on a screen is output. Processing happens before the output.",
+        "2": "Pressing a key is input. Processing happens after the input."
+      },
+      "hint": "Processing happens between input and output."
+    },
+    {
+      "stem": "A program has 2 instructions: 1. Take the number 3. 2. Add 5. What is the output?",
+      "options": [
+        "3",
+        "5",
+        "8"
+      ],
+      "correctIndex": 2,
+      "whyCorrect": "3 plus 5 is 8.",
+      "whyWrong": {
+        "0": "3 is the number after instruction 1. Instruction 2 adds 5, so the output is 8.",
+        "1": "5 is the number that instruction 2 adds. The output is 3 plus 5, which is 8."
+      },
+      "hint": "Follow instruction 1. Then follow instruction 2."
+    },
+    {
+      "stem": "In which order does the computer follow the instructions in a program?",
+      "options": [
+        "From the first instruction to the last",
+        "From the last instruction to the first",
+        "In a different order each time"
+      ],
+      "correctIndex": 0,
+      "whyCorrect": "The computer starts at the first instruction and follows each instruction in order until the last one.",
+      "whyWrong": {
+        "1": "The computer starts at the first instruction, not the last.",
+        "2": "The computer uses the same order every time: from the first instruction to the last."
+      },
+      "hint": "Look at the second Concept part of this lesson."
+    }
+  ],
+  "extra": {
+    "title": "Why order matters",
+    "themed": false,
+    "body": "Here are two programs with the same instructions in a different order.\n\nProgram A: 1. Take 3. 2. Add 1. 3. Multiply by 2. The output is 8.\n\nProgram B: 1. Take 3. 2. Multiply by 2. 3. Add 1. The output is 7.\n\nThe instructions are the same, but the order is different, so the output is different."
+  },
+  "finished": {
+    "learned": [
+      "To process means to change input into output by following instructions.",
+      "A program is a list of instructions that the computer follows in order.",
+      "You can follow a short program and find its output."
+    ],
+    "nextLessonId": "wcd-03"
+  }
+}

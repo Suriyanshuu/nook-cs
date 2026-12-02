@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 214">
+  <title>A folder named School holds files</title>
+  <rect class="dg-box" x="4" y="4" width="332" height="206" rx="6"/>
+  <text class="dg-text" x="20" y="30" font-weight="700">Storage</text>
+  <rect class="dg-box-accent" x="20" y="44" width="300" height="154" rx="6"/>
+  <text class="dg-text" x="36" y="72" font-weight="700">Folder: School</text>
+  <rect class="dg-box" x="36" y="86" width="268" height="44" rx="6"/>
+  <text class="dg-text" x="170" y="114" text-anchor="middle">File: homework.txt</text>
+  <rect class="dg-box" x="36" y="142" width="268" height="44" rx="6"/>
+  <text class="dg-text" x="170" y="170" text-anchor="middle">File: notes.txt</text>
+</svg>

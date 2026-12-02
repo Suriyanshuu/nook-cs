@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 192">
+  <title>The processor follows the instructions of a program in order</title>
+  <text class="dg-text" x="4" y="22" font-weight="700">Program</text>
+  <rect class="dg-box" x="4" y="30" width="140" height="44" rx="6"/>
+  <text class="dg-text" x="74" y="59" text-anchor="middle">Instruction 1</text>
+  <rect class="dg-box" x="4" y="86" width="140" height="44" rx="6"/>
+  <text class="dg-text" x="74" y="115" text-anchor="middle">Instruction 2</text>
+  <rect class="dg-box" x="4" y="142" width="140" height="44" rx="6"/>
+  <text class="dg-text" x="74" y="171" text-anchor="middle">Instruction 3</text>
+  <path class="dg-line" d="M144 52 H166 V164 H144 M166 108 H188"/>
+  <polygon class="dg-arrow" points="186,99 186,117 200,108"/>
+  <rect class="dg-box-accent" x="204" y="30" width="132" height="156" rx="6"/>
+  <text class="dg-text" x="270" y="104" text-anchor="middle" font-weight="700">Processor</text>
+  <text class="dg-text" x="270" y="128" text-anchor="middle">(CPU)</text>
+</svg>

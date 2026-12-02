@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 206">
+  <title>The folder Photos holds the subfolders 2025 and 2026, and 2026 holds the file beach.jpg</title>
+  <rect class="dg-on" x="4" y="4" width="140" height="40" rx="6"/>
+  <text class="dg-text-on" x="74" y="30" text-anchor="middle" font-weight="700">Photos</text>
+  <path class="dg-line" d="M26 44 V128 M26 74 H50 M26 128 H50"/>
+  <rect class="dg-box-accent" x="50" y="54" width="120" height="40" rx="6"/>
+  <text class="dg-text" x="110" y="80" text-anchor="middle">2025</text>
+  <rect class="dg-box-accent" x="50" y="108" width="120" height="40" rx="6"/>
+  <text class="dg-text" x="110" y="134" text-anchor="middle">2026</text>
+  <path class="dg-line" d="M72 148 V182 H92"/>
+  <rect class="dg-box" x="92" y="162" width="200" height="40" rx="6"/>
+  <text class="dg-text" x="192" y="188" text-anchor="middle">beach.jpg</text>
+</svg>

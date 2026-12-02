@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 300">
+  <title>Running code follows the lines from first to last and prints on the screen</title>
+  <text class="dg-text" x="4" y="22" font-weight="700">Code</text>
+  <rect class="dg-box" x="4" y="30" width="332" height="80" rx="6"/>
+  <text fill="var(--text)" font-size="18" x="20" y="60" font-family="var(--font-code)">print(&quot;One&quot;)</text>
+  <text fill="var(--text)" font-size="18" x="20" y="92" font-family="var(--font-code)">print(&quot;Two&quot;)</text>
+  <text class="dg-text" x="240" y="60">First line</text>
+  <text class="dg-text" x="240" y="92">Last line</text>
+  <line class="dg-line" x1="170" y1="114" x2="170" y2="136"/>
+  <polygon class="dg-arrow" points="161,134 179,134 170,148"/>
+  <text class="dg-text" x="188" y="138">Run the code</text>
+  <text class="dg-text" x="4" y="176" font-weight="700">Output on the screen</text>
+  <rect class="dg-box-accent" x="4" y="184" width="332" height="80" rx="6"/>
+  <text fill="var(--text)" font-size="18" x="20" y="214" font-family="var(--font-code)">One</text>
+  <text fill="var(--text)" font-size="18" x="20" y="246" font-family="var(--font-code)">Two</text>
+  <text class="dg-text" x="4" y="290">Screen, not a printer.</text>
+</svg>

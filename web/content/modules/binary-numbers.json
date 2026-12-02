@@ -1,0 +1,26 @@
+{
+  "id": "binary-numbers",
+  "number": 2,
+  "title": "Binary numbers",
+  "description": "Learn how computers store numbers using only 0 and 1.",
+  "timeRangeMinutes": [
+    40,
+    60
+  ],
+  "lessons": [
+    "bin-01",
+    "bin-02",
+    "bin-03",
+    "bin-04"
+  ],
+  "buildsOn": [
+    "what-a-computer-does"
+  ],
+  "icon": [
+    "00001",
+    "00010",
+    "00011",
+    "00100",
+    "00101"
+  ]
+}

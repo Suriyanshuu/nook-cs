@@ -1,0 +1,231 @@
+{
+  "id": "tps-02",
+  "moduleId": "text-pictures-and-sound",
+  "number": 2,
+  "title": "Pictures as pixels",
+  "timeRangeMinutes": [
+    8,
+    12
+  ],
+  "objectives": [
+    "You will be able to say what a pixel is.",
+    "You will be able to say how the colour of a pixel is stored.",
+    "You will be able to count the pixels in a small picture."
+  ],
+  "recap": [
+    {
+      "stem": "What is a character code?",
+      "options": [
+        "The number that a computer stores for one character",
+        "A secret word",
+        "A type of picture"
+      ],
+      "correctIndex": 0,
+      "whyCorrect": "A character code is the number that a computer stores for one character, for example 65 for A.",
+      "whyWrong": {
+        "1": "A character code is not secret. Every computer uses the same codes.",
+        "2": "A character code stores a character, not a picture."
+      },
+      "hint": "The character code of A is 65."
+    }
+  ],
+  "terms": [
+    {
+      "term": "pixel",
+      "cs": "One small square of colour in a picture on a screen. A picture is made of rows of pixels."
+    },
+    {
+      "term": "resolution",
+      "everyday": "A promise that you make to yourself, for example at New Year.",
+      "cs": "The number of pixels across and down in a picture or a screen, for example 1920 × 1080."
+    }
+  ],
+  "concept": [
+    {
+      "heading": "A picture is a grid of pixels",
+      "text": [
+        "A picture on a screen is made of small squares of colour called pixels.",
+        "The pixels are in rows and columns, in a grid.",
+        "The resolution is the number of pixels across and down, for example 1920 × 1080.",
+        "A picture with more pixels shows more detail."
+      ],
+      "figure": {
+        "src": "figures/pixel-grid.svg",
+        "alt": "A picture is a grid of squares called pixels, here 4 across and 3 down, so the resolution is 4 × 3.",
+        "caption": "A small picture with 4 × 3 pixels. A real picture has many more."
+      }
+    },
+    {
+      "heading": "Each colour is three numbers",
+      "text": [
+        "The colour of each pixel is stored as three numbers: red, green and blue.",
+        "Each number is from 0 to 255, so each number fits in one byte.",
+        "A mix of the three numbers makes every colour on the screen."
+      ],
+      "table": {
+        "caption": "Some colours as red, green and blue numbers",
+        "head": [
+          "Colour",
+          "Red",
+          "Green",
+          "Blue"
+        ],
+        "rows": [
+          [
+            "Black",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "White",
+            "255",
+            "255",
+            "255"
+          ],
+          [
+            "Red",
+            "255",
+            "0",
+            "0"
+          ],
+          [
+            "Green",
+            "0",
+            "255",
+            "0"
+          ],
+          [
+            "Yellow",
+            "255",
+            "255",
+            "0"
+          ]
+        ]
+      }
+    }
+  ],
+  "workedExample": [
+    {
+      "label": "The picture",
+      "text": "A small picture is 4 pixels across and 3 pixels down.",
+      "table": {
+        "caption": "A picture 4 pixels across and 3 pixels down (B is black, W is white)",
+        "head": [
+          "Row",
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "rows": [
+          [
+            "1",
+            "W",
+            "B",
+            "B",
+            "W"
+          ],
+          [
+            "2",
+            "B",
+            "W",
+            "W",
+            "B"
+          ],
+          [
+            "3",
+            "W",
+            "B",
+            "B",
+            "W"
+          ]
+        ]
+      }
+    },
+    {
+      "label": "Count the pixels",
+      "text": "4 across times 3 down is 12 pixels."
+    },
+    {
+      "label": "Store a black pixel",
+      "text": "A black pixel is stored as red 0, green 0, blue 0."
+    },
+    {
+      "label": "Store a white pixel",
+      "text": "A white pixel is stored as red 255, green 255, blue 255."
+    }
+  ],
+  "yourTurn": {
+    "instructions": "Follow these steps in order.",
+    "steps": [
+      "A picture is 5 pixels across and 4 pixels down.",
+      "Find the number of pixels in the picture.",
+      "Type the number in the box. Then press Check my answer."
+    ],
+    "answers": [
+      "20"
+    ],
+    "successCriterion": "Your answer is 5 times 4.",
+    "hints": [
+      "Multiply the pixels across by the pixels down.",
+      "5 times 4."
+    ],
+    "solution": "20. 5 pixels across times 4 pixels down is 20 pixels."
+  },
+  "check": [
+    {
+      "stem": "What is a pixel?",
+      "options": [
+        "One small square of colour in a picture",
+        "A type of screen",
+        "A whole photo"
+      ],
+      "correctIndex": 0,
+      "whyCorrect": "A pixel is one small square of colour. A picture is made of many pixels.",
+      "whyWrong": {
+        "1": "A pixel is a part of a picture. A screen shows many pixels.",
+        "2": "A photo is made of many pixels."
+      },
+      "hint": "Look at the first Concept part of this lesson."
+    },
+    {
+      "stem": "Which three numbers store the colour of a pixel?",
+      "options": [
+        "Red, green and blue",
+        "Width, height and size",
+        "Black, white and grey"
+      ],
+      "correctIndex": 0,
+      "whyCorrect": "The colour of each pixel is stored as a red number, a green number and a blue number.",
+      "whyWrong": {
+        "1": "Width and height describe the whole picture, not the colour of one pixel.",
+        "2": "Black, white and grey are colours that the three numbers can make."
+      },
+      "hint": "Look at the table on the second Concept part of this lesson."
+    },
+    {
+      "stem": "A pixel has red 255, green 255, blue 255. What colour is it?",
+      "options": [
+        "Black",
+        "White",
+        "Red"
+      ],
+      "correctIndex": 1,
+      "whyCorrect": "All three numbers at 255 make white.",
+      "whyWrong": {
+        "0": "Black is red 0, green 0, blue 0.",
+        "2": "Red is red 255, green 0, blue 0."
+      },
+      "hint": "Look at the table on the second Concept part of this lesson."
+    }
+  ],
+  "finished": {
+    "learned": [
+      "A picture is a grid of pixels.",
+      "The colour of a pixel is stored as three numbers: red, green and blue.",
+      "Each colour number is from 0 to 255."
+    ],
+    "nextLessonId": "tps-03"
+  }
+}

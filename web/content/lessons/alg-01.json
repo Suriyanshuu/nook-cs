@@ -1,0 +1,179 @@
+{
+  "id": "alg-01",
+  "moduleId": "instructions-and-algorithms",
+  "number": 1,
+  "title": "Exact instructions",
+  "timeRangeMinutes": [
+    8,
+    12
+  ],
+  "objectives": [
+    "You will be able to say what an algorithm is.",
+    "You will be able to find an instruction that is ambiguous."
+  ],
+  "recap": [
+    {
+      "stem": "In which order does a computer follow the instructions of a program?",
+      "options": [
+        "From the last to the first",
+        "From the first to the last",
+        "In a random order"
+      ],
+      "correctIndex": 1,
+      "whyCorrect": "A computer follows the instructions of a program in order, from the first to the last.",
+      "whyWrong": {
+        "0": "A computer starts with the first instruction.",
+        "2": "The order is fixed. It is never random."
+      },
+      "hint": "Module 1 explains programs."
+    }
+  ],
+  "terms": [
+    {
+      "term": "algorithm",
+      "cs": "A list of exact steps that solves a problem, for example the steps to add two numbers."
+    },
+    {
+      "term": "ambiguous",
+      "everyday": "Having more than one possible meaning.",
+      "cs": "An instruction is ambiguous when it can be followed in more than one way. A computer needs instructions that are not ambiguous."
+    }
+  ],
+  "concept": [
+    {
+      "heading": "An algorithm is a list of exact steps",
+      "text": [
+        "An algorithm is a list of exact steps that solves a problem.",
+        "A recipe for tea and the steps to tie a shoe are algorithms.",
+        "A program is an algorithm written so that a computer can follow it."
+      ],
+      "figure": {
+        "src": "figures/algorithm-tea-steps.svg",
+        "alt": "Flow chart from top to bottom. Start. Step 1, put 1 tea bag in a cup. Step 2, pour 250 millilitres of hot water into the cup. Step 3, wait 3 minutes. Step 4, take the tea bag out of the cup. End.",
+        "caption": "A recipe for tea is an algorithm. It is a list of exact steps in a fixed order."
+      }
+    },
+    {
+      "heading": "Each step has one meaning",
+      "text": [
+        "A step is ambiguous when it can be followed in more than one way.",
+        "For example, \"add some sugar\" is ambiguous, because \"some\" can mean 1 spoon or 5 spoons.",
+        "The step \"add 1 spoon of sugar\" has only one meaning.",
+        "A computer follows each step exactly, so every step must have only one meaning."
+      ],
+      "table": {
+        "caption": "Ambiguous steps and exact steps",
+        "head": [
+          "Ambiguous step",
+          "Exact step"
+        ],
+        "rows": [
+          [
+            "Add some sugar",
+            "Add 1 spoon of sugar"
+          ],
+          [
+            "Wait a while",
+            "Wait 3 minutes"
+          ],
+          [
+            "Turn left soon",
+            "Turn left at the second street"
+          ]
+        ]
+      }
+    }
+  ],
+  "workedExample": [
+    {
+      "label": "The problem",
+      "text": "Write an algorithm to make a cup of tea with a tea bag."
+    },
+    {
+      "label": "Steps 1 and 2",
+      "text": "1. Put 1 tea bag in a cup. 2. Pour 250 millilitres of hot water into the cup."
+    },
+    {
+      "label": "Step 3",
+      "text": "3. Wait 3 minutes. This step says exactly how long to wait."
+    },
+    {
+      "label": "Step 4",
+      "text": "4. Take the tea bag out of the cup. Now the tea is ready."
+    }
+  ],
+  "yourTurn": {
+    "instructions": "Follow these steps in order.",
+    "steps": [
+      "Read the 3 steps: 1. Take a glass. 2. Fill it with some water. 3. Drink the water.",
+      "Find the step that is ambiguous.",
+      "Type the number of that step in the box. Then press Check my answer."
+    ],
+    "answers": [
+      "2",
+      "step 2",
+      "two"
+    ],
+    "successCriterion": "Your answer is the number of the step that can be followed in more than one way.",
+    "hints": [
+      "Look for a word that can mean different amounts.",
+      "The word some can mean a little or a lot."
+    ],
+    "solution": "2. \"Fill it with some water\" is ambiguous, because \"some\" can mean a little or a lot."
+  },
+  "check": [
+    {
+      "stem": "What is an algorithm?",
+      "options": [
+        "A list of exact steps that solves a problem",
+        "A type of device",
+        "A file in storage"
+      ],
+      "correctIndex": 0,
+      "whyCorrect": "An algorithm is a list of exact steps that solves a problem.",
+      "whyWrong": {
+        "1": "A device is a part of a computer that you can touch. An algorithm is a list of steps.",
+        "2": "A program can be saved as a file, but an algorithm is the list of steps."
+      },
+      "hint": "Look at the first Concept part of this lesson."
+    },
+    {
+      "stem": "Which step is ambiguous?",
+      "options": [
+        "Add 2 eggs",
+        "Bake for 20 minutes",
+        "Add a little salt"
+      ],
+      "correctIndex": 2,
+      "whyCorrect": "\"A little\" can mean different amounts, so the step can be followed in more than one way.",
+      "whyWrong": {
+        "0": "\"Add 2 eggs\" has only one meaning.",
+        "1": "\"Bake for 20 minutes\" has only one meaning."
+      },
+      "hint": "Look for words that can mean different amounts."
+    },
+    {
+      "stem": "Why must every step for a computer have only one meaning?",
+      "options": [
+        "A computer follows each step exactly",
+        "A computer guesses what you mean",
+        "Steps are optional"
+      ],
+      "correctIndex": 0,
+      "whyCorrect": "A computer follows each step exactly, so an ambiguous step can give a wrong result.",
+      "whyWrong": {
+        "1": "A computer does not guess. It follows each step exactly.",
+        "2": "A computer follows every step. No step is skipped."
+      },
+      "hint": "Look at the second Concept part of this lesson."
+    }
+  ],
+  "finished": {
+    "learned": [
+      "An algorithm is a list of exact steps that solves a problem.",
+      "A step is ambiguous when it can be followed in more than one way.",
+      "A computer needs steps that have only one meaning."
+    ],
+    "nextLessonId": "alg-02"
+  }
+}

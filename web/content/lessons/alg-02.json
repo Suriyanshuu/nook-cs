@@ -1,0 +1,202 @@
+{
+  "id": "alg-02",
+  "moduleId": "instructions-and-algorithms",
+  "number": 2,
+  "title": "Order and repeating",
+  "timeRangeMinutes": [
+    8,
+    12
+  ],
+  "objectives": [
+    "You will be able to say why the order of steps matters.",
+    "You will be able to follow a loop that repeats steps."
+  ],
+  "recap": [
+    {
+      "stem": "Which step is ambiguous?",
+      "options": [
+        "Wait 5 minutes",
+        "Wait a while",
+        "Wait 1 hour"
+      ],
+      "correctIndex": 1,
+      "whyCorrect": "\"A while\" can mean different amounts of time, so the step is ambiguous.",
+      "whyWrong": {
+        "0": "\"Wait 5 minutes\" has only one meaning.",
+        "2": "\"Wait 1 hour\" has only one meaning."
+      },
+      "hint": "Look for words that can mean different amounts."
+    }
+  ],
+  "terms": [
+    {
+      "term": "sequence",
+      "everyday": "A number of things that come one after another.",
+      "cs": "Steps that are followed one after another, in a fixed order."
+    },
+    {
+      "term": "loop",
+      "everyday": "A shape made by a piece of string that curves round and crosses itself.",
+      "cs": "A part of an algorithm that repeats some steps, for example 3 times."
+    }
+  ],
+  "concept": [
+    {
+      "heading": "Order matters",
+      "text": [
+        "A sequence is a list of steps that are followed in a fixed order.",
+        "The same steps in a different order can give a different result.",
+        "For example, \"put on socks, then put on shoes\" works, but \"put on shoes, then put on socks\" does not."
+      ],
+      "figure": {
+        "src": "figures/order-socks-shoes.svg",
+        "alt": "Two orders of the same 2 steps. Order A: step 1, put on socks, step 2, put on shoes. The result is that it works. Order B: step 1, put on shoes, step 2, put on socks. The result is that it does not work.",
+        "caption": "The same steps in a different order give a different result."
+      }
+    },
+    {
+      "heading": "A loop repeats steps",
+      "text": [
+        "A loop is a part of an algorithm that repeats some steps.",
+        "A loop says which steps to repeat and how many times.",
+        "For example, \"repeat 3 times: clap once\" gives 3 claps.",
+        "A loop makes an algorithm shorter, because each step is written only once."
+      ],
+      "figure": {
+        "src": "figures/loop-repeat-3-times.svg",
+        "alt": "Boxes joined by arrows. The loop says: repeat 3 times: clap once. Repeat 1: clap once. Repeat 2: clap once. Repeat 3: clap once. The result is 3 claps.",
+        "caption": "A loop that repeats 3 times. Each repeat is one clap."
+      }
+    }
+  ],
+  "workedExample": [
+    {
+      "label": "The algorithm",
+      "text": "Start with the number 1. Repeat 3 times: multiply the number by 2."
+    },
+    {
+      "label": "Repeat 1",
+      "text": "1 times 2 is 2."
+    },
+    {
+      "label": "Repeat 2",
+      "text": "2 times 2 is 4."
+    },
+    {
+      "label": "Repeat 3",
+      "text": "4 times 2 is 8. The loop has repeated 3 times, so the result is 8.",
+      "table": {
+        "caption": "The number before and after each repeat",
+        "head": [
+          "Repeat",
+          "Before",
+          "× 2",
+          "After"
+        ],
+        "rows": [
+          [
+            "1",
+            "1",
+            "× 2",
+            "2"
+          ],
+          [
+            "2",
+            "2",
+            "× 2",
+            "4"
+          ],
+          [
+            "3",
+            "4",
+            "× 2",
+            "8"
+          ]
+        ]
+      }
+    }
+  ],
+  "predictRun": {
+    "code": "for i in range(3):\n    print(\"clap\")",
+    "options": [
+      "clap",
+      "clap\nclap\nclap",
+      "clap clap clap clap"
+    ],
+    "correctIndex": 1,
+    "explanation": "`for i in range(3):` is a loop in Python. It repeats the indented line 3 times, so clap is shown 3 times.",
+    "expectedOutput": "clap\nclap\nclap"
+  },
+  "yourTurn": {
+    "instructions": "Follow these steps in order.",
+    "steps": [
+      "Read the algorithm: start with the number 10. Repeat 4 times: add 5.",
+      "Follow the algorithm and find the result.",
+      "Type the result in the box. Then press Check my answer."
+    ],
+    "answers": [
+      "30"
+    ],
+    "successCriterion": "Your answer is 10 with 5 added 4 times.",
+    "hints": [
+      "After the first repeat, the number is 15.",
+      "10, 15, 20, 25, then the last repeat."
+    ],
+    "solution": "30. 10 + 5 + 5 + 5 + 5 = 30."
+  },
+  "check": [
+    {
+      "stem": "What is a sequence?",
+      "options": [
+        "Steps followed in a fixed order",
+        "Steps in any order",
+        "One step only"
+      ],
+      "correctIndex": 0,
+      "whyCorrect": "A sequence is a list of steps that are followed in a fixed order.",
+      "whyWrong": {
+        "1": "In a sequence, the order is fixed.",
+        "2": "A sequence has more than one step."
+      },
+      "hint": "Look at the first Concept part of this lesson."
+    },
+    {
+      "stem": "What does \"repeat 4 times: jump\" give?",
+      "options": [
+        "1 jump",
+        "4 jumps",
+        "5 jumps"
+      ],
+      "correctIndex": 1,
+      "whyCorrect": "The loop repeats the step 4 times, so it gives 4 jumps.",
+      "whyWrong": {
+        "0": "A loop repeats the step. Here it repeats 4 times.",
+        "2": "The loop repeats 4 times, not 5 times."
+      },
+      "hint": "Count how many times the step is repeated."
+    },
+    {
+      "stem": "Why does the order of steps matter?",
+      "options": [
+        "A different order can give a different result",
+        "The order never changes the result",
+        "The computer chooses the order"
+      ],
+      "correctIndex": 0,
+      "whyCorrect": "The same steps in a different order can give a different result, for example shoes before socks.",
+      "whyWrong": {
+        "1": "The order can change the result, for example shoes before socks.",
+        "2": "A computer follows the steps in the order that they are written."
+      },
+      "hint": "Look at the first Concept part of this lesson."
+    }
+  ],
+  "finished": {
+    "learned": [
+      "A sequence is a list of steps in a fixed order.",
+      "The same steps in a different order can give a different result.",
+      "A loop repeats some steps a set number of times."
+    ],
+    "nextLessonId": "alg-03"
+  }
+}

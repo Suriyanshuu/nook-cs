@@ -1,0 +1,236 @@
+{
+  "id": "wcd-03",
+  "moduleId": "what-a-computer-does",
+  "number": 3,
+  "title": "Memory and storage",
+  "timeRangeMinutes": [
+    10,
+    14
+  ],
+  "objectives": [
+    "You will be able to say what memory holds and when it is emptied.",
+    "You will be able to say what storage keeps and when.",
+    "You will be able to choose memory or storage for an example."
+  ],
+  "recap": [
+    {
+      "stem": "A program has 2 instructions: 1. Take the number 6. 2. Subtract 2. What is the output?",
+      "options": [
+        "6",
+        "4",
+        "8"
+      ],
+      "correctIndex": 1,
+      "whyCorrect": "6 minus 2 is 4.",
+      "whyWrong": {
+        "0": "6 is the number after instruction 1. Instruction 2 subtracts 2, so the output is 4.",
+        "2": "8 is 6 plus 2. Instruction 2 subtracts 2, so the output is 6 minus 2, which is 4."
+      },
+      "hint": "Follow instruction 1. Then follow instruction 2."
+    }
+  ],
+  "terms": [
+    {
+      "term": "memory",
+      "everyday": "What a person remembers.",
+      "cs": "The part of a computer that holds information while the computer is switched on. Memory is emptied when the computer is switched off."
+    },
+    {
+      "term": "storage",
+      "everyday": "A place where things are kept, for example a cupboard.",
+      "cs": "The part of a computer that keeps information when the computer is switched off, for example a hard drive."
+    },
+    {
+      "term": "file",
+      "everyday": "A folder of papers.",
+      "cs": "A named group of information in storage, for example one photo or one document."
+    },
+    {
+      "term": "save",
+      "everyday": "To keep something safe, or to keep money for later.",
+      "cs": "To copy a file from memory into storage, so that it is kept when the computer is switched off."
+    }
+  ],
+  "concept": [
+    {
+      "heading": "Memory",
+      "text": [
+        "Memory holds the information that the computer is using now.",
+        "For example, memory holds the open program and the text that you are typing.",
+        "The computer changes information in memory quickly.",
+        "Memory is emptied when the computer is switched off.",
+        "Computer memory does not work in the same way as human memory."
+      ],
+      "figure": {
+        "src": "figures/memory-in-use.svg",
+        "alt": "A box called Memory, in use now, holds the open program and the text you are typing. An arrow labelled Switched off points down to a dashed box that says Memory is empty.",
+        "caption": "Memory holds what you use now. It is emptied when the computer is switched off."
+      },
+      "comparison": {
+        "like": "Computer memory is similar to a desk. You put the papers that you are using now on the desk.",
+        "difference": "Papers stay on a desk at night. Computer memory loses everything when the computer is switched off."
+      }
+    },
+    {
+      "heading": "Storage",
+      "text": [
+        "Storage keeps information when the computer is switched off.",
+        "A hard drive is one type of storage.",
+        "Information in storage is kept in files, for example a file called holiday.jpg.",
+        "To save a file means to copy it from memory into storage.",
+        "Storage is slower than memory, but it keeps files when the computer is switched off."
+      ],
+      "table": {
+        "caption": "Memory and storage compared",
+        "head": [
+          "Question",
+          "Memory",
+          "Storage"
+        ],
+        "rows": [
+          [
+            "What does it hold?",
+            "Information that is in use now",
+            "Files"
+          ],
+          [
+            "Is it kept when the computer is switched off?",
+            "No",
+            "Yes"
+          ],
+          [
+            "Speed",
+            "Fast",
+            "Slower than memory"
+          ]
+        ]
+      }
+    }
+  ],
+  "workedExample": [
+    {
+      "label": "Open",
+      "text": "You open a writing program. The program is copied from storage into memory."
+    },
+    {
+      "label": "Type",
+      "text": "You type a letter. Each key press changes the text in memory."
+    },
+    {
+      "label": "Save",
+      "text": "You press Save and type the name letter.txt. The computer copies the text from memory into storage, as a file called letter.txt."
+    },
+    {
+      "label": "Switch off",
+      "text": "You switch the computer off. Memory is emptied. The file letter.txt stays in storage. Next time, you can open it again.",
+      "table": {
+        "caption": "Memory and storage at each step",
+        "head": [
+          "Step",
+          "Memory",
+          "Storage"
+        ],
+        "rows": [
+          [
+            "Open",
+            "Has the program",
+            "Has the program"
+          ],
+          [
+            "Type",
+            "Has the text",
+            "No file yet"
+          ],
+          [
+            "Save",
+            "Has the text",
+            "Has letter.txt"
+          ],
+          [
+            "Switch off",
+            "Is empty",
+            "Has letter.txt"
+          ]
+        ]
+      }
+    }
+  ],
+  "yourTurn": {
+    "instructions": "Follow these steps in order.",
+    "steps": [
+      "Read the example: you type a shopping list. You do not save it. Then the computer is switched off.",
+      "Decide if the shopping list is lost or kept.",
+      "Type lost or kept in the box. Then press Check my answer."
+    ],
+    "answers": [
+      "lost",
+      "it is lost"
+    ],
+    "successCriterion": "Your answer matches what happens to memory when the computer is switched off.",
+    "hints": [
+      "The list was never saved, so it was only in memory.",
+      "Memory is emptied when the computer is switched off."
+    ],
+    "solution": "lost. The list was only in memory. Memory is emptied when the computer is switched off."
+  },
+  "check": [
+    {
+      "stem": "Which part of a computer keeps files when the computer is switched off?",
+      "options": [
+        "Memory",
+        "The screen",
+        "Storage"
+      ],
+      "correctIndex": 2,
+      "whyCorrect": "Storage keeps files when the computer is switched off.",
+      "whyWrong": {
+        "0": "Memory is emptied when the computer is switched off, so it cannot keep files.",
+        "1": "The screen is an output device. It shows information but does not keep files."
+      },
+      "hint": "One of these parts is emptied when the computer is switched off."
+    },
+    {
+      "stem": "What happens when you save a file?",
+      "options": [
+        "It is copied from memory into storage",
+        "It is copied from storage into memory",
+        "It is deleted from storage"
+      ],
+      "correctIndex": 0,
+      "whyCorrect": "Saving copies the file from memory into storage, so it is kept after the computer is switched off.",
+      "whyWrong": {
+        "1": "Copying from storage into memory happens when you open a file, not when you save it.",
+        "2": "Saving keeps a file. It does not delete it."
+      },
+      "hint": "Saving keeps your work after the computer is switched off."
+    },
+    {
+      "stem": "Why does the computer use memory as well as storage?",
+      "options": [
+        "Memory keeps files after switch-off",
+        "Memory is faster than storage",
+        "Memory is the same as storage"
+      ],
+      "correctIndex": 1,
+      "whyCorrect": "Memory is fast, so the computer uses it for the information that is in use now.",
+      "whyWrong": {
+        "0": "Memory is emptied when the computer is switched off. Storage keeps files.",
+        "2": "Memory and storage are different parts. Memory is fast and is emptied at switch-off. Storage keeps files."
+      },
+      "hint": "Look at the table on the second Concept part of this lesson."
+    }
+  ],
+  "extra": {
+    "title": "How much can they hold?",
+    "themed": false,
+    "body": "Most computers have much more storage than memory.\n\nFor example, a laptop can keep thousands of photos in storage, but memory holds only the programs that are open.\n\nModule 2 explains how an amount of information is measured."
+  },
+  "finished": {
+    "learned": [
+      "Memory holds information that is in use now. It is emptied when the computer is switched off.",
+      "Storage keeps files when the computer is switched off.",
+      "To save a file means to copy it from memory into storage."
+    ],
+    "nextLessonId": "wcd-04"
+  }
+}

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 270">
+  <title>The folder School with the subfolders Maths and Science</title>
+  <rect class="dg-on" x="4" y="4" width="150" height="44" rx="6"/>
+  <text class="dg-text-on" x="79" y="32" text-anchor="middle" font-weight="700">School</text>
+  <path class="dg-line" d="M30 48 V190 M30 82 H60 M30 190 H60"/>
+  <rect class="dg-box-accent" x="60" y="62" width="150" height="40" rx="6"/>
+  <text class="dg-text" x="135" y="88" text-anchor="middle">Maths</text>
+  <path class="dg-line" d="M80 102 V136 H100"/>
+  <rect class="dg-box" x="100" y="116" width="230" height="40" rx="6"/>
+  <text class="dg-text" x="215" y="142" text-anchor="middle">homework.txt</text>
+  <rect class="dg-box-accent" x="60" y="170" width="150" height="40" rx="6"/>
+  <text class="dg-text" x="135" y="196" text-anchor="middle">Science</text>
+  <path class="dg-line" d="M80 210 V244 H100"/>
+  <rect class="dg-box" x="100" y="224" width="230" height="40" rx="6"/>
+  <text class="dg-text" x="215" y="250" text-anchor="middle">homework.txt</text>
+</svg>

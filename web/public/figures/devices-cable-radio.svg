@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 348 280">
+  <title>A laptop connected to a printer by a cable and to a phone by radio signals</title>
+  <rect class="dg-box" x="4" y="4" width="340" height="40" rx="6"/>
+  <text class="dg-text" x="174" y="30" text-anchor="middle">Printer</text>
+  <line class="dg-line" x1="40" y1="44" x2="40" y2="82"/>
+  <text class="dg-text" x="56" y="70">Cable</text>
+  <rect class="dg-on" x="4" y="84" width="340" height="40" rx="6"/>
+  <text class="dg-text-on" x="174" y="110" text-anchor="middle" font-weight="700">Laptop</text>
+  <line class="dg-line" x1="40" y1="124" x2="40" y2="162" stroke-dasharray="8 6"/>
+  <text class="dg-text" x="56" y="150">Radio signals (Wi-Fi)</text>
+  <rect class="dg-box" x="4" y="164" width="340" height="40" rx="6"/>
+  <text class="dg-text" x="174" y="190" text-anchor="middle">Phone</text>
+  <text class="dg-text" x="174" y="234" text-anchor="middle">They send files and</text>
+  <text class="dg-text" x="174" y="258" text-anchor="middle">messages to each other</text>
+</svg>

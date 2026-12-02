@@ -1,0 +1,186 @@
+{
+  "id": "ff-03",
+  "moduleId": "files-and-folders",
+  "number": 3,
+  "title": "Paths and file sizes",
+  "timeRangeMinutes": [
+    8,
+    12
+  ],
+  "objectives": [
+    "You will be able to write the path to a file.",
+    "You will be able to compare two file sizes."
+  ],
+  "recap": [
+    {
+      "stem": "What is a subfolder?",
+      "options": [
+        "A folder inside another folder",
+        "A small file",
+        "A file extension"
+      ],
+      "correctIndex": 0,
+      "whyCorrect": "A subfolder is a folder inside another folder.",
+      "whyWrong": {
+        "1": "A subfolder is a folder, not a file.",
+        "2": "A file extension is the letters after the last dot in a file name."
+      },
+      "hint": "The word starts with sub."
+    }
+  ],
+  "terms": [
+    {
+      "term": "path",
+      "everyday": "A narrow way for walking, for example through a park.",
+      "cs": "The list of folders that leads to a file, for example Documents/School/maths.txt."
+    },
+    {
+      "term": "file size",
+      "cs": "The amount of storage that a file takes, measured in bytes, kilobytes, megabytes or gigabytes."
+    }
+  ],
+  "concept": [
+    {
+      "heading": "The path to a file",
+      "text": [
+        "A path is the list of folders that leads to a file.",
+        "The folders are written in order, from the outside folder to the inside folder.",
+        "A slash / goes between each folder and between the last folder and the file name.",
+        "For example, Photos/2026/beach.jpg means the file beach.jpg in the folder 2026, inside the folder Photos."
+      ],
+      "figure": {
+        "src": "figures/path-photos.svg",
+        "alt": "The path Photos/2026/beach.jpg drawn as the folder Photos, the folder 2026 inside it, and the file beach.jpg inside that.",
+        "caption": "A path lists the folders in order, then the file name."
+      }
+    },
+    {
+      "heading": "File sizes",
+      "text": [
+        "Each file takes some space in storage.",
+        "The size of a file is measured in bytes, kilobytes, megabytes or gigabytes.",
+        "Text files are often small, and videos are often large."
+      ],
+      "table": {
+        "caption": "Typical file sizes",
+        "head": [
+          "Type of file",
+          "Typical size"
+        ],
+        "rows": [
+          [
+            "A short text file",
+            "About 2 KB"
+          ],
+          [
+            "A photo",
+            "About 3 MB"
+          ],
+          [
+            "A song",
+            "About 5 MB"
+          ],
+          [
+            "A film",
+            "About 2 GB"
+          ]
+        ]
+      }
+    }
+  ],
+  "workedExample": [
+    {
+      "label": "The folders",
+      "text": "The folder Documents holds the folder School. The folder School holds the file maths.txt."
+    },
+    {
+      "label": "Start outside",
+      "text": "Write the outside folder first: Documents."
+    },
+    {
+      "label": "Add the next folder",
+      "text": "Write a slash, then the next folder: Documents/School."
+    },
+    {
+      "label": "Add the file",
+      "text": "Write a slash, then the file name: Documents/School/maths.txt."
+    }
+  ],
+  "yourTurn": {
+    "instructions": "Follow these steps in order.",
+    "steps": [
+      "Read the example: the folder Music holds the folder Rock. Rock holds the file song.mp3.",
+      "Write the path to song.mp3. Start with the outside folder.",
+      "Type the path in the box. Then press Check my answer."
+    ],
+    "answers": [
+      "Music/Rock/song.mp3",
+      "/Music/Rock/song.mp3"
+    ],
+    "successCriterion": "Your path starts with Music, then Rock, then song.mp3, with a slash between each.",
+    "hints": [
+      "The outside folder is Music.",
+      "Write Music, a slash, Rock, a slash, then the file name."
+    ],
+    "solution": "Music/Rock/song.mp3. Music holds Rock, and Rock holds song.mp3."
+  },
+  "check": [
+    {
+      "stem": "What does the path Photos/2026/beach.jpg mean?",
+      "options": [
+        "The file beach.jpg is in the folder 2026, inside Photos",
+        "The file Photos is inside beach.jpg",
+        "The folder 2026 is inside beach.jpg"
+      ],
+      "correctIndex": 0,
+      "whyCorrect": "A path goes from the outside folder to the file. beach.jpg is in 2026, and 2026 is inside Photos.",
+      "whyWrong": {
+        "1": "Photos is a folder, and beach.jpg is a file. A file cannot hold a folder.",
+        "2": "beach.jpg is a file. A file cannot hold a folder."
+      },
+      "hint": "Read the path from left to right, from the outside folder."
+    },
+    {
+      "stem": "Which file is usually the largest?",
+      "options": [
+        "A short text file",
+        "A photo",
+        "A film"
+      ],
+      "correctIndex": 2,
+      "whyCorrect": "A film is usually about 2 GB, which is much larger than a photo or a text file.",
+      "whyWrong": {
+        "0": "A short text file is about 2 KB, which is small.",
+        "1": "A photo is about 3 MB. A film is about 2 GB."
+      },
+      "hint": "Look at the table on the second Concept part of this lesson."
+    },
+    {
+      "stem": "What goes between two folders in a path?",
+      "options": [
+        "A slash /",
+        "A dot .",
+        "A space"
+      ],
+      "correctIndex": 0,
+      "whyCorrect": "A slash / goes between each folder in a path.",
+      "whyWrong": {
+        "1": "A dot goes before the file extension.",
+        "2": "A path uses a slash between folders."
+      },
+      "hint": "Look at the example path Documents/School/maths.txt."
+    }
+  ],
+  "extra": {
+    "title": "Backslashes",
+    "themed": false,
+    "body": "Some computers show paths with a backslash \\ in place of a slash, for example Documents\\School\\maths.txt.\n\nThe path means the same thing."
+  },
+  "finished": {
+    "learned": [
+      "A path is the list of folders that leads to a file.",
+      "A slash / goes between each folder and the file name.",
+      "The size of a file is measured in bytes, kilobytes, megabytes or gigabytes."
+    ]
+  }
+}

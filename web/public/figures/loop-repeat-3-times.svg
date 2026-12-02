@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 348 296">
+  <title>A loop that repeats 3 times: clap once</title>
+  <rect class="dg-box" x="4" y="4" width="340" height="40" rx="6"/>
+  <text class="dg-text" x="174" y="30" text-anchor="middle" font-weight="700">Repeat 3 times: clap once</text>
+  <line class="dg-line" x1="174" y1="44" x2="174" y2="57"/><polygon class="dg-arrow" points="167,55 181,55 174,66"/>
+  <rect class="dg-box-accent" x="4" y="66" width="340" height="40" rx="6"/>
+  <text class="dg-text" x="174" y="92" text-anchor="middle">Repeat 1: clap once</text>
+  <line class="dg-line" x1="174" y1="106" x2="174" y2="119"/><polygon class="dg-arrow" points="167,117 181,117 174,128"/>
+  <rect class="dg-box-accent" x="4" y="128" width="340" height="40" rx="6"/>
+  <text class="dg-text" x="174" y="154" text-anchor="middle">Repeat 2: clap once</text>
+  <line class="dg-line" x1="174" y1="168" x2="174" y2="181"/><polygon class="dg-arrow" points="167,179 181,179 174,190"/>
+  <rect class="dg-box-accent" x="4" y="190" width="340" height="40" rx="6"/>
+  <text class="dg-text" x="174" y="216" text-anchor="middle">Repeat 3: clap once</text>
+  <line class="dg-line" x1="174" y1="230" x2="174" y2="243"/><polygon class="dg-arrow" points="167,241 181,241 174,252"/>
+  <rect class="dg-on" x="4" y="252" width="340" height="40" rx="6"/>
+  <text class="dg-text-on" x="174" y="278" text-anchor="middle" font-weight="700">Result: 3 claps</text>
+</svg>

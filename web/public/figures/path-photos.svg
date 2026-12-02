@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 214">
+  <title>The path Photos/2026/beach.jpg shown as folders and a file</title>
+  <text class="dg-text" x="4" y="26" font-weight="700">Photos/2026/beach.jpg</text>
+  <rect class="dg-on" x="4" y="44" width="150" height="40" rx="6"/>
+  <text class="dg-text-on" x="79" y="70" text-anchor="middle" font-weight="700">Photos</text>
+  <path class="dg-line" d="M30 84 V106"/>
+  <rect class="dg-box-accent" x="30" y="106" width="150" height="40" rx="6"/>
+  <text class="dg-text" x="105" y="132" text-anchor="middle">2026</text>
+  <path class="dg-line" d="M56 146 V168"/>
+  <rect class="dg-box" x="56" y="168" width="200" height="40" rx="6"/>
+  <text class="dg-text" x="156" y="194" text-anchor="middle">beach.jpg</text>
+</svg>

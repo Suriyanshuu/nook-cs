@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 170">
+  <title>The two parts of the file name holiday.jpg</title>
+  <rect class="dg-box" x="10" y="50" width="160" height="50" rx="6"/>
+  <text class="dg-text" x="90" y="82" text-anchor="middle" font-weight="700">holiday</text>
+  <text fill="var(--text)" font-family="var(--font)" font-size="40" x="183" y="88" text-anchor="middle" font-weight="700">.</text>
+  <rect class="dg-on" x="196" y="50" width="134" height="50" rx="6"/>
+  <text class="dg-text-on" x="263" y="82" text-anchor="middle" font-weight="700">jpg</text>
+  <path class="dg-line" d="M90 100 V122"/><path class="dg-line" d="M263 100 V122"/>
+  <text class="dg-text" x="90" y="146" text-anchor="middle">Name</text>
+  <text class="dg-text" x="263" y="146" text-anchor="middle">File extension</text>
+  <text class="dg-text" x="90" y="30" text-anchor="middle">You choose</text>
+  <text class="dg-text" x="263" y="30" text-anchor="middle">Shows the type</text>
+</svg>

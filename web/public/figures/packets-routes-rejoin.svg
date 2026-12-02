@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 266">
+  <title>Packets 1, 2 and 3 arrive as 2, 1 and 3, and are put back as 1, 2 and 3</title>
+  <text class="dg-text" x="4" y="22" font-weight="700">Sent</text>
+  <rect class="dg-on" x="4" y="30" width="84" height="36" rx="6"/><text class="dg-text-on" x="46" y="54" text-anchor="middle" font-weight="700">1</text>
+  <rect class="dg-on" x="108" y="30" width="84" height="36" rx="6"/><text class="dg-text-on" x="150" y="54" text-anchor="middle" font-weight="700">2</text>
+  <rect class="dg-on" x="212" y="30" width="84" height="36" rx="6"/><text class="dg-text-on" x="254" y="54" text-anchor="middle" font-weight="700">3</text>
+  <line class="dg-line" x1="20" y1="66" x2="20" y2="88"/><polygon class="dg-arrow" points="13,86 27,86 20,98"/>
+  <text class="dg-text" x="36" y="88">Different routes</text>
+  <text class="dg-text" x="4" y="120" font-weight="700">Arrive</text>
+  <rect class="dg-box" x="4" y="128" width="84" height="36" rx="6"/><text class="dg-text" x="46" y="152" text-anchor="middle" font-weight="700">2</text>
+  <rect class="dg-box" x="108" y="128" width="84" height="36" rx="6"/><text class="dg-text" x="150" y="152" text-anchor="middle" font-weight="700">1</text>
+  <rect class="dg-box" x="212" y="128" width="84" height="36" rx="6"/><text class="dg-text" x="254" y="152" text-anchor="middle" font-weight="700">3</text>
+  <line class="dg-line" x1="20" y1="164" x2="20" y2="186"/><polygon class="dg-arrow" points="13,184 27,184 20,196"/>
+  <text class="dg-text" x="36" y="186">Put back in order</text>
+  <text class="dg-text" x="4" y="218" font-weight="700">Joined</text>
+  <rect class="dg-box-accent" x="4" y="226" width="84" height="36" rx="6"/><text class="dg-text" x="46" y="250" text-anchor="middle" font-weight="700">1</text>
+  <rect class="dg-box-accent" x="108" y="226" width="84" height="36" rx="6"/><text class="dg-text" x="150" y="250" text-anchor="middle" font-weight="700">2</text>
+  <rect class="dg-box-accent" x="212" y="226" width="84" height="36" rx="6"/><text class="dg-text" x="254" y="250" text-anchor="middle" font-weight="700">3</text>
+</svg>

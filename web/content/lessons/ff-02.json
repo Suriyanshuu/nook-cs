@@ -1,0 +1,194 @@
+{
+  "id": "ff-02",
+  "moduleId": "files-and-folders",
+  "number": 2,
+  "title": "Folders",
+  "timeRangeMinutes": [
+    8,
+    12
+  ],
+  "objectives": [
+    "You will be able to say what a folder holds.",
+    "You will be able to say what a subfolder is."
+  ],
+  "recap": [
+    {
+      "stem": "What is the file extension in the file name photo.jpg?",
+      "options": [
+        "photo",
+        "jpg",
+        "photo.jpg"
+      ],
+      "correctIndex": 1,
+      "whyCorrect": "The file extension is the letters after the last dot, so it is jpg.",
+      "whyWrong": {
+        "0": "photo is the name part, before the dot.",
+        "2": "photo.jpg is the whole file name."
+      },
+      "hint": "Look after the last dot."
+    }
+  ],
+  "terms": [
+    {
+      "term": "folder",
+      "everyday": "A cardboard cover that holds papers.",
+      "cs": "A named place in storage that holds files and other folders."
+    },
+    {
+      "term": "subfolder",
+      "cs": "A folder inside another folder."
+    }
+  ],
+  "concept": [
+    {
+      "heading": "Folders hold files",
+      "text": [
+        "A folder is a named place in storage that holds files.",
+        "You choose the name of a folder, for example School.",
+        "Folders keep files in order, so you can find a file again."
+      ],
+      "figure": {
+        "src": "figures/folder-holds-files.svg",
+        "alt": "Inside storage is the folder School. The folder School holds two files: homework.txt and notes.txt.",
+        "caption": "A folder holds files. This folder is named School."
+      },
+      "comparison": {
+        "like": "A computer folder is similar to a cardboard folder that holds papers.",
+        "difference": "A computer folder can hold thousands of files and has no fixed size."
+      }
+    },
+    {
+      "heading": "Folders inside folders",
+      "text": [
+        "A folder can also hold other folders.",
+        "A folder inside another folder is called a subfolder.",
+        "For example, the folder School can hold the subfolders Maths and Science.",
+        "Two files can have the same file name when they are in different folders."
+      ],
+      "figure": {
+        "src": "figures/folder-school.svg",
+        "alt": "The folder School holds the subfolders Maths and Science, and each subfolder holds its own file homework.txt.",
+        "caption": "The folder School and the folders inside it. Two files have the same name in different folders."
+      },
+      "table": {
+        "caption": "The folder School and what it holds",
+        "head": [
+          "Folder",
+          "Holds"
+        ],
+        "rows": [
+          [
+            "School",
+            "The subfolders Maths and Science"
+          ],
+          [
+            "Maths",
+            "The file homework.txt"
+          ],
+          [
+            "Science",
+            "The file homework.txt"
+          ]
+        ]
+      }
+    }
+  ],
+  "workedExample": [
+    {
+      "label": "Make a folder",
+      "text": "You make a folder called Photos."
+    },
+    {
+      "label": "Make subfolders",
+      "text": "Inside Photos, you make two subfolders: 2025 and 2026."
+    },
+    {
+      "label": "Save a file",
+      "text": "You save the file beach.jpg in the subfolder 2026."
+    },
+    {
+      "figure": {
+        "src": "figures/photos-folders.svg",
+        "alt": "The folder Photos holds the subfolders 2025 and 2026. The subfolder 2026 holds the file beach.jpg.",
+        "caption": "To find beach.jpg, open Photos, then 2026."
+      },
+      "label": "Find the file",
+      "text": "To find beach.jpg, you open Photos, then you open 2026."
+    }
+  ],
+  "yourTurn": {
+    "instructions": "Follow these steps in order.",
+    "steps": [
+      "Read the example: the folder Music holds the folder Songs.",
+      "Find the word for a folder inside another folder.",
+      "Type the word in the box. Then press Check my answer."
+    ],
+    "answers": [
+      "subfolder",
+      "a subfolder",
+      "sub folder",
+      "sub-folder"
+    ],
+    "successCriterion": "Your answer is the word for a folder inside another folder.",
+    "hints": [
+      "Look at the second Concept part of this lesson.",
+      "The word starts with sub."
+    ],
+    "solution": "subfolder. Songs is a subfolder of Music."
+  },
+  "check": [
+    {
+      "stem": "What can a folder hold?",
+      "options": [
+        "Files and other folders",
+        "Only one file",
+        "Only pictures"
+      ],
+      "correctIndex": 0,
+      "whyCorrect": "A folder can hold files and other folders.",
+      "whyWrong": {
+        "1": "A folder can hold many files.",
+        "2": "A folder can hold any type of file."
+      },
+      "hint": "Look at both Concept parts of this lesson."
+    },
+    {
+      "stem": "The folder Work holds the folder Letters. What is Letters?",
+      "options": [
+        "A file extension",
+        "A subfolder of Work",
+        "A file name"
+      ],
+      "correctIndex": 1,
+      "whyCorrect": "Letters is inside Work, so Letters is a subfolder of Work.",
+      "whyWrong": {
+        "0": "A file extension is the letters after the last dot in a file name.",
+        "2": "Letters is a folder, not a file."
+      },
+      "hint": "A folder inside another folder has a special name."
+    },
+    {
+      "stem": "Can two files have the same file name?",
+      "options": [
+        "Yes, when they are in different folders",
+        "No, never",
+        "Yes, always in the same folder"
+      ],
+      "correctIndex": 0,
+      "whyCorrect": "Two files can have the same file name when they are in different folders.",
+      "whyWrong": {
+        "1": "They can, when they are in different folders.",
+        "2": "In one folder, each file name must be different."
+      },
+      "hint": "Look at the table on the second Concept part of this lesson."
+    }
+  ],
+  "finished": {
+    "learned": [
+      "A folder is a named place in storage that holds files and other folders.",
+      "A folder inside another folder is a subfolder.",
+      "Folders keep files in order, so you can find them again."
+    ],
+    "nextLessonId": "ff-03"
+  }
+}

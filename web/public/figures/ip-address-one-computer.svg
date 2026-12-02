@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 348 190">
+  <title>Information sent to the IP address of one computer</title>
+  <rect class="dg-box" x="4" y="4" width="340" height="40" rx="6"/>
+  <text class="dg-text" x="174" y="30" text-anchor="middle">Phone</text>
+  <line class="dg-line" x1="40" y1="44" x2="40" y2="73"/><polygon class="dg-arrow" points="33,71 47,71 40,82"/>
+  <text class="dg-text" x="56" y="69">Sent to 192.168.1.5</text>
+  <rect class="dg-box-accent" x="4" y="84" width="340" height="102" rx="6"/>
+  <text class="dg-text" x="174" y="116" text-anchor="middle" font-weight="700">Laptop</text>
+  <text class="dg-text" x="174" y="142" text-anchor="middle">IP address:</text>
+  <text class="dg-text" x="174" y="166" text-anchor="middle" font-weight="700">192.168.1.5</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 214">
+  <title>The same two steps in two orders give two different results</title>
+  <text class="dg-text" x="84" y="22" text-anchor="middle" font-weight="700">Order A</text>
+  <rect class="dg-box" x="4" y="32" width="160" height="40" rx="6"/>
+  <text class="dg-text" x="84" y="58" text-anchor="middle">1 Put on socks</text>
+  <path class="dg-line" d="M84 72 V80"/><path class="dg-arrow" d="M77 78 H91 L84 90 Z"/>
+  <rect class="dg-box" x="4" y="90" width="160" height="40" rx="6"/>
+  <text class="dg-text" x="84" y="116" text-anchor="middle">2 Put on shoes</text>
+  <path class="dg-line" d="M84 130 V138"/><path class="dg-arrow" d="M77 136 H91 L84 148 Z"/>
+  <rect class="dg-box-accent" x="4" y="148" width="160" height="60" rx="6"/>
+  <text class="dg-text" x="84" y="174" text-anchor="middle" font-weight="700">Result:</text>
+  <text class="dg-text" x="84" y="196" text-anchor="middle">it works</text>
+  <text class="dg-text" x="256" y="22" text-anchor="middle" font-weight="700">Order B</text>
+  <rect class="dg-box" x="176" y="32" width="160" height="40" rx="6"/>
+  <text class="dg-text" x="256" y="58" text-anchor="middle">1 Put on shoes</text>
+  <path class="dg-line" d="M256 72 V80"/><path class="dg-arrow" d="M249 78 H263 L256 90 Z"/>
+  <rect class="dg-box" x="176" y="90" width="160" height="40" rx="6"/>
+  <text class="dg-text" x="256" y="116" text-anchor="middle">2 Put on socks</text>
+  <path class="dg-line" d="M256 130 V138"/><path class="dg-arrow" d="M249 136 H263 L256 148 Z"/>
+  <rect class="dg-box-accent" x="176" y="148" width="160" height="60" rx="6"/>
+  <text class="dg-text" x="256" y="174" text-anchor="middle" font-weight="700">Result:</text>
+  <text class="dg-text" x="256" y="196" text-anchor="middle">it does not work</text>
+</svg>

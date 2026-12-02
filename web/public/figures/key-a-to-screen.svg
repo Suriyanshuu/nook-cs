@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 196">
+  <title>The A key becomes the letter A on the screen</title>
+  <rect class="dg-box" x="20" y="4" width="260" height="44" rx="6"/>
+  <text class="dg-text" x="150" y="32" text-anchor="middle">Keyboard: press A</text>
+  <line class="dg-line" x1="150" y1="48" x2="150" y2="62"/>
+  <polygon class="dg-arrow" points="141,60 159,60 150,74"/>
+  <text class="dg-text" x="168" y="66">Input</text>
+  <rect class="dg-on" x="20" y="76" width="260" height="44" rx="6"/>
+  <text class="dg-text-on" x="150" y="104" text-anchor="middle" font-weight="700">Computer</text>
+  <line class="dg-line" x1="150" y1="120" x2="150" y2="134"/>
+  <polygon class="dg-arrow" points="141,132 159,132 150,146"/>
+  <text class="dg-text" x="168" y="138">Output</text>
+  <rect class="dg-box" x="20" y="148" width="260" height="44" rx="6"/>
+  <text class="dg-text" x="150" y="176" text-anchor="middle">Screen: shows A</text>
+</svg>

@@ -1,0 +1,232 @@
+{
+  "id": "bin-02",
+  "moduleId": "binary-numbers",
+  "number": 2,
+  "title": "Place value in binary",
+  "timeRangeMinutes": [
+    10,
+    14
+  ],
+  "objectives": [
+    "You will be able to name the place values of a 4-bit binary number.",
+    "You will be able to find the decimal value of a 4-bit binary number."
+  ],
+  "recap": [
+    {
+      "stem": "How many patterns can 3 bits make?",
+      "options": [
+        "8",
+        "6",
+        "3"
+      ],
+      "correctIndex": 0,
+      "whyCorrect": "3 bits make 2 × 2 × 2 = 8 patterns.",
+      "whyWrong": {
+        "1": "6 is 2 + 2 + 2. Each extra bit multiplies the number of patterns by 2, so 3 bits make 2 × 2 × 2 = 8.",
+        "2": "3 is the number of bits. 3 bits make 8 patterns."
+      },
+      "hint": "Each extra bit doubles the number of patterns."
+    }
+  ],
+  "terms": [
+    {
+      "term": "decimal",
+      "everyday": "A number with a decimal point, for example 2.5.",
+      "cs": "The usual way to write numbers, using the ten digits 0 to 9. Here decimal does not mean a number with a point."
+    },
+    {
+      "term": "place value",
+      "everyday": "The worth of a digit because of where it is in a number.",
+      "cs": "The number that a digit is multiplied by because of its column. In binary, the place values from the right are 1, 2, 4, 8 and so on."
+    }
+  ],
+  "concept": [
+    {
+      "heading": "Place value in decimal",
+      "text": [
+        "Decimal numbers use the ten digits 0 to 9.",
+        "In a decimal number, each column has a place value: 1, 10, 100 and so on.",
+        "For example, 352 is 3 hundreds, 5 tens and 2 ones. 300 + 50 + 2 = 352."
+      ],
+      "table": {
+        "caption": "The decimal number 352 in a place-value table",
+        "head": [
+          "Place value",
+          "100",
+          "10",
+          "1"
+        ],
+        "rows": [
+          [
+            "Digit",
+            "3",
+            "5",
+            "2"
+          ],
+          [
+            "Digit × place value",
+            "300",
+            "50",
+            "2"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Place value in binary",
+      "text": [
+        "Binary numbers use only the digits 0 and 1.",
+        "In binary, the place values from the right are 1, 2, 4 and 8, and each one is 2 times the one on its right.",
+        "To find the decimal value, add the place values of every column that has a 1.",
+        "For example, binary 1011 has a 1 in the 8, 2 and 1 columns.",
+        "8 + 2 + 1 = 11."
+      ],
+      "table": {
+        "caption": "The binary number 1011 in a place-value table",
+        "head": [
+          "Place value",
+          "8",
+          "4",
+          "2",
+          "1"
+        ],
+        "rows": [
+          [
+            "Bit",
+            "1",
+            "0",
+            "1",
+            "1"
+          ],
+          [
+            "Bit × place value",
+            "8",
+            "0",
+            "2",
+            "1"
+          ]
+        ]
+      },
+      "unplugged": "Write 8, 4, 2 and 1 on four cards. Turn a card face up for 1 and face down for 0. Add the numbers on the face-up cards. For example, face up 8 and 1 gives 9, which is binary 1001."
+    }
+  ],
+  "workedExample": [
+    {
+      "label": "Write the place values",
+      "text": "The binary number is 0110. Write the place values 8, 4, 2 and 1 above the four bits.",
+      "table": {
+        "caption": "The binary number 0110",
+        "head": [
+          "Place value",
+          "8",
+          "4",
+          "2",
+          "1"
+        ],
+        "rows": [
+          [
+            "Bit",
+            "0",
+            "1",
+            "1",
+            "0"
+          ]
+        ]
+      }
+    },
+    {
+      "label": "Find the columns with a 1",
+      "text": "The bits in the 4 column and the 2 column are 1. The other bits are 0."
+    },
+    {
+      "label": "Add",
+      "text": "4 + 2 = 6. So binary 0110 is decimal 6."
+    }
+  ],
+  "predictRun": {
+    "code": "print(8 + 0 + 2 + 1)",
+    "options": [
+      "1011",
+      "11",
+      "4"
+    ],
+    "correctIndex": 1,
+    "explanation": "Python adds 8 + 0 + 2 + 1 and shows 11. This is the decimal value of binary 1011.",
+    "expectedOutput": "11"
+  },
+  "yourTurn": {
+    "instructions": "Follow these steps in order.",
+    "steps": [
+      "Find the decimal value of the binary number 0101.",
+      "Type the number in the box. Then press Check my answer."
+    ],
+    "answers": [
+      "5"
+    ],
+    "successCriterion": "Your answer is the decimal value of binary 0101.",
+    "hints": [
+      "The place values from the left are 8, 4, 2 and 1.",
+      "The bits in the 4 column and the 1 column are 1."
+    ],
+    "solution": "5. 4 + 1 = 5."
+  },
+  "check": [
+    {
+      "stem": "What are the binary place values, starting from the right?",
+      "options": [
+        "1, 10, 100, 1000",
+        "1, 2, 4, 8",
+        "2, 4, 6, 8"
+      ],
+      "correctIndex": 1,
+      "whyCorrect": "Each binary place value is 2 times the place value on its right: 1, 2, 4, 8.",
+      "whyWrong": {
+        "0": "1, 10, 100, 1000 are the decimal place values. Binary place values multiply by 2 each time.",
+        "2": "2, 4, 6, 8 adds 2 each time. Binary place values multiply by 2 each time: 1, 2, 4, 8."
+      },
+      "hint": "Start at 1. Multiply by 2 for each column to the left."
+    },
+    {
+      "stem": "What is the decimal value of binary 1001?",
+      "options": [
+        "1001",
+        "2",
+        "9"
+      ],
+      "correctIndex": 2,
+      "whyCorrect": "The bits in the 8 column and the 1 column are 1. 8 + 1 = 9.",
+      "whyWrong": {
+        "0": "1001 is how the number is written in binary. Its decimal value is 8 + 1 = 9.",
+        "1": "There are two 1s, but each 1 has a different place value: 8 and 1. 8 + 1 = 9."
+      },
+      "hint": "Write 8, 4, 2, 1 above the bits."
+    },
+    {
+      "stem": "What is the decimal value of binary 1111?",
+      "options": [
+        "15",
+        "4",
+        "1111"
+      ],
+      "correctIndex": 0,
+      "whyCorrect": "Every column has a 1. 8 + 4 + 2 + 1 = 15.",
+      "whyWrong": {
+        "1": "4 is the number of bits. Add the place values: 8 + 4 + 2 + 1 = 15.",
+        "2": "1111 is the binary form. Its decimal value is 8 + 4 + 2 + 1 = 15."
+      },
+      "hint": "Every column has a 1, so add every place value."
+    }
+  ],
+  "extra": {
+    "title": "Bigger binary numbers",
+    "themed": false,
+    "body": "The place values continue to the left: 16, 32, 64, 128.\n\nFor example, binary 10000 is decimal 16.\n\nBinary 11111111 has eight bits. Its decimal value is 128 + 64 + 32 + 16 + 8 + 4 + 2 + 1 = 255."
+  },
+  "finished": {
+    "learned": [
+      "The binary place values from the right are 1, 2, 4 and 8.",
+      "To find the decimal value, add the place values of the columns that have a 1."
+    ],
+    "nextLessonId": "bin-03"
+  }
+}

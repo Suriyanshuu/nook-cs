@@ -1,0 +1,172 @@
+{
+  "id": "net-02",
+  "moduleId": "networks-and-the-internet",
+  "number": 2,
+  "title": "Addresses and packets",
+  "timeRangeMinutes": [
+    8,
+    12
+  ],
+  "objectives": [
+    "You will be able to say what an IP address is.",
+    "You will be able to say why a file is sent as packets."
+  ],
+  "recap": [
+    {
+      "stem": "What does a router do in a home?",
+      "options": [
+        "It connects the devices to each other and to the internet",
+        "It is a type of speaker",
+        "It keeps files"
+      ],
+      "correctIndex": 0,
+      "whyCorrect": "A router connects the devices in a home network to each other and to the internet.",
+      "whyWrong": {
+        "1": "A speaker plays sound. A router connects devices.",
+        "2": "Storage keeps files. A router connects devices."
+      },
+      "hint": "Lesson 1 of this module explains routers."
+    }
+  ],
+  "terms": [
+    {
+      "term": "IP address",
+      "cs": "A number that names one computer on a network, for example 192.168.1.5. Information is sent to this number."
+    },
+    {
+      "term": "packet",
+      "everyday": "A small parcel.",
+      "cs": "A small piece of information that is sent across a network. A large file is sent as many packets."
+    }
+  ],
+  "concept": [
+    {
+      "heading": "Every computer has an address",
+      "text": [
+        "Every computer in a network has an IP address.",
+        "An IP address is a number, for example 192.168.1.5.",
+        "Information is sent to an IP address, so that it arrives at the right computer."
+      ],
+      "figure": {
+        "src": "figures/ip-address-one-computer.svg",
+        "alt": "A phone sends information to the IP address 192.168.1.5. This address belongs to one laptop, and the information arrives at that laptop.",
+        "caption": "Information is sent to an IP address. It arrives at the computer with that address."
+      },
+      "comparison": {
+        "like": "An IP address is similar to a postal address on a letter. The address shows where the letter must go.",
+        "difference": "A postal address names a building. An IP address names one computer, and it can change when the computer joins another network."
+      }
+    },
+    {
+      "heading": "Information is sent in packets",
+      "text": [
+        "A large file is split into many small pieces called packets.",
+        "Each packet has the IP address of the computer that must receive it.",
+        "The packets can travel by different routes and arrive in a different order.",
+        "The receiving computer puts the packets back in the right order."
+      ],
+      "figure": {
+        "src": "figures/packets-with-addresses.svg",
+        "alt": "A photo on your phone is split into 1000 packets. Packet 1, packet 2 and packet 1000 each show the IP address of the friend. The friend's phone puts the packets back in order.",
+        "caption": "Each packet has the IP address of the receiver. The receiving phone puts the packets in order."
+      }
+    }
+  ],
+  "workedExample": [
+    {
+      "label": "Send a photo",
+      "text": "You send a photo from your phone to a friend."
+    },
+    {
+      "label": "Split",
+      "text": "The phone splits the photo into 1000 packets. Each packet has the IP address of the friend's phone."
+    },
+    {
+      "label": "Travel",
+      "text": "The packets travel across the networks, some by different routes."
+    },
+    {
+      "label": "Join",
+      "text": "The friend's phone receives all 1000 packets and puts them back in order. The photo appears.",
+      "figure": {
+        "src": "figures/packets-routes-rejoin.svg",
+        "alt": "Here 3 packets stand for the 1000 packets. Packets 1, 2 and 3 are sent in order. They take different routes and arrive as 2, 1 and 3. They are put back as 1, 2 and 3.",
+        "caption": "Here 3 packets stand for the 1000 packets. The numbers let the phone put them back in order."
+      }
+    }
+  ],
+  "yourTurn": {
+    "instructions": "Follow these steps in order.",
+    "steps": [
+      "Read the example: a file is split into small pieces that are sent across a network.",
+      "Find the word for one of these small pieces.",
+      "Type the word in the box. Then press Check my answer."
+    ],
+    "answers": [
+      "packet",
+      "a packet",
+      "packets"
+    ],
+    "successCriterion": "Your answer is the word for a small piece of information that is sent across a network.",
+    "hints": [
+      "Look at the second Concept part of this lesson.",
+      "The word also means a small parcel."
+    ],
+    "solution": "packet. A file is sent across a network as many packets."
+  },
+  "check": [
+    {
+      "stem": "What is an IP address?",
+      "options": [
+        "A number that names one computer on a network",
+        "The name of a file",
+        "A type of cable"
+      ],
+      "correctIndex": 0,
+      "whyCorrect": "An IP address is a number that names one computer on a network, for example 192.168.1.5.",
+      "whyWrong": {
+        "1": "A file has a name. An IP address names a computer.",
+        "2": "An IP address is a number, not a cable."
+      },
+      "hint": "Look at the first Concept part of this lesson."
+    },
+    {
+      "stem": "Why does each packet have an IP address?",
+      "options": [
+        "So that it arrives at the right computer",
+        "So that it is larger",
+        "So that it is deleted"
+      ],
+      "correctIndex": 0,
+      "whyCorrect": "The IP address shows which computer must receive the packet.",
+      "whyWrong": {
+        "1": "The IP address does not make a packet larger in a useful way.",
+        "2": "The IP address does not delete a packet."
+      },
+      "hint": "Look at the second Concept part of this lesson."
+    },
+    {
+      "stem": "The packets of a file arrive in a different order. What happens?",
+      "options": [
+        "The file is lost",
+        "The receiving computer puts them back in order",
+        "The file is sent again from the start"
+      ],
+      "correctIndex": 1,
+      "whyCorrect": "The receiving computer puts the packets back in the right order.",
+      "whyWrong": {
+        "0": "The file is not lost. The packets are put back in order.",
+        "2": "The packets that arrived are kept and put in order."
+      },
+      "hint": "Look at the second Concept part of this lesson."
+    }
+  ],
+  "finished": {
+    "learned": [
+      "An IP address is a number that names one computer on a network.",
+      "A large file is sent as many packets.",
+      "The receiving computer puts the packets back in order."
+    ],
+    "nextLessonId": "net-03"
+  }
+}

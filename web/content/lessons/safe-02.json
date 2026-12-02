@@ -1,0 +1,179 @@
+{
+  "id": "safe-02",
+  "moduleId": "staying-safe-online",
+  "number": 2,
+  "title": "Personal information",
+  "timeRangeMinutes": [
+    8,
+    12
+  ],
+  "objectives": [
+    "You will be able to name examples of personal information.",
+    "You will be able to say what a privacy setting does."
+  ],
+  "recap": [
+    {
+      "stem": "What makes a password strong?",
+      "options": [
+        "It is long and is not a name or a birthday",
+        "It is your name",
+        "It is short"
+      ],
+      "correctIndex": 0,
+      "whyCorrect": "A strong password is long, at least 12 letters, digits or symbols, and is not a name or a birthday.",
+      "whyWrong": {
+        "1": "Other people can guess a name.",
+        "2": "Other people can guess a short password."
+      },
+      "hint": "Lesson 1 of this module explains passwords."
+    }
+  ],
+  "terms": [
+    {
+      "term": "personal information",
+      "cs": "Information about you that other people can use to find you or to pretend to be you, for example your address or your phone number."
+    },
+    {
+      "term": "privacy setting",
+      "cs": "A setting that chooses who can see your information on a website or in a program."
+    }
+  ],
+  "concept": [
+    {
+      "heading": "Information to keep private",
+      "text": [
+        "Personal information is information that other people can use to find you or to pretend to be you.",
+        "Your home address, phone number, date of birth and Aadhaar number are personal information.",
+        "Bank details and passwords are also personal information.",
+        "Share personal information only with people and websites that you trust and that need it."
+      ],
+      "table": {
+        "caption": "Personal information",
+        "head": [
+          "Information",
+          "Share in public?"
+        ],
+        "rows": [
+          [
+            "Your first name",
+            "Sometimes"
+          ],
+          [
+            "Your home address",
+            "No"
+          ],
+          [
+            "Your phone number",
+            "No"
+          ],
+          [
+            "Your Aadhaar number",
+            "No"
+          ],
+          [
+            "Your bank details",
+            "No"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Privacy settings",
+      "text": [
+        "A privacy setting chooses who can see your information on a website.",
+        "For example, a photo can be visible to everyone, to friends only, or to you only.",
+        "Check the privacy settings of each account when you make it."
+      ]
+    }
+  ],
+  "workedExample": [
+    {
+      "label": "The post",
+      "text": "You want to post a photo of your new school on a website."
+    },
+    {
+      "label": "Check the photo",
+      "text": "The photo shows the name of the school. Other people can use it to find you."
+    },
+    {
+      "label": "Choose the setting",
+      "text": "You set the privacy setting of the photo to \"friends only\"."
+    },
+    {
+      "label": "The result",
+      "text": "Only your friends on the website can see the photo."
+    }
+  ],
+  "yourTurn": {
+    "instructions": "Follow these steps in order.",
+    "steps": [
+      "Read the 3 examples: A. your favourite colour  B. your home address  C. the name of a film you like.",
+      "Find the one that is personal information that you must keep private.",
+      "Type its letter, A, B or C, in the box. Then press Check my answer."
+    ],
+    "answers": [
+      "b"
+    ],
+    "successCriterion": "Your answer is the letter of the information that other people can use to find you.",
+    "hints": [
+      "Look at the table on the first Concept part of this lesson.",
+      "Which example shows where you live?"
+    ],
+    "solution": "B. Your home address shows where you live, so keep it private."
+  },
+  "check": [
+    {
+      "stem": "Which of these is personal information to keep private?",
+      "options": [
+        "Your phone number",
+        "The weather today",
+        "The name of a famous book"
+      ],
+      "correctIndex": 0,
+      "whyCorrect": "Other people can use your phone number to contact you or to pretend to be you.",
+      "whyWrong": {
+        "1": "The weather is not information about you.",
+        "2": "The name of a book is not information about you."
+      },
+      "hint": "Look at the table on the first Concept part of this lesson."
+    },
+    {
+      "stem": "What does a privacy setting do?",
+      "options": [
+        "It chooses who can see your information",
+        "It makes the screen brighter",
+        "It deletes your account"
+      ],
+      "correctIndex": 0,
+      "whyCorrect": "A privacy setting chooses who can see your information on a website.",
+      "whyWrong": {
+        "1": "Screen brightness is a different setting.",
+        "2": "A privacy setting does not delete your account."
+      },
+      "hint": "Look at the second Concept part of this lesson."
+    },
+    {
+      "stem": "A website for a game asks for your Aadhaar number. What do you do?",
+      "options": [
+        "Type it in",
+        "Do not give it, because a game does not need it",
+        "Post it in public"
+      ],
+      "correctIndex": 1,
+      "whyCorrect": "Share personal information only with websites that need it. A game does not need your Aadhaar number.",
+      "whyWrong": {
+        "0": "A game does not need your Aadhaar number, so keep it private.",
+        "2": "Never post your Aadhaar number in public."
+      },
+      "hint": "Ask: does this website need this information?"
+    }
+  ],
+  "finished": {
+    "learned": [
+      "Personal information is information that people can use to find you or to pretend to be you.",
+      "Share it only with people and websites that you trust and that need it.",
+      "A privacy setting chooses who can see your information."
+    ],
+    "nextLessonId": "safe-03"
+  }
+}

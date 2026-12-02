@@ -1,0 +1,196 @@
+{
+  "id": "net-01",
+  "moduleId": "networks-and-the-internet",
+  "number": 1,
+  "title": "What a network is",
+  "timeRangeMinutes": [
+    8,
+    12
+  ],
+  "objectives": [
+    "You will be able to say what a network is.",
+    "You will be able to say what a router does."
+  ],
+  "recap": [
+    {
+      "stem": "Which of these is an output device?",
+      "options": [
+        "A keyboard",
+        "A screen",
+        "A microphone"
+      ],
+      "correctIndex": 1,
+      "whyCorrect": "A screen shows output, so it is an output device.",
+      "whyWrong": {
+        "0": "A keyboard sends input, so it is an input device.",
+        "2": "A microphone sends sound as input, so it is an input device."
+      },
+      "hint": "Module 1, Lesson 1 explains input and output."
+    }
+  ],
+  "terms": [
+    {
+      "term": "network",
+      "everyday": "A group of people who know each other.",
+      "cs": "Two or more computers that are connected, so that they can send information to each other."
+    },
+    {
+      "term": "router",
+      "cs": "A device that connects the computers in a home network to each other and to the internet."
+    },
+    {
+      "term": "internet",
+      "cs": "The network that connects networks all over the world."
+    }
+  ],
+  "concept": [
+    {
+      "heading": "Computers that are connected",
+      "text": [
+        "A network is two or more computers that are connected.",
+        "Computers in a network can send information to each other, for example a file or a message.",
+        "Computers connect to a network with a cable or without a cable, by radio signals.",
+        "Wi-Fi is the name of a common way to connect without a cable."
+      ],
+      "figure": {
+        "src": "figures/devices-cable-radio.svg",
+        "alt": "A laptop has a line labelled cable to a printer and a dashed line labelled radio signals (Wi-Fi) to a phone. The three devices send files and messages to each other.",
+        "caption": "A network connects computers with a cable or with radio signals. The computers send information to each other."
+      }
+    },
+    {
+      "heading": "The router",
+      "text": [
+        "In a home, a device called a router connects the computers and phones to each other.",
+        "The router also connects the home network to the internet.",
+        "Lesson 3 of this module explains the internet in more detail."
+      ],
+      "figure": {
+        "src": "figures/home-network-router.svg",
+        "alt": "Four devices (laptop, phone, printer and television) each have a line to one router. The router has a line to the internet.",
+        "caption": "Every device in the home connects to the router. The router connects the home to the internet."
+      },
+      "table": {
+        "caption": "A home network",
+        "head": [
+          "Device",
+          "Connects to the router with"
+        ],
+        "rows": [
+          [
+            "Laptop",
+            "Wi-Fi"
+          ],
+          [
+            "Phone",
+            "Wi-Fi"
+          ],
+          [
+            "Printer",
+            "Wi-Fi or a cable"
+          ],
+          [
+            "Television",
+            "Wi-Fi or a cable"
+          ]
+        ]
+      }
+    }
+  ],
+  "workedExample": [
+    {
+      "label": "The task",
+      "text": "You want to print a document from your laptop on the printer in another room."
+    },
+    {
+      "label": "Connect",
+      "text": "The laptop and the printer are both connected to the router by Wi-Fi. They are in the same network."
+    },
+    {
+      "label": "Send",
+      "text": "You press Print. The laptop sends the document to the router."
+    },
+    {
+      "label": "Receive",
+      "text": "The router sends the document to the printer, and the printer prints it.",
+      "figure": {
+        "src": "figures/print-via-router.svg",
+        "alt": "The laptop sends the document to the router (1), and the router sends it on to the printer (2). The printer prints it.",
+        "caption": "The document goes through the router. The laptop does not send it straight to the printer."
+      }
+    }
+  ],
+  "yourTurn": {
+    "instructions": "Follow these steps in order.",
+    "steps": [
+      "Read the example: a laptop and a phone are connected, so they can send information to each other.",
+      "Find the word for two or more computers that are connected.",
+      "Type the word in the box. Then press Check my answer."
+    ],
+    "answers": [
+      "network",
+      "a network"
+    ],
+    "successCriterion": "Your answer is the word for computers that are connected.",
+    "hints": [
+      "Look at the first Concept part of this lesson.",
+      "The word starts with net."
+    ],
+    "solution": "network. A laptop and a phone that are connected make a network."
+  },
+  "check": [
+    {
+      "stem": "What is a network?",
+      "options": [
+        "Two or more computers that are connected",
+        "One computer with no connections",
+        "A type of screen"
+      ],
+      "correctIndex": 0,
+      "whyCorrect": "A network is two or more computers that are connected, so that they can send information to each other.",
+      "whyWrong": {
+        "1": "A network needs at least two computers that are connected.",
+        "2": "A screen is an output device, not a network."
+      },
+      "hint": "Look at the first Concept part of this lesson."
+    },
+    {
+      "stem": "What does a router do in a home?",
+      "options": [
+        "It connects the devices to each other and to the internet",
+        "It prints documents",
+        "It stores photos"
+      ],
+      "correctIndex": 0,
+      "whyCorrect": "A router connects the devices in a home network to each other and to the internet.",
+      "whyWrong": {
+        "1": "A printer prints documents. The router sends documents to the printer.",
+        "2": "Storage keeps photos. The router sends information between devices."
+      },
+      "hint": "Look at the second Concept part of this lesson."
+    },
+    {
+      "stem": "What is Wi-Fi?",
+      "options": [
+        "A way to connect to a network without a cable",
+        "A type of keyboard",
+        "A program for writing"
+      ],
+      "correctIndex": 0,
+      "whyCorrect": "Wi-Fi is a common way to connect to a network by radio signals, without a cable.",
+      "whyWrong": {
+        "1": "A keyboard is an input device. Wi-Fi is a way to connect.",
+        "2": "Wi-Fi is a way to connect, not a program."
+      },
+      "hint": "Look at the first Concept part of this lesson."
+    }
+  ],
+  "finished": {
+    "learned": [
+      "A network is two or more computers that are connected.",
+      "A router connects the devices in a home network to each other and to the internet.",
+      "Wi-Fi connects devices to a network without a cable."
+    ],
+    "nextLessonId": "net-02"
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "id": "iac-02",
+  "moduleId": "inside-a-computer",
+  "number": 2,
+  "title": "Parts that work together",
+  "timeRangeMinutes": [
+    8,
+    12
+  ],
+  "objectives": [
+    "You will be able to name the main parts inside a computer.",
+    "You will be able to say what the motherboard and the power supply do."
+  ],
+  "recap": [
+    {
+      "stem": "What does the processor do?",
+      "options": [
+        "It follows instructions",
+        "It keeps files",
+        "It plays sound"
+      ],
+      "correctIndex": 0,
+      "whyCorrect": "The processor follows the instructions of a program, one after another.",
+      "whyWrong": {
+        "1": "Storage keeps files. The processor follows instructions.",
+        "2": "A speaker plays sound. The processor follows instructions."
+      },
+      "hint": "The processor is also called the CPU."
+    }
+  ],
+  "terms": [
+    {
+      "term": "motherboard",
+      "cs": "The main board inside a computer. The processor, memory and storage are connected to it."
+    },
+    {
+      "term": "power supply",
+      "cs": "The part of a computer that takes electricity from the wall socket and gives it to the other parts."
+    }
+  ],
+  "concept": [
+    {
+      "heading": "The main parts",
+      "text": [
+        "Inside a computer there are 5 main parts.",
+        "They are the processor, memory, storage, the motherboard and the power supply.",
+        "Each part has one job."
+      ],
+      "table": {
+        "caption": "The main parts inside a computer and their jobs",
+        "head": [
+          "Part",
+          "Job"
+        ],
+        "rows": [
+          [
+            "Processor",
+            "Follows instructions"
+          ],
+          [
+            "Memory",
+            "Holds information that is in use now"
+          ],
+          [
+            "Storage",
+            "Keeps files when the computer is switched off"
+          ],
+          [
+            "Motherboard",
+            "Connects the parts"
+          ],
+          [
+            "Power supply",
+            "Gives electricity to the parts"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "How the parts are connected",
+      "text": [
+        "The motherboard is the main board inside a computer.",
+        "The processor, memory and storage are all plugged into the motherboard.",
+        "Information moves between the parts along thin metal lines on the motherboard.",
+        "The power supply gives electricity to every part."
+      ],
+      "figure": {
+        "src": "figures/computer-parts-motherboard.svg",
+        "alt": "The processor, memory and storage sit inside the motherboard and join along thin metal lines. The power supply is outside and gives electricity to every part.",
+        "caption": "The parts plug into the motherboard. The power supply gives them electricity."
+      }
+    }
+  ],
+  "workedExample": [
+    {
+      "label": "Switch on",
+      "text": "You press the power button. The power supply gives electricity to the motherboard and the other parts."
+    },
+    {
+      "label": "Open a program",
+      "text": "You open a program. The program is copied from storage into memory, along the motherboard."
+    },
+    {
+      "label": "Follow instructions",
+      "text": "The processor follows the instructions of the program. It takes them from memory."
+    },
+    {
+      "label": "Show the result",
+      "text": "The result goes along the motherboard to the screen."
+    }
+  ],
+  "yourTurn": {
+    "instructions": "Follow these steps in order.",
+    "steps": [
+      "Read the job: gives electricity to every part of the computer.",
+      "Find the part that does this job.",
+      "Type the name of the part in the box. Then press Check my answer."
+    ],
+    "answers": [
+      "power supply",
+      "the power supply"
+    ],
+    "successCriterion": "Your answer names the part that gives electricity to the other parts.",
+    "hints": [
+      "Look at the table on the first Concept part of this lesson.",
+      "The name of the part has two words. The first word is power."
+    ],
+    "solution": "power supply. The power supply takes electricity from the wall socket and gives it to the other parts."
+  },
+  "check": [
+    {
+      "stem": "Which part connects the processor, memory and storage?",
+      "options": [
+        "The power supply",
+        "The motherboard",
+        "The keyboard"
+      ],
+      "correctIndex": 1,
+      "whyCorrect": "The processor, memory and storage are all plugged into the motherboard.",
+      "whyWrong": {
+        "0": "The power supply gives electricity. It does not connect the parts.",
+        "2": "The keyboard is an input device outside the computer."
+      },
+      "hint": "It is the main board inside a computer."
+    },
+    {
+      "stem": "Which part gives electricity to the other parts?",
+      "options": [
+        "The power supply",
+        "The processor",
+        "Storage"
+      ],
+      "correctIndex": 0,
+      "whyCorrect": "The power supply takes electricity from the wall socket and gives it to the other parts.",
+      "whyWrong": {
+        "1": "The processor follows instructions. It needs electricity from another part.",
+        "2": "Storage keeps files. It needs electricity from another part."
+      },
+      "hint": "The name of the part has the word power in it."
+    },
+    {
+      "stem": "You open a program. Where is the program copied from?",
+      "options": [
+        "From the screen into memory",
+        "From memory into storage",
+        "From storage into memory"
+      ],
+      "correctIndex": 2,
+      "whyCorrect": "Opening a program copies it from storage into memory. Then the processor follows its instructions.",
+      "whyWrong": {
+        "0": "The screen is an output device. It does not keep programs.",
+        "1": "Copying from memory into storage is saving, not opening."
+      },
+      "hint": "Programs are kept in storage when the computer is switched off."
+    }
+  ],
+  "finished": {
+    "learned": [
+      "The 5 main parts are the processor, memory, storage, the motherboard and the power supply.",
+      "The motherboard connects the parts.",
+      "The power supply gives electricity to every part."
+    ],
+    "nextLessonId": "iac-03"
+  }
+}

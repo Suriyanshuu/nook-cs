@@ -1,0 +1,212 @@
+{
+  "id": "iac-01",
+  "moduleId": "inside-a-computer",
+  "number": 1,
+  "title": "The processor",
+  "timeRangeMinutes": [
+    8,
+    12
+  ],
+  "objectives": [
+    "You will be able to say what the processor does.",
+    "You will be able to say why a processor is fast."
+  ],
+  "recap": [
+    {
+      "stem": "Which part of a computer holds the information that is in use now?",
+      "options": [
+        "Storage",
+        "Memory",
+        "The screen"
+      ],
+      "correctIndex": 1,
+      "whyCorrect": "Memory holds the information that the computer is using now.",
+      "whyWrong": {
+        "0": "Storage keeps files when the computer is switched off. Memory holds the information in use now.",
+        "2": "The screen is an output device. It shows information but does not hold it."
+      },
+      "hint": "One part is emptied when the computer is switched off."
+    }
+  ],
+  "terms": [
+    {
+      "term": "processor",
+      "everyday": "A machine that changes one thing into another, for example a food processor.",
+      "cs": "The part of a computer that follows instructions, one after another. It is also called the CPU."
+    },
+    {
+      "term": "chip",
+      "everyday": "A small piece broken off something, or a fried piece of potato.",
+      "cs": "A small, flat piece of material with millions of tiny electrical parts on it."
+    }
+  ],
+  "concept": [
+    {
+      "heading": "What the processor does",
+      "text": [
+        "The processor is the part of a computer that follows instructions.",
+        "A program is a list of instructions, and the processor follows them one after another.",
+        "The processor is also called the CPU.",
+        "CPU stands for central processing unit."
+      ],
+      "figure": {
+        "src": "figures/processor-follows-instructions.svg",
+        "alt": "Three boxes for instruction 1, instruction 2 and instruction 3 point to one box called the processor, or CPU. The processor follows them one after another.",
+        "caption": "The processor follows the instructions of a program in order."
+      }
+    },
+    {
+      "heading": "A processor is a chip",
+      "text": [
+        "A processor is a chip about the size of a postage stamp.",
+        "The chip has billions of tiny electrical switches on it.",
+        "A modern processor follows billions of simple instructions each second.",
+        "Each instruction does one small job, for example adding two numbers."
+      ],
+      "table": {
+        "caption": "Examples of simple instructions",
+        "head": [
+          "Instruction",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Add two numbers",
+            "2 + 3 gives 5"
+          ],
+          [
+            "Compare two numbers",
+            "Is 7 bigger than 4? Yes"
+          ],
+          [
+            "Copy a number",
+            "Copy 9 into memory"
+          ]
+        ]
+      }
+    }
+  ],
+  "workedExample": [
+    {
+      "label": "The program",
+      "text": "A calculator program has 3 instructions: take the number 4, add 5, show the result."
+    },
+    {
+      "label": "Instruction 1",
+      "text": "The processor takes the number 4 from memory."
+    },
+    {
+      "label": "Instruction 2",
+      "text": "The processor adds 5. The result is 9."
+    },
+    {
+      "label": "Instruction 3",
+      "text": "The processor sends 9 to the screen. The screen shows 9.",
+      "table": {
+        "caption": "What the processor does with each instruction",
+        "head": [
+          "Instruction",
+          "Action",
+          "Number"
+        ],
+        "rows": [
+          [
+            "1",
+            "Takes 4",
+            "4"
+          ],
+          [
+            "2",
+            "Adds 5",
+            "9"
+          ],
+          [
+            "3",
+            "Shows 9",
+            "9"
+          ]
+        ]
+      }
+    }
+  ],
+  "yourTurn": {
+    "instructions": "Follow these steps in order.",
+    "steps": [
+      "Read the list: keyboard, processor, screen.",
+      "Find the part that follows the instructions of a program.",
+      "Type its name in the box. Then press Check my answer."
+    ],
+    "answers": [
+      "processor",
+      "the processor",
+      "cpu",
+      "the cpu"
+    ],
+    "successCriterion": "Your answer names the part that follows instructions.",
+    "hints": [
+      "A keyboard is an input device. A screen is an output device.",
+      "The part that follows instructions is also called the CPU."
+    ],
+    "solution": "processor. The processor follows the instructions of a program, one after another."
+  },
+  "check": [
+    {
+      "stem": "What does the processor do?",
+      "options": [
+        "It keeps files when the computer is switched off",
+        "It follows instructions",
+        "It shows pictures"
+      ],
+      "correctIndex": 1,
+      "whyCorrect": "The processor follows the instructions of a program, one after another.",
+      "whyWrong": {
+        "0": "Storage keeps files when the computer is switched off.",
+        "2": "The screen shows pictures. The screen is an output device."
+      },
+      "hint": "Look at the first Concept part of this lesson."
+    },
+    {
+      "stem": "What is another name for the processor?",
+      "options": [
+        "CPU",
+        "The screen",
+        "Memory"
+      ],
+      "correctIndex": 0,
+      "whyCorrect": "The processor is also called the CPU, which stands for central processing unit.",
+      "whyWrong": {
+        "1": "The screen is an output device. It is a different part.",
+        "2": "Memory holds information in use now. It is a different part."
+      },
+      "hint": "The name stands for central processing unit."
+    },
+    {
+      "stem": "How many simple instructions can a modern processor follow each second?",
+      "options": [
+        "About 10",
+        "About 1000",
+        "Billions"
+      ],
+      "correctIndex": 2,
+      "whyCorrect": "A modern processor follows billions of simple instructions each second.",
+      "whyWrong": {
+        "0": "A processor is much faster than 10 instructions each second.",
+        "1": "A processor is much faster than 1000 instructions each second."
+      },
+      "hint": "The number is very large."
+    }
+  ],
+  "extra": {
+    "title": "Processors in other devices",
+    "themed": false,
+    "body": "Phones, washing machines and cars also have processors.\n\nEach of these processors follows the instructions of a program."
+  },
+  "finished": {
+    "learned": [
+      "The processor follows instructions, one after another.",
+      "The processor is also called the CPU.",
+      "A processor is a chip that follows billions of simple instructions each second."
+    ],
+    "nextLessonId": "iac-02"
+  }
+}

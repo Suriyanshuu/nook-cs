@@ -1,0 +1,203 @@
+{
+  "id": "wcd-01",
+  "moduleId": "what-a-computer-does",
+  "number": 1,
+  "title": "Input and output",
+  "timeRangeMinutes": [
+    8,
+    12
+  ],
+  "objectives": [
+    "You will be able to say what input means for a computer.",
+    "You will be able to say what output means for a computer.",
+    "You will be able to name one input device and one output device."
+  ],
+  "terms": [
+    {
+      "term": "input",
+      "everyday": "Something that is put into a thing.",
+      "cs": "Information that goes into a computer, for example a key press on a keyboard or a click with a mouse."
+    },
+    {
+      "term": "output",
+      "everyday": "The amount that something produces.",
+      "cs": "Information that comes out of a computer, for example text on a screen or sound from a speaker."
+    },
+    {
+      "term": "device",
+      "everyday": "A tool or machine made for one job.",
+      "cs": "A part of a computer that you can touch, for example a keyboard, a mouse or a screen."
+    }
+  ],
+  "concept": [
+    {
+      "heading": "Information goes in",
+      "text": [
+        "A computer is a machine that works with information.",
+        "Information that goes into a computer is called input.",
+        "A device is a part of a computer that you can touch.",
+        "An input device sends input to the computer, for example a keyboard.",
+        "A mouse, a touch screen and a microphone are also input devices."
+      ],
+      "figure": {
+        "src": "figures/input-devices.svg",
+        "alt": "A keyboard, a mouse, a touch screen and a microphone are input devices. Each sends input to the computer. An arrow points down from the four input devices to the computer.",
+        "caption": "Input devices send input to the computer."
+      },
+      "unplugged": "Write the letters A, B and C on three pieces of paper. Give the papers to another person, one at a time. Each paper is one piece of input."
+    },
+    {
+      "heading": "Information comes out",
+      "text": [
+        "Information that comes out of a computer is called output.",
+        "An output device shows or plays output.",
+        "A screen is an output device that shows text and pictures.",
+        "A speaker and a printer are also output devices."
+      ],
+      "table": {
+        "caption": "Examples of input devices and output devices",
+        "head": [
+          "Device",
+          "Input or output",
+          "What goes in or comes out"
+        ],
+        "rows": [
+          [
+            "Keyboard",
+            "Input",
+            "Key presses"
+          ],
+          [
+            "Mouse",
+            "Input",
+            "Movements and clicks"
+          ],
+          [
+            "Microphone",
+            "Input",
+            "Sound"
+          ],
+          [
+            "Screen",
+            "Output",
+            "Text and pictures"
+          ],
+          [
+            "Speaker",
+            "Output",
+            "Sound"
+          ],
+          [
+            "Printer",
+            "Output",
+            "Text and pictures on paper"
+          ]
+        ]
+      },
+      "comparison": {
+        "like": "A computer that receives input and gives output is similar to a person who hears a question and says an answer.",
+        "difference": "A person can choose what to say. A computer gives output only by following steps that a person wrote for it."
+      }
+    }
+  ],
+  "workedExample": [
+    {
+      "label": "Input",
+      "text": "You press the A key on the keyboard. The key press is input. It goes from the keyboard into the computer."
+    },
+    {
+      "label": "Inside the computer",
+      "text": "The computer receives the key press. It finds the shape of the letter A."
+    },
+    {
+      "label": "Output",
+      "text": "The screen shows the letter A. The letter on the screen is output.",
+      "figure": {
+        "src": "figures/key-a-to-screen.svg",
+        "alt": "The A key on the keyboard sends input to the computer. The computer sends output to the screen. The screen shows the letter A.",
+        "caption": "The key press goes in as input. The letter A comes out on the screen."
+      }
+    }
+  ],
+  "yourTurn": {
+    "instructions": "Follow these steps in order.",
+    "steps": [
+      "Read the example: a person says the word hello into a microphone. The computer shows the word hello on the screen.",
+      "Find the output device in the example.",
+      "Type the name of that device in the box. Then press Check my answer."
+    ],
+    "answers": [
+      "screen",
+      "the screen",
+      "a screen",
+      "monitor",
+      "the monitor"
+    ],
+    "successCriterion": "Your answer is the name of the output device in the example.",
+    "hints": [
+      "An output device shows or plays information that comes out of the computer.",
+      "There are two devices in the example: a microphone and a screen. The microphone sends sound into the computer."
+    ],
+    "solution": "screen"
+  },
+  "check": [
+    {
+      "stem": "Which of these is an input device?",
+      "options": [
+        "Keyboard",
+        "Screen",
+        "Speaker"
+      ],
+      "correctIndex": 0,
+      "whyCorrect": "A keyboard sends key presses into the computer. Information that goes in is input.",
+      "whyWrong": {
+        "1": "A screen shows text and pictures that come out of the computer. That is output, not input.",
+        "2": "A speaker plays sound that comes out of the computer. That is output, not input."
+      },
+      "hint": "Input is information that goes into the computer."
+    },
+    {
+      "stem": "A printer puts text on paper. What is the text on the paper?",
+      "options": [
+        "Input",
+        "Output",
+        "A device"
+      ],
+      "correctIndex": 1,
+      "whyCorrect": "The text comes out of the computer, so it is output.",
+      "whyWrong": {
+        "0": "Input goes into the computer. The text on the paper comes out of the computer, so it is output.",
+        "2": "The printer is a device. The text on the paper is information that comes out of the computer."
+      },
+      "hint": "Ask yourself: does the text go into the computer or come out of it?"
+    },
+    {
+      "stem": "You speak into a microphone. What is your voice for the computer?",
+      "options": [
+        "Output",
+        "A screen",
+        "Input"
+      ],
+      "correctIndex": 2,
+      "whyCorrect": "Your voice goes into the computer through the microphone, so it is input.",
+      "whyWrong": {
+        "0": "Output comes out of the computer. Your voice goes into the computer, so it is input.",
+        "1": "A screen is an output device. Your voice is information that goes into the computer."
+      },
+      "hint": "Does your voice go into the computer or come out of it?"
+    }
+  ],
+  "extra": {
+    "title": "Devices that do both",
+    "themed": false,
+    "body": "Some devices are input devices and output devices at the same time.\n\nA touch screen shows pictures, so it is an output device. It also detects the touch of your finger, so it is an input device.\n\nA headset has a speaker for output and a microphone for input."
+  },
+  "finished": {
+    "learned": [
+      "Input is information that goes into a computer.",
+      "Output is information that comes out of a computer.",
+      "A keyboard is an input device and a screen is an output device."
+    ],
+    "nextLessonId": "wcd-02"
+  }
+}

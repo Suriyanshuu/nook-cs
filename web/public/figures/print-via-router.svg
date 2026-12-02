@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 208">
+  <title>A document goes from the laptop to the router, then from the router to the printer</title>
+  <rect class="dg-box" x="4" y="4" width="292" height="40" rx="6"/>
+  <text class="dg-text" x="150" y="30" text-anchor="middle" font-weight="700">Laptop</text>
+  <line class="dg-line" x1="40" y1="44" x2="40" y2="73"/><polygon class="dg-arrow" points="33,71 47,71 40,82"/>
+  <text class="dg-text" x="56" y="69">1. Sends the document</text>
+  <rect class="dg-on" x="4" y="84" width="292" height="40" rx="6"/>
+  <text class="dg-text-on" x="150" y="110" text-anchor="middle" font-weight="700">Router</text>
+  <line class="dg-line" x1="40" y1="124" x2="40" y2="153"/><polygon class="dg-arrow" points="33,151 47,151 40,162"/>
+  <text class="dg-text" x="56" y="149">2. Sends it on</text>
+  <rect class="dg-box-accent" x="4" y="164" width="292" height="40" rx="6"/>
+  <text class="dg-text" x="150" y="190" text-anchor="middle" font-weight="700">Printer: prints it</text>
+</svg>

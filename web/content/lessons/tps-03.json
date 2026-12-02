@@ -1,0 +1,183 @@
+{
+  "id": "tps-03",
+  "moduleId": "text-pictures-and-sound",
+  "number": 3,
+  "title": "Sound as samples",
+  "timeRangeMinutes": [
+    8,
+    12
+  ],
+  "objectives": [
+    "You will be able to say what a sample is.",
+    "You will be able to say what the sample rate is."
+  ],
+  "recap": [
+    {
+      "stem": "How is the colour of a pixel stored?",
+      "options": [
+        "As one letter",
+        "As three numbers: red, green and blue",
+        "As a sound"
+      ],
+      "correctIndex": 1,
+      "whyCorrect": "The colour of each pixel is stored as a red number, a green number and a blue number.",
+      "whyWrong": {
+        "0": "Colours are stored as numbers, not letters.",
+        "2": "Colours are stored as three numbers, not as a sound."
+      },
+      "hint": "Each number is from 0 to 255."
+    }
+  ],
+  "terms": [
+    {
+      "term": "sample",
+      "everyday": "A small amount of something, for example a free sample of food.",
+      "cs": "One number that stores how loud a sound is at one moment."
+    },
+    {
+      "term": "sample rate",
+      "cs": "The number of samples that are stored each second, for example 44,100 samples each second."
+    }
+  ],
+  "concept": [
+    {
+      "heading": "Sound is measured many times",
+      "text": [
+        "A microphone measures how loud a sound is.",
+        "The computer stores the measurement as a number, called a sample.",
+        "The computer takes a new sample many times each second.",
+        "A list of samples, played in order through a speaker, makes the sound again."
+      ],
+      "figure": {
+        "src": "figures/sound-samples.svg",
+        "alt": "A sound wave measured at seven moments, where each measurement is a sample stored as a number: 3, 7, 9, 5, 1, 4, 6.",
+        "caption": "The computer stores one number for each sample."
+      }
+    },
+    {
+      "heading": "The sample rate",
+      "text": [
+        "The sample rate is the number of samples that are stored each second.",
+        "Music is often stored with 44,100 samples each second.",
+        "A higher sample rate stores the sound more exactly, but the file is larger."
+      ],
+      "table": {
+        "caption": "Sample rates and their uses",
+        "head": [
+          "Sample rate",
+          "Use"
+        ],
+        "rows": [
+          [
+            "8,000 each second",
+            "Old telephone calls"
+          ],
+          [
+            "44,100 each second",
+            "Music"
+          ],
+          [
+            "48,000 each second",
+            "Sound in videos"
+          ]
+        ]
+      }
+    }
+  ],
+  "workedExample": [
+    {
+      "label": "Record",
+      "text": "You record one second of a song with a sample rate of 44,100 each second."
+    },
+    {
+      "label": "Store",
+      "text": "The computer stores 44,100 samples. Each sample is one number."
+    },
+    {
+      "label": "Two seconds",
+      "text": "Two seconds of the song is 2 × 44,100 = 88,200 samples."
+    },
+    {
+      "label": "Play",
+      "text": "The speaker plays the samples in order, and you hear the song."
+    }
+  ],
+  "yourTurn": {
+    "instructions": "Follow these steps in order.",
+    "steps": [
+      "A sound is recorded with a sample rate of 8,000 each second.",
+      "Find the number of samples in 3 seconds of this sound.",
+      "Type the number in the box. Then press Check my answer."
+    ],
+    "answers": [
+      "24000",
+      "24,000",
+      "24 000"
+    ],
+    "successCriterion": "Your answer is 3 times 8,000.",
+    "hints": [
+      "Multiply the number of seconds by the sample rate.",
+      "3 times 8,000."
+    ],
+    "solution": "24,000. 3 seconds times 8,000 samples each second is 24,000 samples."
+  },
+  "check": [
+    {
+      "stem": "What is a sample?",
+      "options": [
+        "One number that stores how loud a sound is at one moment",
+        "A whole song",
+        "A type of speaker"
+      ],
+      "correctIndex": 0,
+      "whyCorrect": "A sample is one number that stores how loud a sound is at one moment.",
+      "whyWrong": {
+        "1": "A song is made of many samples.",
+        "2": "A speaker plays samples. It is a device."
+      },
+      "hint": "Look at the first Concept part of this lesson."
+    },
+    {
+      "stem": "What is the sample rate?",
+      "options": [
+        "The number of samples stored each second",
+        "The loudness of a sound",
+        "The length of a song"
+      ],
+      "correctIndex": 0,
+      "whyCorrect": "The sample rate is the number of samples that are stored each second.",
+      "whyWrong": {
+        "1": "One sample stores loudness. The sample rate counts samples each second.",
+        "2": "The length of a song is measured in seconds or minutes."
+      },
+      "hint": "Look at the second Concept part of this lesson."
+    },
+    {
+      "stem": "What happens when the sample rate is higher?",
+      "options": [
+        "The sound is stored more exactly, and the file is larger",
+        "The sound is louder",
+        "The file is smaller"
+      ],
+      "correctIndex": 0,
+      "whyCorrect": "More samples each second store the sound more exactly, and more samples take more storage.",
+      "whyWrong": {
+        "1": "The sample rate does not change how loud the sound is.",
+        "2": "More samples take more storage, so the file is larger."
+      },
+      "hint": "Look at the second Concept part of this lesson."
+    }
+  ],
+  "extra": {
+    "title": "Smaller sound files",
+    "themed": false,
+    "body": "A file type such as mp3 makes sound files smaller.\n\nIt removes parts of the sound that most people cannot hear."
+  },
+  "finished": {
+    "learned": [
+      "A sample is one number that stores how loud a sound is at one moment.",
+      "The sample rate is the number of samples stored each second.",
+      "Text, pictures and sound are all stored as numbers."
+    ]
+  }
+}

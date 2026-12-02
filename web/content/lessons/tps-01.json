@@ -1,0 +1,228 @@
+{
+  "id": "tps-01",
+  "moduleId": "text-pictures-and-sound",
+  "number": 1,
+  "title": "Text as numbers",
+  "timeRangeMinutes": [
+    8,
+    12
+  ],
+  "objectives": [
+    "You will be able to say how a computer stores a character.",
+    "You will be able to find the character code of a capital letter."
+  ],
+  "recap": [
+    {
+      "stem": "A byte is 8 bits. Which numbers can one byte store?",
+      "options": [
+        "0 to 8",
+        "0 to 255",
+        "0 to 1000"
+      ],
+      "correctIndex": 1,
+      "whyCorrect": "One byte can store one of 256 patterns, which are the numbers 0 to 255.",
+      "whyWrong": {
+        "0": "8 is the number of bits in a byte. One byte can store 0 to 255.",
+        "2": "1000 bytes is a kilobyte. One byte can store 0 to 255."
+      },
+      "hint": "Module 2, Lesson 4 explains bytes."
+    }
+  ],
+  "terms": [
+    {
+      "term": "character",
+      "everyday": "A person in a story.",
+      "cs": "One letter, digit, space or symbol in a piece of text, for example A, 7 or ?."
+    },
+    {
+      "term": "character code",
+      "cs": "The number that a computer stores for one character. For example, the character code of A is 65."
+    }
+  ],
+  "concept": [
+    {
+      "heading": "Each character has a number",
+      "text": [
+        "A computer stores only numbers, written in binary.",
+        "To store text, each character has its own number, called its character code.",
+        "For example, the character code of A is 65 and the character code of B is 66.",
+        "A capital letter and a small letter have different codes: A is 65 and a is 97."
+      ],
+      "table": {
+        "caption": "Some character codes",
+        "head": [
+          "Character",
+          "Character code",
+          "In binary"
+        ],
+        "rows": [
+          [
+            "A",
+            "65",
+            "01000001"
+          ],
+          [
+            "B",
+            "66",
+            "01000010"
+          ],
+          [
+            "C",
+            "67",
+            "01000011"
+          ],
+          [
+            "a",
+            "97",
+            "01100001"
+          ],
+          [
+            "Space",
+            "32",
+            "00100000"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "A word is a list of codes",
+      "text": [
+        "A word is stored as a list of character codes, one for each character.",
+        "For example, the word CAB is stored as 67, 65, 66.",
+        "Each of these codes fits in one byte."
+      ],
+      "figure": {
+        "src": "figures/word-cab-codes.svg",
+        "alt": "The word CAB is stored as a list of character codes: C is 67, A is 65 and B is 66. Each code fits in 1 byte.",
+        "caption": "The word CAB becomes the list 67, 65, 66. Each code is 1 byte."
+      }
+    }
+  ],
+  "workedExample": [
+    {
+      "label": "The word",
+      "text": "Store the word BAD."
+    },
+    {
+      "label": "B and A",
+      "text": "Look at the table: B is 66 and A is 65."
+    },
+    {
+      "label": "D",
+      "text": "The codes go up by 1 for each letter: C is 67, so D is 68."
+    },
+    {
+      "label": "The result",
+      "text": "The word BAD is stored as 66, 65, 68.",
+      "table": {
+        "caption": "The codes of the word BAD",
+        "head": [
+          "Letter",
+          "Code"
+        ],
+        "rows": [
+          [
+            "B",
+            "66"
+          ],
+          [
+            "A",
+            "65"
+          ],
+          [
+            "D",
+            "68"
+          ]
+        ]
+      }
+    }
+  ],
+  "predictRun": {
+    "code": "print(ord(\"A\"))",
+    "options": [
+      "A",
+      "65",
+      "1"
+    ],
+    "correctIndex": 1,
+    "explanation": "`ord` gives the character code of a character. The character code of A is 65.",
+    "expectedOutput": "65"
+  },
+  "yourTurn": {
+    "instructions": "Follow these steps in order.",
+    "steps": [
+      "The character code of A is 65, and the codes go up by 1 for each letter.",
+      "Find the character code of the capital letter E.",
+      "Type the number in the box. Then press Check my answer."
+    ],
+    "answers": [
+      "69"
+    ],
+    "successCriterion": "Your answer is the character code of the capital letter E.",
+    "hints": [
+      "A is 65, B is 66, C is 67.",
+      "D is 68. E is the next letter."
+    ],
+    "solution": "69. A is 65, B is 66, C is 67, D is 68 and E is 69."
+  },
+  "check": [
+    {
+      "stem": "How does a computer store the character A?",
+      "options": [
+        "As the number 65",
+        "As a small picture of A",
+        "As the shape of the letter A in memory"
+      ],
+      "correctIndex": 0,
+      "whyCorrect": "A computer stores only numbers. The character A is stored as its character code, 65.",
+      "whyWrong": {
+        "1": "Text is stored as character codes, not as pictures.",
+        "2": "A computer stores numbers in binary, not shapes of letters."
+      },
+      "hint": "Look at the first Concept part of this lesson."
+    },
+    {
+      "stem": "The character code of A is 65. What is the character code of a small a?",
+      "options": [
+        "65",
+        "66",
+        "97"
+      ],
+      "correctIndex": 2,
+      "whyCorrect": "A capital letter and a small letter have different codes. The small a is 97.",
+      "whyWrong": {
+        "0": "65 is the code of the capital A. The small a has a different code.",
+        "1": "66 is the code of the capital B."
+      },
+      "hint": "Look at the table on the first Concept part of this lesson."
+    },
+    {
+      "stem": "B is 66 and A is 65. How is the word BA stored?",
+      "options": [
+        "66, 65",
+        "65, 66",
+        "131"
+      ],
+      "correctIndex": 0,
+      "whyCorrect": "Each character is stored in order, so BA is stored as 66, 65.",
+      "whyWrong": {
+        "1": "65, 66 is AB. The order of the characters matters.",
+        "2": "131 is 66 plus 65. A word is stored as a list of codes, not as one sum."
+      },
+      "hint": "Store the characters in the same order as the word."
+    }
+  ],
+  "extra": {
+    "title": "Characters from every language",
+    "themed": false,
+    "body": "The codes in this lesson come from a system called ASCII.\n\nA bigger system called Unicode has codes for characters from every language, for example Hindi and Tamil, and for emoji."
+  },
+  "finished": {
+    "learned": [
+      "A computer stores each character as a number called its character code.",
+      "The character code of A is 65.",
+      "A word is stored as a list of character codes."
+    ],
+    "nextLessonId": "tps-02"
+  }
+}

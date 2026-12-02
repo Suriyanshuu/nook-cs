@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 356">
+  <title>Sorting an example: if you can touch it, it is hardware, otherwise it is software</title>
+  <rect class="dg-on" x="80" y="4" width="140" height="36" rx="18"/>
+  <text class="dg-text-on" x="150" y="28" text-anchor="middle" font-weight="700">Start</text>
+  <path class="dg-line" d="M150 40 V48"/><path class="dg-arrow" d="M143 46 H157 L150 58 Z"/>
+  <rect class="dg-box" x="50" y="58" width="200" height="36" rx="6"/>
+  <text class="dg-text" x="150" y="82" text-anchor="middle">Pick an example</text>
+  <path class="dg-line" d="M150 94 V102"/><path class="dg-arrow" d="M143 100 H157 L150 112 Z"/>
+  <path class="dg-box" d="M150 112 L250 154 L150 196 L50 154 Z"/>
+  <text class="dg-text" x="150" y="160" text-anchor="middle">Can you touch it?</text>
+  <path class="dg-line" d="M50 154 H24 V214"/><path class="dg-arrow" d="M17 212 H31 L24 224 Z"/>
+  <text class="dg-text" x="30" y="144" text-anchor="middle" font-weight="700">No</text>
+  <path class="dg-line" d="M250 154 H276 V214"/><path class="dg-arrow" d="M269 212 H283 L276 224 Z"/>
+  <text class="dg-text" x="268" y="144" text-anchor="middle" font-weight="700">Yes</text>
+  <rect class="dg-box" x="4" y="224" width="142" height="56" rx="6"/>
+  <text class="dg-text" x="75" y="248" text-anchor="middle">Software:</text>
+  <text class="dg-text" x="75" y="268" text-anchor="middle">music player</text>
+  <rect class="dg-box" x="154" y="224" width="142" height="56" rx="6"/>
+  <text class="dg-text" x="225" y="248" text-anchor="middle">Hardware:</text>
+  <text class="dg-text" x="225" y="268" text-anchor="middle">speaker</text>
+  <path class="dg-line" d="M75 280 V296 H225 V280 M150 296 V306"/><path class="dg-arrow" d="M143 304 H157 L150 316 Z"/>
+  <rect class="dg-on" x="80" y="316" width="140" height="36" rx="18"/>
+  <text class="dg-text-on" x="150" y="340" text-anchor="middle" font-weight="700">End</text>
+</svg>

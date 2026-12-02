@@ -1,0 +1,23 @@
+node_modules/
+dist/
+test-results/
+playwright-report/
+.lighthouseci/
+api/.venv/
+__pycache__/
+*.db
+.DS_Store
+.wrangler/
+
+# Local AI-tool and design notes (not part of the code)
+CLAUDE.md
+PRODUCT.md
+DESIGN.md
+Fixes.md
+*plan*.md
+.claude/
+.impeccable/
+.github/hooks/
+.github/skills/
+.dev.vars
+.env*

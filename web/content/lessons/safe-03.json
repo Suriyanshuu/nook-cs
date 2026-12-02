@@ -1,0 +1,191 @@
+{
+  "id": "safe-03",
+  "moduleId": "staying-safe-online",
+  "number": 3,
+  "title": "Recognising fake messages",
+  "timeRangeMinutes": [
+    8,
+    12
+  ],
+  "objectives": [
+    "You will be able to name signs of a fake message.",
+    "You will be able to say what to do with a fake message."
+  ],
+  "recap": [
+    {
+      "stem": "Which of these is personal information to keep private?",
+      "options": [
+        "Your favourite food",
+        "Your bank details",
+        "The name of your city"
+      ],
+      "correctIndex": 1,
+      "whyCorrect": "Other people can use your bank details to take your money.",
+      "whyWrong": {
+        "0": "Your favourite food does not help people find you or take your money.",
+        "2": "Many people live in a city, so its name alone does not find you."
+      },
+      "hint": "Lesson 2 of this module explains personal information."
+    }
+  ],
+  "terms": [
+    {
+      "term": "phishing",
+      "cs": "A fake message that tries to make you give away a password, an OTP or money. The message pretends to come from a bank, a shop or a friend."
+    },
+    {
+      "term": "OTP",
+      "cs": "A one-time password: a short number that is sent to your phone and works only once, for example to confirm a payment."
+    }
+  ],
+  "concept": [
+    {
+      "heading": "Signs of a fake message",
+      "text": [
+        "Phishing is a fake message that tries to make you give away a password, an OTP or money.",
+        "A phishing message often says that you must act now, for example \"your account closes today\".",
+        "It often has a link to a website with a URL that is a little different from the real one.",
+        "It can come by SMS, email, WhatsApp or a phone call."
+      ],
+      "table": {
+        "caption": "Signs of phishing",
+        "head": [
+          "Sign",
+          "Example"
+        ],
+        "rows": [
+          [
+            "You must act now",
+            "Your account closes in 1 hour"
+          ],
+          [
+            "A prize that you did not enter",
+            "You won 10,000 rupees"
+          ],
+          [
+            "It asks for an OTP or a password",
+            "Send us the OTP to confirm"
+          ],
+          [
+            "A URL that is a little different",
+            "mybank-help.example in place of mybank.example"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "What to do",
+      "text": [
+        "Do not click the link and do not reply.",
+        "Never share an OTP with anyone, because a real bank never asks for it.",
+        "To check the message, open the real website or call the number on the back of your bank card.",
+        "Then delete the message, or report it."
+      ],
+      "figure": {
+        "src": "figures/fake-message-steps.svg",
+        "alt": "Flow chart from top to bottom. Start. Do not click and do not reply. Never share an OTP. Question: do you want to check the message? If yes, open the real website or call the number on the back of your bank card, then go to the last step. If no, go straight to the last step. Last step: delete the message, or report it. End.",
+        "caption": "What to do with a fake message. Follow the arrows from top to bottom."
+      }
+    }
+  ],
+  "workedExample": [
+    {
+      "label": "The message",
+      "text": "An SMS says: \"Your bank account is blocked. Click here and type your OTP within 10 minutes.\""
+    },
+    {
+      "figure": {
+        "src": "figures/fake-sms-signs.svg",
+        "alt": "An example SMS says: your bank account is blocked, click here and type your OTP within 10 minutes. Sign 1, beside \"within 10 minutes\": it says to act now. Sign 2, beside \"type your OTP\": it asks for an OTP.",
+        "caption": "These two signs show that the message is phishing."
+      },
+      "label": "Look for signs",
+      "text": "It says that you must act now, and it asks for an OTP. These are two signs of phishing."
+    },
+    {
+      "label": "Do not click",
+      "text": "You do not click the link and you do not reply."
+    },
+    {
+      "label": "Check",
+      "text": "You call the number on the back of your bank card. The bank says that your account is not blocked. You delete the SMS."
+    }
+  ],
+  "yourTurn": {
+    "instructions": "Follow these steps in order.",
+    "steps": [
+      "Read the message: \"You won a new phone. Send your OTP now to receive it.\"",
+      "Decide if the message is real or fake.",
+      "Type real or fake in the box. Then press Check my answer."
+    ],
+    "answers": [
+      "fake",
+      "it is fake"
+    ],
+    "successCriterion": "Your answer matches the signs of phishing in the message.",
+    "hints": [
+      "Did you enter a competition for a phone?",
+      "The message asks for an OTP. A real company never asks for an OTP."
+    ],
+    "solution": "fake. The message offers a prize that you did not enter, and it asks for an OTP. These are signs of phishing."
+  },
+  "check": [
+    {
+      "stem": "Which of these is a sign of phishing?",
+      "options": [
+        "The message asks for your OTP",
+        "The message is from a friend you met today in person",
+        "The message has no link"
+      ],
+      "correctIndex": 0,
+      "whyCorrect": "A real bank or company never asks for your OTP, so this is a sign of phishing.",
+      "whyWrong": {
+        "1": "A message from a friend is often real. Phishing can pretend to be a friend, so check other signs.",
+        "2": "Many phishing messages have a link. A message with no link is less likely to be phishing."
+      },
+      "hint": "Look at the table on the first Concept part of this lesson."
+    },
+    {
+      "stem": "A message says your account closes in 1 hour unless you click a link. What do you do?",
+      "options": [
+        "Click the link quickly",
+        "Do not click, and check on the real website",
+        "Reply with your password"
+      ],
+      "correctIndex": 1,
+      "whyCorrect": "Do not click the link. Open the real website, or call the real number, to check.",
+      "whyWrong": {
+        "0": "Phishing says that you must act now, so that you do not stop to check.",
+        "2": "Never send your password in a message."
+      },
+      "hint": "Look at the second Concept part of this lesson."
+    },
+    {
+      "stem": "Who can you share an OTP with?",
+      "options": [
+        "Your bank, when they call you",
+        "Nobody",
+        "A person who sends you a prize"
+      ],
+      "correctIndex": 1,
+      "whyCorrect": "Never share an OTP with anyone. A real bank never asks for it.",
+      "whyWrong": {
+        "0": "A real bank never calls to ask for an OTP.",
+        "2": "A prize that asks for an OTP is a sign of phishing."
+      },
+      "hint": "Look at the second Concept part of this lesson."
+    }
+  ],
+  "extra": {
+    "title": "Where to report",
+    "themed": false,
+    "body": "In India, you can report online fraud at the website cybercrime.gov.in or by calling 1930.\n\nCall as soon as possible if you lost money."
+  },
+  "finished": {
+    "learned": [
+      "Phishing is a fake message that tries to get a password, an OTP or money.",
+      "Signs are: you must act now, a surprise prize, a request for an OTP, and a URL that is a little different.",
+      "Never share an OTP, and check on the real website."
+    ]
+  }
+}

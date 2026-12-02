@@ -1,0 +1,193 @@
+{
+  "id": "ff-01",
+  "moduleId": "files-and-folders",
+  "number": 1,
+  "title": "File names and file types",
+  "timeRangeMinutes": [
+    8,
+    12
+  ],
+  "objectives": [
+    "You will be able to find the file extension in a file name.",
+    "You will be able to say what type of file an extension shows."
+  ],
+  "recap": [
+    {
+      "stem": "What is a file?",
+      "options": [
+        "A named group of information in storage",
+        "A part of the screen",
+        "An input device"
+      ],
+      "correctIndex": 0,
+      "whyCorrect": "A file is a named group of information in storage, for example one photo.",
+      "whyWrong": {
+        "1": "The screen is an output device. A file is kept in storage.",
+        "2": "An input device sends input, for example a keyboard. A file is kept in storage."
+      },
+      "hint": "Module 1 explains this word."
+    }
+  ],
+  "terms": [
+    {
+      "term": "file name",
+      "cs": "The name of a file, for example holiday.jpg. It has a name part and a file extension."
+    },
+    {
+      "term": "file extension",
+      "cs": "The letters after the last dot in a file name, for example jpg in holiday.jpg. The file extension shows the type of the file."
+    }
+  ],
+  "concept": [
+    {
+      "heading": "A file name has two parts",
+      "text": [
+        "Every file has a file name, for example holiday.jpg.",
+        "The part before the last dot is the name that you choose, here holiday.",
+        "The part after the last dot is the file extension, here jpg."
+      ],
+      "figure": {
+        "src": "figures/file-name-parts.svg",
+        "alt": "The file name holiday.jpg split in two: the name holiday that you choose and the file extension jpg that shows the type.",
+        "caption": "The file name holiday.jpg has two parts."
+      }
+    },
+    {
+      "heading": "The extension shows the type",
+      "text": [
+        "The file extension shows what type of information is in the file.",
+        "The computer uses the extension to choose a program that opens the file.",
+        "Two files can have the same name part and different extensions, for example notes.txt and notes.pdf."
+      ],
+      "table": {
+        "caption": "Common file extensions",
+        "head": [
+          "File extension",
+          "Type of file"
+        ],
+        "rows": [
+          [
+            "txt",
+            "Plain text"
+          ],
+          [
+            "jpg or png",
+            "Picture"
+          ],
+          [
+            "mp3",
+            "Sound or music"
+          ],
+          [
+            "mp4",
+            "Video"
+          ],
+          [
+            "pdf",
+            "Document to read or print"
+          ],
+          [
+            "py",
+            "Python code"
+          ]
+        ]
+      }
+    }
+  ],
+  "workedExample": [
+    {
+      "label": "The file name",
+      "text": "The file name is song.mp3."
+    },
+    {
+      "label": "Find the last dot",
+      "text": "The last dot is between song and mp3."
+    },
+    {
+      "label": "Read the extension",
+      "text": "The letters after the last dot are mp3. This is the file extension."
+    },
+    {
+      "label": "Find the type",
+      "text": "Look at the table. mp3 means sound or music."
+    }
+  ],
+  "yourTurn": {
+    "instructions": "Follow these steps in order.",
+    "steps": [
+      "Read the file name: my.report.pdf.",
+      "Find the letters after the last dot.",
+      "Type the file extension in the box. Then press Check my answer."
+    ],
+    "answers": [
+      "pdf",
+      ".pdf"
+    ],
+    "successCriterion": "Your answer is the letters after the last dot in my.report.pdf.",
+    "hints": [
+      "This file name has two dots. Use the last one.",
+      "The last dot is between report and pdf."
+    ],
+    "solution": "pdf. The letters after the last dot are pdf, so the file is a document to read or print."
+  },
+  "check": [
+    {
+      "stem": "What is the file extension in the file name cat.png?",
+      "options": [
+        "cat",
+        "png",
+        "cat.png"
+      ],
+      "correctIndex": 1,
+      "whyCorrect": "The file extension is the letters after the last dot, so it is png.",
+      "whyWrong": {
+        "0": "cat is the name part, before the dot.",
+        "2": "cat.png is the whole file name."
+      },
+      "hint": "Look after the last dot."
+    },
+    {
+      "stem": "A file is called lesson.py. What type of file is it?",
+      "options": [
+        "A picture",
+        "Python code",
+        "Music"
+      ],
+      "correctIndex": 1,
+      "whyCorrect": "The extension py means Python code.",
+      "whyWrong": {
+        "0": "Pictures often have the extension jpg or png.",
+        "2": "Music often has the extension mp3."
+      },
+      "hint": "Look at the table on the second Concept part of this lesson."
+    },
+    {
+      "stem": "What does the computer use the file extension for?",
+      "options": [
+        "To choose a program that opens the file",
+        "To make the file bigger",
+        "To delete the file"
+      ],
+      "correctIndex": 0,
+      "whyCorrect": "The computer uses the extension to choose a program that opens the file.",
+      "whyWrong": {
+        "1": "The extension does not make a file bigger.",
+        "2": "The extension does not delete a file."
+      },
+      "hint": "Look at the second Concept part of this lesson."
+    }
+  ],
+  "extra": {
+    "title": "Hidden extensions",
+    "themed": false,
+    "body": "Some computers hide file extensions when they show a list of files.\n\nIn the settings of the file program, you can choose to show them."
+  },
+  "finished": {
+    "learned": [
+      "A file name has a name part and a file extension.",
+      "The file extension is the letters after the last dot.",
+      "The file extension shows the type of the file."
+    ],
+    "nextLessonId": "ff-02"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "files-and-folders",
+  "number": 5,
+  "title": "Files and folders",
+  "description": "Learn how files are named, how folders keep files in order, and how to find a file by its path.",
+  "buildsOn": [
+    "what-a-computer-does",
+    "binary-numbers"
+  ],
+  "icon": [
+    "11000",
+    "11111",
+    "10001",
+    "10001",
+    "11111"
+  ],
+  "timeRangeMinutes": [
+    24,
+    36
+  ],
+  "lessons": [
+    "ff-01",
+    "ff-02",
+    "ff-03"
+  ]
+}

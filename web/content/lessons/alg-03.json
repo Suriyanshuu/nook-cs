@@ -1,0 +1,216 @@
+{
+  "id": "alg-03",
+  "moduleId": "instructions-and-algorithms",
+  "number": 3,
+  "title": "Finding the wrong step",
+  "timeRangeMinutes": [
+    8,
+    12
+  ],
+  "objectives": [
+    "You will be able to say what a bug is.",
+    "You will be able to find a wrong step by following an algorithm one step at a time."
+  ],
+  "recap": [
+    {
+      "stem": "Start with 2. Repeat 2 times: add 3. What is the result?",
+      "options": [
+        "5",
+        "7",
+        "8"
+      ],
+      "correctIndex": 2,
+      "whyCorrect": "2 + 3 is 5, and 5 + 3 is 8.",
+      "whyWrong": {
+        "0": "5 is the result after 1 repeat. The loop repeats 2 times.",
+        "1": "7 is 2 + 5. The loop adds 3 two times: 2 + 3 + 3 = 8."
+      },
+      "hint": "Add 3, then add 3 again."
+    }
+  ],
+  "terms": [
+    {
+      "term": "bug",
+      "everyday": "A small insect.",
+      "cs": "A mistake in an algorithm or a program that gives a wrong result."
+    },
+    {
+      "term": "debug",
+      "cs": "To find a bug and to fix it."
+    }
+  ],
+  "concept": [
+    {
+      "heading": "Bugs",
+      "text": [
+        "A bug is a mistake in an algorithm or a program.",
+        "A bug gives a wrong result, or it stops the program.",
+        "Every programmer writes bugs, so finding them is a normal part of the work."
+      ],
+      "figure": {
+        "src": "figures/bug-wrong-result.svg",
+        "alt": "Flow chart from top to bottom. Start. Step 1, start with 0. Step 2, add 10. Step 3, add 1. End. The result is 11, but the result that you need is 20. A wrong result means that there is a bug.",
+        "caption": "The result that you need is 20, but the algorithm gives 11. This is a bug."
+      }
+    },
+    {
+      "heading": "How to debug",
+      "text": [
+        "To debug means to find a bug and to fix it.",
+        "Follow the algorithm one step at a time and write the result after each step.",
+        "Compare each result with the result that you need.",
+        "The first step with a wrong result is where the bug is."
+      ],
+      "table": {
+        "caption": "Debugging checklist",
+        "head": [
+          "Step",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "1",
+            "Write the result that you need"
+          ],
+          [
+            "2",
+            "Follow the algorithm one step at a time"
+          ],
+          [
+            "3",
+            "Write the result after each step"
+          ],
+          [
+            "4",
+            "Find the first step with a wrong result"
+          ],
+          [
+            "5",
+            "Fix that step, then follow the algorithm again"
+          ]
+        ]
+      }
+    }
+  ],
+  "workedExample": [
+    {
+      "label": "The problem",
+      "text": "An algorithm must give the total price of 2 pens at 10 rupees each. The result must be 20."
+    },
+    {
+      "label": "The algorithm",
+      "text": "1. Start with 0. 2. Add 10. 3. Add 1. The result is 11, which is wrong."
+    },
+    {
+      "label": "Find the bug",
+      "text": "After step 2 the result is 10, which is correct. After step 3 the result is 11, but it must be 20."
+    },
+    {
+      "label": "Fix the bug",
+      "text": "Step 3 is the bug. Change it to \"Add 10\". Now the result is 20.",
+      "table": {
+        "caption": "The total after each step, before and after the fix",
+        "head": [
+          "Step",
+          "Before fix",
+          "After fix"
+        ],
+        "rows": [
+          [
+            "After step 1",
+            "0",
+            "0"
+          ],
+          [
+            "After step 2",
+            "10",
+            "10"
+          ],
+          [
+            "After step 3",
+            "11 (Bug)",
+            "20"
+          ]
+        ]
+      }
+    }
+  ],
+  "yourTurn": {
+    "instructions": "Follow these steps in order.",
+    "steps": [
+      "An algorithm must give 6. Read the steps: 1. Start with 1. 2. Add 2. 3. Multiply by 3. 4. Subtract 4.",
+      "Follow the steps one at a time and write the result after each step.",
+      "Find the step with the bug. Type its number in the box. Then press Check my answer."
+    ],
+    "answers": [
+      "4",
+      "step 4",
+      "four"
+    ],
+    "successCriterion": "Your answer is the number of the first step that makes the result wrong.",
+    "hints": [
+      "After step 3 the result is 9.",
+      "The result must be 6. Which step changes 9 into a wrong number?"
+    ],
+    "solution": "4. After step 3 the result is 9. Step 4 subtracts 4 and gives 5, but the result must be 6, so step 4 is the bug. It must subtract 3."
+  },
+  "check": [
+    {
+      "stem": "What is a bug?",
+      "options": [
+        "A mistake that gives a wrong result",
+        "A part of the screen",
+        "A fast keyboard"
+      ],
+      "correctIndex": 0,
+      "whyCorrect": "A bug is a mistake in an algorithm or a program that gives a wrong result.",
+      "whyWrong": {
+        "1": "A bug is a mistake in steps, not a part of the screen.",
+        "2": "A bug is a mistake in steps, not a part of the computer."
+      },
+      "hint": "Look at the first Concept part of this lesson."
+    },
+    {
+      "stem": "What is the first thing to write when you debug?",
+      "options": [
+        "The result that you need",
+        "A new algorithm",
+        "Nothing"
+      ],
+      "correctIndex": 0,
+      "whyCorrect": "You need the correct result first, so that you can compare each step with it.",
+      "whyWrong": {
+        "1": "Start by checking the algorithm that you have. You may need to fix only one step.",
+        "2": "Write the result that you need, so you can compare."
+      },
+      "hint": "Look at the table on the second Concept part of this lesson."
+    },
+    {
+      "stem": "Where is the bug?",
+      "options": [
+        "At the first step with a wrong result",
+        "Always at the last step",
+        "Always at the first step"
+      ],
+      "correctIndex": 0,
+      "whyCorrect": "The bug is at the first step that gives a wrong result.",
+      "whyWrong": {
+        "1": "A bug can be at any step, not only the last one.",
+        "2": "A bug can be at any step, not only the first one."
+      },
+      "hint": "Follow the algorithm one step at a time."
+    }
+  ],
+  "extra": {
+    "title": "Why it is called a bug",
+    "themed": false,
+    "body": "In 1947, a team found a moth inside a computer that stopped working.\n\nThey wrote \"first actual case of bug being found\" in their notes. The word bug was already used for mistakes in machines."
+  },
+  "finished": {
+    "learned": [
+      "A bug is a mistake that gives a wrong result.",
+      "To debug means to find a bug and to fix it.",
+      "Follow an algorithm one step at a time to find the first wrong step."
+    ]
+  }
+}

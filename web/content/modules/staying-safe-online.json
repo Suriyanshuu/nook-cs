@@ -1,0 +1,25 @@
+{
+  "id": "staying-safe-online",
+  "number": 9,
+  "title": "Staying safe online",
+  "description": "Learn how to make a strong password, which information to keep private, and how to recognise a fake message.",
+  "buildsOn": [
+    "networks-and-the-internet"
+  ],
+  "icon": [
+    "01110",
+    "10001",
+    "11111",
+    "11011",
+    "11111"
+  ],
+  "timeRangeMinutes": [
+    24,
+    36
+  ],
+  "lessons": [
+    "safe-01",
+    "safe-02",
+    "safe-03"
+  ]
+}

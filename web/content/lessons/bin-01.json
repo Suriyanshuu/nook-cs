@@ -1,0 +1,213 @@
+{
+  "id": "bin-01",
+  "moduleId": "binary-numbers",
+  "number": 1,
+  "title": "Bits",
+  "timeRangeMinutes": [
+    8,
+    12
+  ],
+  "objectives": [
+    "You will be able to say what a bit is.",
+    "You will be able to count how many patterns 1, 2 and 3 bits can make."
+  ],
+  "recap": [
+    {
+      "stem": "What is the output of print(\"Yes\")?",
+      "options": [
+        "\"Yes\"",
+        "Yes",
+        "print"
+      ],
+      "correctIndex": 1,
+      "whyCorrect": "print shows the text between the quote marks, without the quote marks.",
+      "whyWrong": {
+        "0": "The quote marks mark where the text starts and ends. They are not part of the output.",
+        "2": "print is the instruction. It is not shown in the output."
+      },
+      "hint": "The quote marks are not part of the output."
+    }
+  ],
+  "terms": [
+    {
+      "term": "bit",
+      "everyday": "A small piece of something.",
+      "cs": "The smallest unit of information in a computer. A bit is either 0 or 1."
+    },
+    {
+      "term": "binary",
+      "everyday": "Made of two parts.",
+      "cs": "A way to write numbers using only the digits 0 and 1."
+    }
+  ],
+  "concept": [
+    {
+      "heading": "A bit is 0 or 1",
+      "text": [
+        "Inside a computer, information is stored as electrical signals.",
+        "Each signal is either off or on.",
+        "Off is written as 0, and on is written as 1.",
+        "One 0 or one 1 is called a bit.",
+        "Writing information with only 0 and 1 is called binary."
+      ],
+      "comparison": {
+        "like": "A bit is similar to a light switch. A light switch is either off or on.",
+        "difference": "A light switch controls a lamp. A bit controls nothing. A bit only stores the value 0 or 1."
+      },
+      "unplugged": "Take 1 coin. Put it with the head facing up for 1 and the tail facing up for 0. One coin can show 2 patterns: 0 and 1.",
+      "diagram": {
+        "src": "bit-switches",
+        "alt": "Three switches in a row. The first switch is off and shows 0. The second and third switches are on and show 1.",
+        "caption": "Each switch is one bit. Off is 0 and on is 1. These three bits are 011.",
+        "labels": [
+          "0",
+          "1",
+          "1",
+          "off",
+          "on"
+        ]
+      }
+    },
+    {
+      "heading": "More bits make more patterns",
+      "text": [
+        "One bit can make 2 patterns: 0 and 1.",
+        "Two bits can make 4 patterns: 00, 01, 10 and 11.",
+        "Each extra bit doubles the number of patterns, which means it multiplies them by 2.",
+        "Three bits can make 2 × 2 × 2 = 8 patterns.",
+        "In Python, the symbol `*` means multiply, so `2 * 3` is 6."
+      ],
+      "table": {
+        "caption": "Number of patterns for 1, 2 and 3 bits",
+        "head": [
+          "Bits",
+          "Patterns",
+          "Number of patterns"
+        ],
+        "rows": [
+          [
+            "1",
+            "0, 1",
+            "2"
+          ],
+          [
+            "2",
+            "00, 01, 10, 11",
+            "4"
+          ],
+          [
+            "3",
+            "000, 001, 010, 011, 100, 101, 110, 111",
+            "8"
+          ]
+        ]
+      }
+    }
+  ],
+  "workedExample": [
+    {
+      "label": "The first bit",
+      "text": "The first bit can be 0 or 1. Write two rows: one row starts with 0 and one row starts with 1."
+    },
+    {
+      "label": "The second bit",
+      "text": "Each row can end with 0 or with 1. So each row becomes two rows: 00, 01, 10 and 11."
+    },
+    {
+      "label": "Count",
+      "text": "There are 4 patterns. 4 is 2 × 2, because each bit has 2 choices.",
+      "figure": {
+        "src": "figures/bit-patterns-tree.svg",
+        "alt": "A tree: the first bit is 0 or 1, and each splits again into 00, 01, 10 and 11. There are 4 patterns, 2 × 2.",
+        "caption": "Each bit has 2 choices, so 2 bits give 2 × 2 = 4 patterns."
+      }
+    }
+  ],
+  "predictRun": {
+    "code": "print(2 * 2 * 2)",
+    "options": [
+      "6",
+      "222",
+      "8"
+    ],
+    "correctIndex": 2,
+    "explanation": "The symbol `*` means multiply. 2 × 2 × 2 is 8. This is the number of patterns that 3 bits can make.",
+    "expectedOutput": "8"
+  },
+  "yourTurn": {
+    "instructions": "Follow these steps in order.",
+    "steps": [
+      "Find how many different patterns 4 bits can make.",
+      "Type the number in the box. Then press Check my answer."
+    ],
+    "answers": [
+      "16"
+    ],
+    "successCriterion": "Your answer is the number of patterns for 4 bits.",
+    "hints": [
+      "3 bits make 8 patterns. One extra bit doubles the number of patterns.",
+      "Multiply 8 by 2."
+    ],
+    "solution": "16. 2 × 2 × 2 × 2 = 16."
+  },
+  "check": [
+    {
+      "stem": "Which values can one bit have?",
+      "options": [
+        "0 to 9",
+        "Any number",
+        "0 or 1"
+      ],
+      "correctIndex": 2,
+      "whyCorrect": "A bit is either 0 or 1. There are no other values.",
+      "whyWrong": {
+        "0": "The digits 0 to 9 are used in usual numbers. A bit has only two values: 0 and 1.",
+        "1": "A bit has only two values: 0 and 1."
+      },
+      "hint": "A bit stores an electrical signal that is off or on."
+    },
+    {
+      "stem": "How many patterns can 2 bits make?",
+      "options": [
+        "4",
+        "2",
+        "8"
+      ],
+      "correctIndex": 0,
+      "whyCorrect": "2 bits make 2 × 2 = 4 patterns: 00, 01, 10 and 11.",
+      "whyWrong": {
+        "1": "2 is the number of patterns for 1 bit. 2 bits make 2 × 2 = 4 patterns.",
+        "2": "8 is the number of patterns for 3 bits. 2 bits make 4 patterns."
+      },
+      "hint": "List them: 00, 01, ..."
+    },
+    {
+      "stem": "What does binary mean?",
+      "options": [
+        "Writing numbers with the digits 0 to 9",
+        "Writing information with only 0 and 1",
+        "Writing text with the letters A to Z"
+      ],
+      "correctIndex": 1,
+      "whyCorrect": "Binary uses only two digits: 0 and 1.",
+      "whyWrong": {
+        "0": "Numbers with the digits 0 to 9 are the usual numbers. Binary uses only 0 and 1.",
+        "2": "Binary is not about letters. Binary uses only the digits 0 and 1."
+      },
+      "hint": "Look at the Words you will see part of this lesson."
+    }
+  ],
+  "extra": {
+    "title": "Why only 0 and 1?",
+    "themed": false,
+    "body": "A computer has billions of very small electrical switches. Each switch is either off or on.\n\nTwo states are reliable to tell apart, even when the electrical signal is weak.\n\nThis is the reason that computers use binary."
+  },
+  "finished": {
+    "learned": [
+      "A bit is one 0 or one 1.",
+      "Binary means writing information with only 0 and 1.",
+      "Each extra bit doubles the number of patterns: 1 bit makes 2, 2 bits make 4, 3 bits make 8."
+    ],
+    "nextLessonId": "bin-02"
+  }
+}

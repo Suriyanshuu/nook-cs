@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 136">
+  <title>Each line of Python code is one instruction</title>
+  <text class="dg-text" x="4" y="22" font-weight="700">Python code</text>
+  <rect class="dg-box" x="4" y="30" width="170" height="44" rx="6"/>
+  <text fill="var(--text)" font-size="18" x="16" y="59" font-family="var(--font-code)">print(&quot;Hi&quot;)</text>
+  <text class="dg-text" x="186" y="59">Instruction 1</text>
+  <rect class="dg-box" x="4" y="82" width="170" height="44" rx="6"/>
+  <text fill="var(--text)" font-size="18" x="16" y="111" font-family="var(--font-code)">print(&quot;Bye&quot;)</text>
+  <text class="dg-text" x="186" y="111">Instruction 2</text>
+</svg>

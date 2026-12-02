@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 246">
+  <title>Hardware: parts that you can touch</title>
+  <rect class="dg-on" x="20" y="4" width="300" height="44" rx="6"/>
+  <text class="dg-text-on" x="170" y="32" text-anchor="middle" font-weight="700">Hardware: you can touch it</text>
+  <path class="dg-line" d="M170 48 V66"/><path class="dg-arrow" d="M162 64 H178 L170 76 Z"/>
+  <text class="dg-text" x="20" y="100" font-weight="700">Outside the computer</text>
+  <rect class="dg-box" x="4" y="110" width="104" height="44" rx="6"/>
+  <text class="dg-text" x="56" y="138" text-anchor="middle">Screen</text>
+  <rect class="dg-box" x="118" y="110" width="104" height="44" rx="6"/>
+  <text class="dg-text" x="170" y="138" text-anchor="middle">Keyboard</text>
+  <rect class="dg-box" x="232" y="110" width="104" height="44" rx="6"/>
+  <text class="dg-text" x="284" y="138" text-anchor="middle">Mouse</text>
+  <text class="dg-text" x="20" y="186" font-weight="700">Inside the computer</text>
+  <rect class="dg-box" x="4" y="196" width="160" height="44" rx="6"/>
+  <text class="dg-text" x="84" y="224" text-anchor="middle">Memory</text>
+  <rect class="dg-box" x="176" y="196" width="160" height="44" rx="6"/>
+  <text class="dg-text" x="256" y="224" text-anchor="middle">Storage</text>
+</svg>

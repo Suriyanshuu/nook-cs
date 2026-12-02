@@ -1,0 +1,25 @@
+{
+  "id": "networks-and-the-internet",
+  "number": 8,
+  "title": "Networks and the internet",
+  "description": "Learn how computers connect to each other, how information finds the right computer, and what the internet is.",
+  "buildsOn": [
+    "inside-a-computer"
+  ],
+  "icon": [
+    "00100",
+    "01110",
+    "10101",
+    "00100",
+    "11111"
+  ],
+  "timeRangeMinutes": [
+    24,
+    36
+  ],
+  "lessons": [
+    "net-01",
+    "net-02",
+    "net-03"
+  ]
+}

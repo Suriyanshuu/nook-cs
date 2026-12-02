@@ -1,0 +1,185 @@
+{
+  "id": "pos-02",
+  "moduleId": "programs-and-the-operating-system",
+  "number": 2,
+  "title": "The operating system",
+  "timeRangeMinutes": [
+    8,
+    12
+  ],
+  "objectives": [
+    "You will be able to say what an operating system does.",
+    "You will be able to name two operating systems."
+  ],
+  "recap": [
+    {
+      "stem": "Which of these is software?",
+      "options": [
+        "A keyboard",
+        "A game",
+        "A speaker"
+      ],
+      "correctIndex": 1,
+      "whyCorrect": "A game is a program, so it is software.",
+      "whyWrong": {
+        "0": "You can touch a keyboard, so it is hardware.",
+        "2": "You can touch a speaker, so it is hardware."
+      },
+      "hint": "Software is the programs on a computer."
+    }
+  ],
+  "terms": [
+    {
+      "term": "operating system",
+      "cs": "The main program on a computer. It starts first and runs other programs. Windows, macOS and Android are operating systems."
+    },
+    {
+      "term": "window",
+      "everyday": "A sheet of glass in a wall.",
+      "cs": "A rectangle on the screen that shows one program. Here window has a small w; Windows with a capital W is an operating system."
+    }
+  ],
+  "concept": [
+    {
+      "heading": "The main program",
+      "text": [
+        "The operating system is the main program on a computer.",
+        "It starts first when you switch the computer on.",
+        "It runs the other programs and gives each program a part of memory.",
+        "It also sends input from the keyboard to the right program."
+      ],
+      "figure": {
+        "src": "figures/os-layers.svg",
+        "alt": "The layers in order: you use a program, the program runs on the operating system, and the operating system controls the hardware.",
+        "caption": "You, then a program, then the operating system, then the hardware."
+      }
+    },
+    {
+      "heading": "Operating systems you may meet",
+      "text": [
+        "Each device has one operating system.",
+        "Each open program is shown in its own window or on its own full screen.",
+        "The operating system draws the windows, the icons and the menus."
+      ],
+      "table": {
+        "caption": "Common operating systems",
+        "head": [
+          "Operating system",
+          "Devices"
+        ],
+        "rows": [
+          [
+            "Windows",
+            "Laptops and desktop computers"
+          ],
+          [
+            "macOS",
+            "Apple laptops and desktop computers"
+          ],
+          [
+            "Android",
+            "Many phones and tablets"
+          ],
+          [
+            "iOS",
+            "Apple phones"
+          ],
+          [
+            "Linux",
+            "Many large computers and some laptops"
+          ]
+        ]
+      }
+    }
+  ],
+  "workedExample": [
+    {
+      "label": "Switch on",
+      "text": "You switch on a laptop. The operating system starts first, for example Windows."
+    },
+    {
+      "label": "Open a program",
+      "text": "You click the icon of a writing program. The operating system runs the program and opens a window for it."
+    },
+    {
+      "label": "Type",
+      "text": "You press keys. The operating system sends each key press to the writing program."
+    },
+    {
+      "label": "Close",
+      "text": "You close the window. The operating system stops the program and empties its part of memory."
+    }
+  ],
+  "yourTurn": {
+    "instructions": "Follow these steps in order.",
+    "steps": [
+      "Look at the table on the second Concept part of this lesson.",
+      "Find the operating system on many phones and tablets.",
+      "Type its name in the box. Then press Check my answer."
+    ],
+    "answers": [
+      "android"
+    ],
+    "successCriterion": "Your answer names the operating system on many phones and tablets.",
+    "hints": [
+      "The answer is in the first column of the table.",
+      "The answer starts with the letter A and is used on many phones."
+    ],
+    "solution": "Android. Android is the operating system on many phones and tablets."
+  },
+  "check": [
+    {
+      "stem": "What does the operating system do?",
+      "options": [
+        "It runs the other programs",
+        "It gives electricity to the computer",
+        "It is a type of screen"
+      ],
+      "correctIndex": 0,
+      "whyCorrect": "The operating system is the main program. It runs the other programs.",
+      "whyWrong": {
+        "1": "Electricity comes from the wall socket. The operating system is a program.",
+        "2": "A screen is hardware. The operating system is software."
+      },
+      "hint": "Look at the first Concept part of this lesson."
+    },
+    {
+      "stem": "Which program starts first when you switch on a computer?",
+      "options": [
+        "A game",
+        "The operating system",
+        "A web browser"
+      ],
+      "correctIndex": 1,
+      "whyCorrect": "The operating system starts first. Then it runs the other programs.",
+      "whyWrong": {
+        "0": "A game starts when you open it. The operating system starts first.",
+        "2": "A web browser starts when you open it. The operating system starts first."
+      },
+      "hint": "It is the main program on a computer."
+    },
+    {
+      "stem": "Which of these is an operating system?",
+      "options": [
+        "Android",
+        "A keyboard",
+        "A calculator program"
+      ],
+      "correctIndex": 0,
+      "whyCorrect": "Android is an operating system for phones and tablets.",
+      "whyWrong": {
+        "1": "A keyboard is hardware.",
+        "2": "A calculator program is software, but it is not the main program on a computer."
+      },
+      "hint": "Look at the table on the second Concept part of this lesson."
+    }
+  ],
+  "finished": {
+    "learned": [
+      "The operating system is the main program on a computer.",
+      "It starts first and runs the other programs.",
+      "Windows, macOS and Android are operating systems."
+    ],
+    "nextLessonId": "pos-03"
+  }
+}

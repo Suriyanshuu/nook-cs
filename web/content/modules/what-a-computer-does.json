@@ -1,0 +1,23 @@
+{
+  "id": "what-a-computer-does",
+  "number": 1,
+  "title": "What a computer does",
+  "description": "Learn the four jobs of every computer: input, process, output and storage.",
+  "timeRangeMinutes": [
+    40,
+    55
+  ],
+  "lessons": [
+    "wcd-01",
+    "wcd-02",
+    "wcd-03",
+    "wcd-04"
+  ],
+  "icon": [
+    "11111",
+    "10001",
+    "10001",
+    "11111",
+    "00100"
+  ]
+}

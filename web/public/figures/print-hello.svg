@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 254">
+  <title>The print instruction shows Hello on the screen</title>
+  <text class="dg-text" x="4" y="22" font-weight="700">Code</text>
+  <rect class="dg-box" x="4" y="30" width="332" height="44" rx="6"/>
+  <text fill="var(--text)" font-size="18" x="170" y="59" text-anchor="middle" font-family="var(--font-code)">print(&quot;Hello&quot;)</text>
+  <line class="dg-line" x1="170" y1="78" x2="170" y2="102"/>
+  <polygon class="dg-arrow" points="161,100 179,100 170,114"/>
+  <text class="dg-text" x="188" y="102">Run the code</text>
+  <text class="dg-text" x="4" y="144" font-weight="700">Output on the screen</text>
+  <rect class="dg-box-accent" x="4" y="152" width="332" height="44" rx="6"/>
+  <text fill="var(--text)" font-size="18" x="170" y="181" text-anchor="middle" font-family="var(--font-code)">Hello</text>
+  <text class="dg-text" x="4" y="222">Brackets ( ) hold the text.</text>
+  <text class="dg-text" x="4" y="246">Quote marks &quot; &quot; mark the text.</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 348 300">
+  <title>A photo split into numbered packets that each have an IP address</title>
+  <rect class="dg-box" x="4" y="4" width="340" height="40" rx="6"/>
+  <text class="dg-text" x="174" y="30" text-anchor="middle" font-weight="700">Your phone: 1 photo</text>
+  <line class="dg-line" x1="40" y1="44" x2="40" y2="63"/><polygon class="dg-arrow" points="33,61 47,61 40,72"/>
+  <text class="dg-text" x="56" y="63">Split into 1000 packets</text>
+  <rect class="dg-on" x="4" y="74" width="124" height="36" rx="6"/>
+  <text class="dg-text-on" x="66" y="99" text-anchor="middle" font-weight="700">Packet 1</text>
+  <rect class="dg-box" x="132" y="74" width="212" height="36" rx="6"/>
+  <text class="dg-text" x="238" y="99" text-anchor="middle">Friend's IP address</text>
+  <rect class="dg-on" x="4" y="116" width="124" height="36" rx="6"/>
+  <text class="dg-text-on" x="66" y="141" text-anchor="middle" font-weight="700">Packet 2</text>
+  <rect class="dg-box" x="132" y="116" width="212" height="36" rx="6"/>
+  <text class="dg-text" x="238" y="141" text-anchor="middle">Friend's IP address</text>
+  <text class="dg-text" x="174" y="175" text-anchor="middle">Packets 3 to 999 are the same</text>
+  <rect class="dg-on" x="4" y="184" width="124" height="36" rx="6"/>
+  <text class="dg-text-on" x="66" y="209" text-anchor="middle" font-weight="700">Packet 1000</text>
+  <rect class="dg-box" x="132" y="184" width="212" height="36" rx="6"/>
+  <text class="dg-text" x="238" y="209" text-anchor="middle">Friend's IP address</text>
+  <line class="dg-line" x1="40" y1="220" x2="40" y2="243"/><polygon class="dg-arrow" points="33,241 47,241 40,252"/>
+  <text class="dg-text" x="56" y="241">Put back in order</text>
+  <rect class="dg-box-accent" x="4" y="254" width="340" height="40" rx="6"/>
+  <text class="dg-text" x="174" y="280" text-anchor="middle" font-weight="700">Friend's phone: 1 photo</text>
+</svg>

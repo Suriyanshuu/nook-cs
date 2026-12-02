@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 302">
+  <title>The layers from you to the hardware</title>
+  <rect class="dg-box" x="40" y="4" width="260" height="44" rx="6"/>
+  <text class="dg-text" x="170" y="32" text-anchor="middle">You</text>
+  <path class="dg-line" d="M170 48 V76"/><path class="dg-arrow" d="M162 74 H178 L170 86 Z"/>
+  <rect class="dg-box" x="40" y="88" width="260" height="44" rx="6"/>
+  <text class="dg-text" x="170" y="116" text-anchor="middle">Program</text>
+  <path class="dg-line" d="M170 132 V160"/><path class="dg-arrow" d="M162 158 H178 L170 170 Z"/>
+  <rect class="dg-on" x="40" y="172" width="260" height="44" rx="6"/>
+  <text class="dg-text-on" x="170" y="200" text-anchor="middle" font-weight="700">Operating system</text>
+  <path class="dg-line" d="M170 216 V244"/><path class="dg-arrow" d="M162 242 H178 L170 254 Z"/>
+  <rect class="dg-box" x="40" y="256" width="260" height="44" rx="6"/>
+  <text class="dg-text" x="170" y="284" text-anchor="middle">Hardware</text>
+</svg>

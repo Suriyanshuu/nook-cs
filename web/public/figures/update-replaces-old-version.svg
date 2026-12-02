@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 324">
+  <title>Installing an update: the new version replaces the old version when you agree</title>
+  <rect class="dg-on" x="21" y="4" width="150" height="36" rx="18"/>
+  <text class="dg-text-on" x="96" y="28" text-anchor="middle" font-weight="700">Start</text>
+  <path class="dg-line" d="M96 40 V48"/><path class="dg-arrow" d="M89 46 H103 L96 58 Z"/>
+  <rect class="dg-box" x="4" y="58" width="184" height="36" rx="6"/>
+  <text class="dg-text" x="96" y="82" text-anchor="middle">An update is ready</text>
+  <path class="dg-line" d="M96 94 V102"/><path class="dg-arrow" d="M89 100 H103 L96 112 Z"/>
+  <path class="dg-box" d="M96 112 L184 150 L96 188 L8 150 Z"/>
+  <text class="dg-text" x="96" y="156" text-anchor="middle">Do you agree?</text>
+  <path class="dg-line" d="M184 150 H202"/><path class="dg-arrow" d="M200 143 V157 L212 150 Z"/>
+  <text class="dg-text" x="198" y="140" text-anchor="middle" font-weight="700">No</text>
+  <rect class="dg-box" x="214" y="122" width="122" height="56" rx="6"/>
+  <text class="dg-text" x="275" y="146" text-anchor="middle">Keep the</text>
+  <text class="dg-text" x="275" y="166" text-anchor="middle">old version</text>
+  <path class="dg-line" d="M275 178 V302 H184"/><path class="dg-arrow" d="M186 295 V309 L174 302 Z"/>
+  <path class="dg-line" d="M96 188 V198"/><path class="dg-arrow" d="M89 196 H103 L96 208 Z"/>
+  <text class="dg-text" x="106" y="204" font-weight="700">Yes</text>
+  <rect class="dg-box" x="4" y="208" width="184" height="56" rx="6"/>
+  <text class="dg-text" x="96" y="232" text-anchor="middle">Install the</text>
+  <text class="dg-text" x="96" y="252" text-anchor="middle">new version</text>
+  <path class="dg-line" d="M96 264 V272"/><path class="dg-arrow" d="M89 270 H103 L96 282 Z"/>
+  <rect class="dg-on" x="21" y="284" width="150" height="36" rx="18"/>
+  <text class="dg-text-on" x="96" y="308" text-anchor="middle" font-weight="700">End</text>
+</svg>

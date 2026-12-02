@@ -1,0 +1,33 @@
+name: CI
+on: [push, pull_request]
+
+jobs:
+  web:
+    runs-on: ubuntu-latest
+    defaults: { run: { working-directory: web } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 24, cache: npm, cache-dependency-path: web/package-lock.json }
+      - run: npm ci
+      # Typecheck, lesson schema (§8), content linter (§7), unit tests incl. theme contrast (§14).
+      - run: npm run check
+      - name: No timers that change the page without the learner (§14)
+        run: "! grep -rnE 'setTimeout|setInterval' src"
+      - run: npx playwright install --with-deps chromium
+      # axe, reduced motion, autoplay/sound, fixed nav boxes, refresh/offline, no grading on select, Python runner.
+      - run: npm run e2e
+      - run: npm run build
+      - run: npm run size
+      - name: Lighthouse mobile performance ≥ 90 on a lesson page
+        run: npx @lhci/cli@0.14.0 autorun --config=lighthouserc.json
+
+  api:
+    runs-on: ubuntu-latest
+    defaults: { run: { working-directory: api } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install -r requirements-dev.txt
+      - run: python -m pytest -q

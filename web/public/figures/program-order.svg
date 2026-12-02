@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 288">
+  <title>A program is a list of instructions followed in order</title>
+  <rect class="dg-on" x="100" y="4" width="140" height="36" rx="18"/>
+  <text class="dg-text-on" x="170" y="28" text-anchor="middle" font-weight="700">Start</text>
+  <line class="dg-line" x1="170" y1="40" x2="170" y2="50"/>
+  <polygon class="dg-arrow" points="161,48 179,48 170,62"/>
+  <rect class="dg-box" x="40" y="64" width="260" height="36" rx="6"/>
+  <text class="dg-text" x="56" y="89">1. Take 5 coins.</text>
+  <line class="dg-line" x1="170" y1="100" x2="170" y2="110"/>
+  <polygon class="dg-arrow" points="161,108 179,108 170,122"/>
+  <rect class="dg-box" x="40" y="124" width="260" height="36" rx="6"/>
+  <text class="dg-text" x="56" y="149">2. Add 2 coins.</text>
+  <line class="dg-line" x1="170" y1="160" x2="170" y2="170"/>
+  <polygon class="dg-arrow" points="161,168 179,168 170,182"/>
+  <rect class="dg-box" x="40" y="184" width="260" height="36" rx="6"/>
+  <text class="dg-text" x="56" y="209">3. Count the coins.</text>
+  <line class="dg-line" x1="170" y1="220" x2="170" y2="230"/>
+  <polygon class="dg-arrow" points="161,228 179,228 170,242"/>
+  <rect class="dg-on" x="100" y="244" width="140" height="36" rx="18"/>
+  <text class="dg-text-on" x="170" y="268" text-anchor="middle" font-weight="700">End</text>
+</svg>

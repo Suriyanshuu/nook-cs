@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 216">
+  <title>A cable connects a port on the computer to a device</title>
+  <text class="dg-text" x="113" y="24" text-anchor="middle">Port</text>
+  <path class="dg-line" d="M113 32 V64"/>
+  <rect class="dg-box" x="4" y="40" width="116" height="80" rx="6"/>
+  <text class="dg-text" x="56" y="86" text-anchor="middle">Computer</text>
+  <rect class="dg-box-accent" x="106" y="66" width="14" height="28" rx="2"/>
+  <rect class="dg-on" x="120" y="70" width="20" height="20" rx="3"/>
+  <line class="dg-line" x1="140" y1="80" x2="200" y2="80"/>
+  <text class="dg-text" x="170" y="68" text-anchor="middle">Cable</text>
+  <rect class="dg-on" x="200" y="70" width="20" height="20" rx="3"/>
+  <rect class="dg-box" x="220" y="40" width="116" height="80" rx="6"/>
+  <text class="dg-text" x="280" y="86" text-anchor="middle">Device</text>
+  <path class="dg-line" d="M130 90 V128 M210 90 V128"/>
+  <text class="dg-text" x="130" y="148" text-anchor="middle">Plug</text>
+  <text class="dg-text" x="210" y="148" text-anchor="middle">Plug</text>
+  <text class="dg-text" x="170" y="184" text-anchor="middle">Information or electricity</text>
+  <text class="dg-text" x="170" y="208" text-anchor="middle">moves along the cable.</text>
+</svg>

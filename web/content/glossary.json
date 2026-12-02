@@ -1,0 +1,504 @@
+[
+  {
+    "term": "device",
+    "forms": [
+      "devices"
+    ],
+    "everyday": "A tool or machine made for one job.",
+    "cs": "A part of a computer that you can touch, for example a keyboard, a mouse or a screen."
+  },
+  {
+    "term": "input",
+    "forms": [
+      "inputs"
+    ],
+    "everyday": "Something that is put into a thing.",
+    "cs": "Information that goes into a computer, for example a key press on a keyboard or a click with a mouse."
+  },
+  {
+    "term": "output",
+    "forms": [
+      "outputs"
+    ],
+    "everyday": "The amount that something produces.",
+    "cs": "Information that comes out of a computer, for example text on a screen or sound from a speaker."
+  },
+  {
+    "term": "process",
+    "forms": [
+      "processes",
+      "processing",
+      "processed"
+    ],
+    "everyday": "A series of actions to reach a result.",
+    "cs": "To change input into output by following instructions, for example adding two numbers."
+  },
+  {
+    "term": "instruction",
+    "forms": [
+      "instructions"
+    ],
+    "doNotUse": [
+      "command",
+      "commands",
+      "statement",
+      "statements"
+    ],
+    "everyday": "A sentence that tells a person what to do.",
+    "cs": "One step that the computer follows, for example \"add 3 to this number\"."
+  },
+  {
+    "term": "program",
+    "forms": [
+      "programs"
+    ],
+    "doNotUse": [
+      "app",
+      "apps"
+    ],
+    "everyday": "A list of events, for example a concert program.",
+    "cs": "A list of instructions that the computer follows in order, from the first instruction to the last."
+  },
+  {
+    "term": "save",
+    "forms": [
+      "saves",
+      "saving",
+      "saved"
+    ],
+    "everyday": "To keep something safe, or to keep money for later.",
+    "cs": "To copy a file from memory into storage, so that it is kept when the computer is switched off."
+  },
+  {
+    "term": "memory",
+    "everyday": "What a person remembers.",
+    "cs": "The part of a computer that holds information while the computer is switched on. Memory is emptied when the computer is switched off."
+  },
+  {
+    "term": "storage",
+    "everyday": "A place where things are kept, for example a cupboard.",
+    "cs": "The part of a computer that keeps information when the computer is switched off, for example a hard drive."
+  },
+  {
+    "term": "file",
+    "forms": [
+      "files"
+    ],
+    "everyday": "A folder of papers.",
+    "cs": "A named group of information in storage, for example one photo or one document."
+  },
+  {
+    "term": "Python",
+    "everyday": "A type of large snake.",
+    "cs": "A programming language. A programming language is a set of words and symbols for writing instructions for a computer."
+  },
+  {
+    "term": "code",
+    "everyday": "A secret message, or a set of rules.",
+    "cs": "Instructions written in a programming language, for example Python."
+  },
+  {
+    "term": "run",
+    "forms": [
+      "runs",
+      "running"
+    ],
+    "everyday": "To move fast on foot.",
+    "cs": "To make the computer follow the instructions in some code, from the first line to the last."
+  },
+  {
+    "term": "bit",
+    "forms": [
+      "bits"
+    ],
+    "everyday": "A small piece of something.",
+    "cs": "The smallest unit of information in a computer. A bit is either 0 or 1."
+  },
+  {
+    "term": "binary",
+    "everyday": "Made of two parts.",
+    "cs": "A way to write numbers using only the digits 0 and 1."
+  },
+  {
+    "term": "place value",
+    "forms": [
+      "place values"
+    ],
+    "everyday": "The worth of a digit because of where it is in a number.",
+    "cs": "The number that a digit is multiplied by because of its column. In binary, the place values from the right are 1, 2, 4, 8 and so on."
+  },
+  {
+    "term": "decimal",
+    "everyday": "A number with a decimal point, for example 2.5.",
+    "cs": "The usual way to write numbers, using the ten digits 0 to 9. Here decimal does not mean a number with a point."
+  },
+  {
+    "term": "convert",
+    "forms": [
+      "converts",
+      "converting",
+      "converted"
+    ],
+    "everyday": "To change something into another form.",
+    "cs": "To write the same number in a different number system, for example binary 101 is decimal 5."
+  },
+  {
+    "term": "prefix",
+    "forms": [
+      "prefixes"
+    ],
+    "everyday": "Letters at the start of a word, for example \"un\" in \"unhappy\".",
+    "cs": "Characters at the start of a number that give it a special meaning in Python. The prefix 0b means \"this number is binary\"."
+  },
+  {
+    "term": "byte",
+    "forms": [
+      "bytes"
+    ],
+    "everyday": "This word has no everyday meaning.",
+    "cs": "A group of 8 bits. One byte can store one of 256 different patterns."
+  },
+  {
+    "term": "kilobyte",
+    "forms": [
+      "kilobytes",
+      "KB"
+    ],
+    "everyday": "This word has no everyday meaning.",
+    "cs": "1000 bytes. Its short form is KB."
+  },
+  {
+    "term": "megabyte",
+    "forms": [
+      "megabytes",
+      "MB"
+    ],
+    "everyday": "This word has no everyday meaning.",
+    "cs": "1000 kilobytes. Its short form is MB."
+  },
+  {
+    "term": "gigabyte",
+    "forms": [
+      "gigabytes",
+      "GB"
+    ],
+    "everyday": "This word has no everyday meaning.",
+    "cs": "1000 megabytes. Its short form is GB."
+  },
+  {
+    "term": "processor",
+    "forms": [
+      "processors",
+      "CPU",
+      "CPUs"
+    ],
+    "everyday": "A machine that changes one thing into another, for example a food processor.",
+    "cs": "The part of a computer that follows instructions, one after another. It is also called the CPU."
+  },
+  {
+    "term": "chip",
+    "forms": [
+      "chips"
+    ],
+    "everyday": "A small piece broken off something, or a fried piece of potato.",
+    "cs": "A small, flat piece of material with millions of tiny electrical parts on it."
+  },
+  {
+    "term": "motherboard",
+    "forms": [
+      "motherboards"
+    ],
+    "cs": "The main board inside a computer. The processor, memory and storage are connected to it."
+  },
+  {
+    "term": "power supply",
+    "forms": [
+      "power supplies"
+    ],
+    "cs": "The part of a computer that takes electricity from the wall socket and gives it to the other parts."
+  },
+  {
+    "term": "port",
+    "forms": [
+      "ports"
+    ],
+    "everyday": "A place where ships stop.",
+    "cs": "A socket on a computer where you plug in a cable."
+  },
+  {
+    "term": "cable",
+    "forms": [
+      "cables"
+    ],
+    "cs": "A wire with a plug at each end that connects two devices."
+  },
+  {
+    "term": "USB",
+    "cs": "A common type of port and cable. USB connects devices such as a keyboard, a mouse or a phone charger."
+  },
+  {
+    "term": "hardware",
+    "everyday": "Tools and metal objects sold in a hardware shop, for example nails and hammers.",
+    "cs": "The parts of a computer that you can touch, for example the screen, the keyboard and the parts inside."
+  },
+  {
+    "term": "software",
+    "cs": "All the programs on a computer. You cannot touch software, because it is information in storage."
+  },
+  {
+    "term": "operating system",
+    "forms": [
+      "operating systems"
+    ],
+    "cs": "The main program on a computer. It starts first and runs other programs. Windows, macOS and Android are operating systems."
+  },
+  {
+    "term": "window",
+    "forms": [
+      "windows"
+    ],
+    "everyday": "A sheet of glass in a wall.",
+    "cs": "A rectangle on the screen that shows one program. Here window has a small w; Windows with a capital W is an operating system."
+  },
+  {
+    "term": "install",
+    "forms": [
+      "installs",
+      "installing",
+      "installed"
+    ],
+    "everyday": "To put a machine in place, for example to install a washing machine.",
+    "cs": "To copy a program into storage so that you can run it."
+  },
+  {
+    "term": "update",
+    "forms": [
+      "updates",
+      "updating",
+      "updated"
+    ],
+    "everyday": "New information about something.",
+    "cs": "A new version of a program that replaces the old version."
+  },
+  {
+    "term": "file name",
+    "forms": [
+      "file names"
+    ],
+    "cs": "The name of a file, for example holiday.jpg. It has a name part and a file extension."
+  },
+  {
+    "term": "file extension",
+    "forms": [
+      "file extensions",
+      "extension",
+      "extensions"
+    ],
+    "cs": "The letters after the last dot in a file name, for example jpg in holiday.jpg. The file extension shows the type of the file."
+  },
+  {
+    "term": "folder",
+    "forms": [
+      "folders"
+    ],
+    "everyday": "A cardboard cover that holds papers.",
+    "cs": "A named place in storage that holds files and other folders."
+  },
+  {
+    "term": "subfolder",
+    "forms": [
+      "subfolders"
+    ],
+    "cs": "A folder inside another folder."
+  },
+  {
+    "term": "path",
+    "forms": [
+      "paths"
+    ],
+    "everyday": "A narrow way for walking, for example through a park.",
+    "cs": "The list of folders that leads to a file, for example Documents/School/maths.txt."
+  },
+  {
+    "term": "file size",
+    "forms": [
+      "file sizes",
+      "size of a file"
+    ],
+    "cs": "The amount of storage that a file takes, measured in bytes, kilobytes, megabytes or gigabytes."
+  },
+  {
+    "term": "character",
+    "forms": [
+      "characters"
+    ],
+    "everyday": "A person in a story.",
+    "cs": "One letter, digit, space or symbol in a piece of text, for example A, 7 or ?."
+  },
+  {
+    "term": "character code",
+    "forms": [
+      "character codes"
+    ],
+    "cs": "The number that a computer stores for one character. For example, the character code of A is 65."
+  },
+  {
+    "term": "pixel",
+    "forms": [
+      "pixels"
+    ],
+    "cs": "One small square of colour in a picture on a screen. A picture is made of rows of pixels."
+  },
+  {
+    "term": "resolution",
+    "everyday": "A promise that you make to yourself, for example at New Year.",
+    "cs": "The number of pixels across and down in a picture or a screen, for example 1920 × 1080."
+  },
+  {
+    "term": "sample",
+    "forms": [
+      "samples"
+    ],
+    "everyday": "A small amount of something, for example a free sample of food.",
+    "cs": "One number that stores how loud a sound is at one moment."
+  },
+  {
+    "term": "sample rate",
+    "forms": [
+      "sample rates"
+    ],
+    "cs": "The number of samples that are stored each second, for example 44,100 samples each second."
+  },
+  {
+    "term": "algorithm",
+    "forms": [
+      "algorithms"
+    ],
+    "cs": "A list of exact steps that solves a problem, for example the steps to add two numbers."
+  },
+  {
+    "term": "ambiguous",
+    "everyday": "Having more than one possible meaning.",
+    "cs": "An instruction is ambiguous when it can be followed in more than one way. A computer needs instructions that are not ambiguous."
+  },
+  {
+    "term": "sequence",
+    "forms": [
+      "sequences"
+    ],
+    "everyday": "A number of things that come one after another.",
+    "cs": "Steps that are followed one after another, in a fixed order."
+  },
+  {
+    "term": "loop",
+    "forms": [
+      "loops"
+    ],
+    "everyday": "A shape made by a piece of string that curves round and crosses itself.",
+    "cs": "A part of an algorithm that repeats some steps, for example 3 times."
+  },
+  {
+    "term": "bug",
+    "forms": [
+      "bugs"
+    ],
+    "everyday": "A small insect.",
+    "cs": "A mistake in an algorithm or a program that gives a wrong result."
+  },
+  {
+    "term": "debug",
+    "forms": [
+      "debugs",
+      "debugging",
+      "debugged"
+    ],
+    "cs": "To find a bug and to fix it."
+  },
+  {
+    "term": "network",
+    "forms": [
+      "networks"
+    ],
+    "everyday": "A group of people who know each other.",
+    "cs": "Two or more computers that are connected, so that they can send information to each other."
+  },
+  {
+    "term": "router",
+    "forms": [
+      "routers"
+    ],
+    "cs": "A device that connects the computers in a home network to each other and to the internet."
+  },
+  {
+    "term": "IP address",
+    "forms": [
+      "IP addresses"
+    ],
+    "cs": "A number that names one computer on a network, for example 192.168.1.5. Information is sent to this number."
+  },
+  {
+    "term": "packet",
+    "forms": [
+      "packets"
+    ],
+    "everyday": "A small parcel.",
+    "cs": "A small piece of information that is sent across a network. A large file is sent as many packets."
+  },
+  {
+    "term": "internet",
+    "cs": "The network that connects networks all over the world."
+  },
+  {
+    "term": "server",
+    "forms": [
+      "servers"
+    ],
+    "everyday": "A person who brings food in a restaurant.",
+    "cs": "A computer that stores websites or files and sends them to other computers when they ask."
+  },
+  {
+    "term": "URL",
+    "forms": [
+      "URLs"
+    ],
+    "cs": "The address of a web page, for example https://example.com/help."
+  },
+  {
+    "term": "password",
+    "forms": [
+      "passwords"
+    ],
+    "cs": "A secret word or phrase that proves that an account is yours."
+  },
+  {
+    "term": "account",
+    "forms": [
+      "accounts"
+    ],
+    "everyday": "A description of what happened, or a record of money at a bank.",
+    "cs": "Your own place on a website or a device, which you open with a user name and a password."
+  },
+  {
+    "term": "personal information",
+    "cs": "Information about you that other people can use to find you or to pretend to be you, for example your address or your phone number."
+  },
+  {
+    "term": "privacy setting",
+    "forms": [
+      "privacy settings"
+    ],
+    "cs": "A setting that chooses who can see your information on a website or in a program."
+  },
+  {
+    "term": "phishing",
+    "cs": "A fake message that tries to make you give away a password, an OTP or money. The message pretends to come from a bank, a shop or a friend."
+  },
+  {
+    "term": "OTP",
+    "forms": [
+      "OTPs",
+      "one-time password"
+    ],
+    "cs": "A one-time password: a short number that is sent to your phone and works only once, for example to confirm a payment."
+  }
+]

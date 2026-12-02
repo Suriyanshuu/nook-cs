@@ -1,0 +1,188 @@
+{
+  "id": "net-03",
+  "moduleId": "networks-and-the-internet",
+  "number": 3,
+  "title": "The internet and the web",
+  "timeRangeMinutes": [
+    8,
+    12
+  ],
+  "objectives": [
+    "You will be able to say what the internet is.",
+    "You will be able to say what a server and a URL are."
+  ],
+  "recap": [
+    {
+      "stem": "How is a large file sent across a network?",
+      "options": [
+        "As one piece",
+        "As many packets",
+        "As a printed copy"
+      ],
+      "correctIndex": 1,
+      "whyCorrect": "A large file is split into many small packets.",
+      "whyWrong": {
+        "0": "A large file is split into many packets, not sent as one piece.",
+        "2": "A network sends information, not paper."
+      },
+      "hint": "Lesson 2 of this module explains packets."
+    }
+  ],
+  "terms": [
+    {
+      "term": "server",
+      "everyday": "A person who brings food in a restaurant.",
+      "cs": "A computer that stores websites or files and sends them to other computers when they ask."
+    },
+    {
+      "term": "URL",
+      "cs": "The address of a web page, for example https://example.com/help."
+    }
+  ],
+  "concept": [
+    {
+      "heading": "A network of networks",
+      "text": [
+        "The internet connects networks all over the world.",
+        "Your home network connects to the internet through the router.",
+        "The web is the set of websites that you open on the internet.",
+        "Email and video calls also use the internet, but they are not part of the web."
+      ],
+      "figure": {
+        "src": "figures/network-of-networks.svg",
+        "alt": "A home network, a school network and an office network each have a line to the internet. The internet connects networks all over the world.",
+        "caption": "The internet connects many networks to each other."
+      }
+    },
+    {
+      "heading": "Servers and URLs",
+      "text": [
+        "A website is stored on a computer called a server.",
+        "A URL is the address of one web page, for example https://example.com/help.",
+        "When you type a URL in a web browser, the browser sends a request to the server.",
+        "The server sends the page back in packets, and the browser shows it."
+      ],
+      "figure": {
+        "src": "figures/web-page-request.svg",
+        "alt": "A browser sends a request to the server of example.com, through the router and the internet. The server sends the page back to the browser in packets.",
+        "caption": "The request goes to the server. The page comes back in packets."
+      },
+      "table": {
+        "caption": "The parts of the URL https://example.com/help",
+        "head": [
+          "Part",
+          "Meaning"
+        ],
+        "rows": [
+          [
+            "https://",
+            "The page is sent in a secret form, so other people cannot read it on the way"
+          ],
+          [
+            "example.com",
+            "The name of the website"
+          ],
+          [
+            "/help",
+            "The page on the website"
+          ]
+        ]
+      }
+    }
+  ],
+  "workedExample": [
+    {
+      "label": "Type",
+      "text": "You type the URL https://example.com/help in a web browser and press Enter."
+    },
+    {
+      "label": "Request",
+      "text": "The browser sends a request to the server of example.com, through the router and the internet."
+    },
+    {
+      "label": "Reply",
+      "text": "The server sends the page back as packets."
+    },
+    {
+      "label": "Show",
+      "text": "The browser puts the packets in order and shows the page on the screen."
+    }
+  ],
+  "yourTurn": {
+    "instructions": "Follow these steps in order.",
+    "steps": [
+      "Read the URL: https://example.com/maps.",
+      "Find the part that names the page on the website. It comes after the website name.",
+      "Type that part in the box. Then press Check my answer."
+    ],
+    "answers": [
+      "/maps",
+      "maps"
+    ],
+    "successCriterion": "Your answer is the part of the URL after example.com.",
+    "hints": [
+      "Look at the table on the second Concept part of this lesson.",
+      "The website name is example.com. The page part comes after it."
+    ],
+    "solution": "/maps. In https://example.com/maps, the website is example.com and the page is /maps."
+  },
+  "check": [
+    {
+      "stem": "What is the internet?",
+      "options": [
+        "The network that connects networks all over the world",
+        "One computer",
+        "A program for writing"
+      ],
+      "correctIndex": 0,
+      "whyCorrect": "The internet connects networks all over the world.",
+      "whyWrong": {
+        "1": "The internet connects millions of computers, not one.",
+        "2": "The internet is a network, not a program."
+      },
+      "hint": "Look at the first Concept part of this lesson."
+    },
+    {
+      "stem": "What does a server do?",
+      "options": [
+        "It stores websites and sends them to other computers",
+        "It prints pages",
+        "It is a type of keyboard"
+      ],
+      "correctIndex": 0,
+      "whyCorrect": "A server stores websites or files and sends them to other computers when they ask.",
+      "whyWrong": {
+        "1": "A printer prints pages. A server sends pages across the internet.",
+        "2": "A keyboard is an input device. A server is a computer."
+      },
+      "hint": "Look at the second Concept part of this lesson."
+    },
+    {
+      "stem": "In the URL https://example.com/help, which part is the name of the website?",
+      "options": [
+        "https://",
+        "example.com",
+        "/help"
+      ],
+      "correctIndex": 1,
+      "whyCorrect": "example.com is the name of the website.",
+      "whyWrong": {
+        "0": "https:// shows that the page is sent in a secret form.",
+        "2": "/help is the page on the website."
+      },
+      "hint": "Look at the table on the second Concept part of this lesson."
+    }
+  ],
+  "extra": {
+    "title": "Where servers are",
+    "themed": false,
+    "body": "Many servers are kept in large buildings called data centres.\n\nA data centre can hold thousands of servers, with power and cooling for all of them."
+  },
+  "finished": {
+    "learned": [
+      "The internet connects networks all over the world.",
+      "A server stores websites and sends them to other computers.",
+      "A URL is the address of one web page."
+    ]
+  }
+}

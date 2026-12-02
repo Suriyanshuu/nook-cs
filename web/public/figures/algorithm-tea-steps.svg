@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 354">
+  <title>An algorithm for tea is a list of exact steps</title>
+  <rect class="dg-on" x="100" y="4" width="140" height="36" rx="18"/>
+  <text class="dg-text-on" x="170" y="28" text-anchor="middle" font-weight="700">Start</text>
+  <path class="dg-line" d="M170 40 V48"/><path class="dg-arrow" d="M163 46 H177 L170 58 Z"/>
+  <rect class="dg-box" x="20" y="58" width="300" height="36" rx="6"/>
+  <text class="dg-text" x="170" y="82" text-anchor="middle">1 Put 1 tea bag in a cup</text>
+  <path class="dg-line" d="M170 94 V102"/><path class="dg-arrow" d="M163 100 H177 L170 112 Z"/>
+  <rect class="dg-box" x="20" y="112" width="300" height="56" rx="6"/>
+  <text class="dg-text" x="170" y="136" text-anchor="middle">2 Pour 250 millilitres of hot</text>
+  <text class="dg-text" x="170" y="156" text-anchor="middle">water into the cup</text>
+  <path class="dg-line" d="M170 168 V176"/><path class="dg-arrow" d="M163 174 H177 L170 186 Z"/>
+  <rect class="dg-box" x="20" y="186" width="300" height="36" rx="6"/>
+  <text class="dg-text" x="170" y="210" text-anchor="middle">3 Wait 3 minutes</text>
+  <path class="dg-line" d="M170 222 V230"/><path class="dg-arrow" d="M163 228 H177 L170 240 Z"/>
+  <rect class="dg-box" x="20" y="240" width="300" height="56" rx="6"/>
+  <text class="dg-text" x="170" y="264" text-anchor="middle">4 Take the tea bag out</text>
+  <text class="dg-text" x="170" y="284" text-anchor="middle">of the cup</text>
+  <path class="dg-line" d="M170 296 V304"/><path class="dg-arrow" d="M163 302 H177 L170 314 Z"/>
+  <rect class="dg-on" x="100" y="314" width="140" height="36" rx="18"/>
+  <text class="dg-text-on" x="170" y="338" text-anchor="middle" font-weight="700">End</text>
+</svg>

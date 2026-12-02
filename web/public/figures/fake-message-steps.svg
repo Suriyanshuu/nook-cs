@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 348 478">
+  <title>Flow chart of what to do with a fake message</title>
+  <rect class="dg-on" x="99" y="4" width="150" height="36" rx="18"/>
+  <text class="dg-text-on" x="174" y="28" text-anchor="middle" font-weight="700">Start</text>
+  <path class="dg-line" d="M174 40 V48"/><path class="dg-arrow" d="M167 46 H181 L174 58 Z"/>
+  <rect class="dg-box" x="4" y="58" width="340" height="40" rx="6"/>
+  <text class="dg-text" x="174" y="84" text-anchor="middle">Do not click. Do not reply.</text>
+  <path class="dg-line" d="M174 98 V106"/><path class="dg-arrow" d="M167 104 H181 L174 116 Z"/>
+  <rect class="dg-box" x="4" y="116" width="340" height="40" rx="6"/>
+  <text class="dg-text" x="174" y="142" text-anchor="middle">Never share an OTP</text>
+  <path class="dg-line" d="M174 156 V164"/><path class="dg-arrow" d="M167 162 H181 L174 174 Z"/>
+  <path class="dg-box" d="M174 174 L294 219 L174 264 L54 219 Z"/>
+  <text class="dg-text" x="174" y="225" text-anchor="middle">Want to check it?</text>
+  <path class="dg-line" d="M294 219 H320 V370"/><path class="dg-arrow" d="M313 368 H327 L320 380 Z"/>
+  <text class="dg-text" x="304" y="209" text-anchor="middle" font-weight="700">No</text>
+  <path class="dg-line" d="M174 264 V272"/><path class="dg-arrow" d="M167 270 H181 L174 282 Z"/>
+  <text class="dg-text" x="186" y="279" font-weight="700">Yes</text>
+  <rect class="dg-box" x="4" y="282" width="296" height="80" rx="6"/>
+  <text class="dg-text" x="16" y="308">Open the real website,</text>
+  <text class="dg-text" x="16" y="332">or call the number on the</text>
+  <text class="dg-text" x="16" y="356">back of your bank card</text>
+  <path class="dg-line" d="M152 362 V370"/><path class="dg-arrow" d="M145 368 H159 L152 380 Z"/>
+  <rect class="dg-box" x="4" y="380" width="340" height="40" rx="6"/>
+  <text class="dg-text" x="174" y="406" text-anchor="middle">Delete the message, or report it</text>
+  <path class="dg-line" d="M174 420 V428"/><path class="dg-arrow" d="M167 426 H181 L174 438 Z"/>
+  <rect class="dg-on" x="99" y="438" width="150" height="36" rx="18"/>
+  <text class="dg-text-on" x="174" y="462" text-anchor="middle" font-weight="700">End</text>
+</svg>

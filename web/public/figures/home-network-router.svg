@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 348 192">
+  <title>Four devices connected to a router, and the router connected to the internet</title>
+  <line class="dg-line" x1="134" y1="22" x2="214" y2="74"/>
+  <line class="dg-line" x1="134" y1="66" x2="214" y2="82"/>
+  <line class="dg-line" x1="134" y1="110" x2="214" y2="90"/>
+  <line class="dg-line" x1="134" y1="154" x2="214" y2="98"/>
+  <rect class="dg-box" x="4" y="4" width="130" height="36" rx="6"/>
+  <text class="dg-text" x="69" y="29" text-anchor="middle">Laptop</text>
+  <rect class="dg-box" x="4" y="48" width="130" height="36" rx="6"/>
+  <text class="dg-text" x="69" y="73" text-anchor="middle">Phone</text>
+  <rect class="dg-box" x="4" y="92" width="130" height="36" rx="6"/>
+  <text class="dg-text" x="69" y="117" text-anchor="middle">Printer</text>
+  <rect class="dg-box" x="4" y="136" width="130" height="36" rx="6"/>
+  <text class="dg-text" x="69" y="161" text-anchor="middle">Television</text>
+  <rect class="dg-on" x="214" y="62" width="130" height="46" rx="6"/>
+  <text class="dg-text-on" x="279" y="91" text-anchor="middle" font-weight="700">Router</text>
+  <line class="dg-line" x1="279" y1="108" x2="279" y2="129"/><polygon class="dg-arrow" points="272,127 286,127 279,138"/>
+  <rect class="dg-box-accent" x="214" y="138" width="130" height="46" rx="6"/>
+  <text class="dg-text" x="279" y="167" text-anchor="middle" font-weight="700">Internet</text>
+</svg>

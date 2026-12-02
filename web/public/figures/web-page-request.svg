@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 348 206">
+  <title>A browser sends a request to a server and the server sends the page back as packets</title>
+  <rect class="dg-box" x="4" y="4" width="340" height="40" rx="6"/>
+  <text class="dg-text" x="174" y="30" text-anchor="middle" font-weight="700">Browser</text>
+  <line class="dg-line" x1="30" y1="44" x2="30" y2="146"/><polygon class="dg-arrow" points="23,144 37,144 30,157"/>
+  <text class="dg-text" x="44" y="72" font-weight="700">1 Request</text>
+  <text class="dg-text" x="44" y="116">through the router</text>
+  <text class="dg-text" x="44" y="138">and the internet</text>
+  <line class="dg-line" x1="318" y1="158" x2="318" y2="56"/><polygon class="dg-arrow" points="311,58 325,58 318,45"/>
+  <text class="dg-text" x="304" y="72" text-anchor="end" font-weight="700">2 The page</text>
+  <text class="dg-text" x="304" y="94" text-anchor="end">in packets</text>
+  <rect class="dg-on" x="4" y="158" width="340" height="40" rx="6"/>
+  <text class="dg-text-on" x="174" y="184" text-anchor="middle" font-weight="700">Server of example.com</text>
+</svg>

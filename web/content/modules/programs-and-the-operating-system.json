@@ -1,0 +1,25 @@
+{
+  "id": "programs-and-the-operating-system",
+  "number": 4,
+  "title": "Programs and the operating system",
+  "description": "Learn the difference between hardware and software, what an operating system does, and how a program is installed.",
+  "buildsOn": [
+    "what-a-computer-does"
+  ],
+  "icon": [
+    "11111",
+    "10101",
+    "11111",
+    "10001",
+    "11111"
+  ],
+  "timeRangeMinutes": [
+    24,
+    36
+  ],
+  "lessons": [
+    "pos-01",
+    "pos-02",
+    "pos-03"
+  ]
+}

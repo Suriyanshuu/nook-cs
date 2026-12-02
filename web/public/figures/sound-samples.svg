@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 224">
+  <title>A sound wave measured at seven moments, each stored as a number</title>
+  <text class="dg-text" x="4" y="22" font-weight="700">Loudness of the sound</text>
+  <path class="dg-line" d="M10 164 H334"/>
+  <polyline fill="none" stroke="var(--accent)" stroke-width="3" points="30,125 78,73 126,47 174,99 222,151 270,112 318,86"/>
+  <g fill="var(--accent)" stroke="var(--accent)" stroke-width="2">
+    <circle cx="30" cy="125" r="6"/><circle cx="78" cy="73" r="6"/><circle cx="126" cy="47" r="6"/><circle cx="174" cy="99" r="6"/><circle cx="222" cy="151" r="6"/><circle cx="270" cy="112" r="6"/><circle cx="318" cy="86" r="6"/>
+  </g>
+  <g class="dg-text" text-anchor="middle" font-weight="700">
+    <text x="30" y="188">3</text><text x="78" y="188">7</text><text x="126" y="188">9</text><text x="174" y="188">5</text><text x="222" y="188">1</text><text x="270" y="188">4</text><text x="318" y="188">6</text>
+  </g>
+  <text class="dg-text" x="170" y="218" text-anchor="middle">Each dot is one sample.</text>
+</svg>

@@ -1,0 +1,191 @@
+{
+  "id": "pos-01",
+  "moduleId": "programs-and-the-operating-system",
+  "number": 1,
+  "title": "Hardware and software",
+  "timeRangeMinutes": [
+    8,
+    12
+  ],
+  "objectives": [
+    "You will be able to say what hardware is.",
+    "You will be able to say what software is.",
+    "You will be able to sort examples into hardware and software."
+  ],
+  "recap": [
+    {
+      "stem": "What is a program?",
+      "options": [
+        "A list of instructions",
+        "A type of screen",
+        "A type of keyboard"
+      ],
+      "correctIndex": 0,
+      "whyCorrect": "A program is a list of instructions that the computer follows in order.",
+      "whyWrong": {
+        "1": "A screen is an output device. A program is a list of instructions.",
+        "2": "A keyboard is an input device. A program is a list of instructions."
+      },
+      "hint": "Module 1 explains this word."
+    }
+  ],
+  "terms": [
+    {
+      "term": "hardware",
+      "everyday": "Tools and metal objects sold in a hardware shop, for example nails and hammers.",
+      "cs": "The parts of a computer that you can touch, for example the screen, the keyboard and the parts inside."
+    },
+    {
+      "term": "software",
+      "cs": "All the programs on a computer. You cannot touch software, because it is information in storage."
+    }
+  ],
+  "concept": [
+    {
+      "heading": "Hardware",
+      "text": [
+        "Hardware is every part of a computer that you can touch.",
+        "The screen, the keyboard and the mouse are hardware.",
+        "The parts inside the computer, for example memory and storage, are also hardware."
+      ],
+      "figure": {
+        "src": "figures/hardware-parts.svg",
+        "alt": "Hardware is every part you can touch. Outside the computer: the screen, the keyboard and the mouse. Inside the computer: memory and storage.",
+        "caption": "Hardware is the parts that you can touch, outside and inside the computer."
+      }
+    },
+    {
+      "heading": "Software",
+      "text": [
+        "Software is all the programs on a computer.",
+        "A program is information in storage, so you cannot touch it.",
+        "A web browser, a calculator and a game are software.",
+        "Hardware needs software to do a job, and software needs hardware to run."
+      ],
+      "table": {
+        "caption": "Examples of hardware and software",
+        "head": [
+          "Example",
+          "Hardware or software"
+        ],
+        "rows": [
+          [
+            "Keyboard",
+            "Hardware"
+          ],
+          [
+            "Calculator program",
+            "Software"
+          ],
+          [
+            "Screen",
+            "Hardware"
+          ],
+          [
+            "Game",
+            "Software"
+          ],
+          [
+            "Memory",
+            "Hardware"
+          ]
+        ]
+      }
+    }
+  ],
+  "workedExample": [
+    {
+      "label": "The example",
+      "text": "Sort this example: a music player program."
+    },
+    {
+      "label": "Ask the question",
+      "text": "Can you touch it? A program is information in storage, so you cannot touch it."
+    },
+    {
+      "label": "The answer",
+      "text": "A music player program is software."
+    },
+    {
+      "label": "A second example",
+      "text": "Sort this example: a speaker. You can touch a speaker, so it is hardware.",
+      "figure": {
+        "src": "figures/touch-it-decision.svg",
+        "alt": "A flow chart: can you touch it? Yes means hardware, for example a speaker. No means software, for example a music player.",
+        "caption": "Ask \"Can you touch it?\" to sort an example into hardware or software."
+      }
+    }
+  ],
+  "yourTurn": {
+    "instructions": "Follow these steps in order.",
+    "steps": [
+      "Read the example: a printer.",
+      "Ask the question: can you touch it?",
+      "Type hardware or software in the box. Then press Check my answer."
+    ],
+    "answers": [
+      "hardware"
+    ],
+    "successCriterion": "Your answer says if a printer is a part that you can touch.",
+    "hints": [
+      "A printer is an output device.",
+      "You can touch a printer."
+    ],
+    "solution": "hardware. You can touch a printer, so it is hardware."
+  },
+  "check": [
+    {
+      "stem": "Which of these is software?",
+      "options": [
+        "A mouse",
+        "A calculator program",
+        "A screen"
+      ],
+      "correctIndex": 1,
+      "whyCorrect": "A calculator program is information in storage. You cannot touch it, so it is software.",
+      "whyWrong": {
+        "0": "You can touch a mouse, so it is hardware.",
+        "2": "You can touch a screen, so it is hardware."
+      },
+      "hint": "Software is the programs on a computer."
+    },
+    {
+      "stem": "Which of these is hardware?",
+      "options": [
+        "A game",
+        "A web browser",
+        "A keyboard"
+      ],
+      "correctIndex": 2,
+      "whyCorrect": "You can touch a keyboard, so it is hardware.",
+      "whyWrong": {
+        "0": "A game is a program, so it is software.",
+        "1": "A web browser is a program, so it is software."
+      },
+      "hint": "Hardware is every part that you can touch."
+    },
+    {
+      "stem": "Why can you not touch software?",
+      "options": [
+        "It is information in storage",
+        "It is too small",
+        "It is inside the screen"
+      ],
+      "correctIndex": 0,
+      "whyCorrect": "Software is programs, and programs are information in storage.",
+      "whyWrong": {
+        "1": "Size is not the reason. Software is information, not a part.",
+        "2": "Software is kept in storage, not inside the screen."
+      },
+      "hint": "Look at the second Concept part of this lesson."
+    }
+  ],
+  "finished": {
+    "learned": [
+      "Hardware is every part of a computer that you can touch.",
+      "Software is all the programs on a computer.",
+      "Hardware needs software to do a job, and software needs hardware to run."
+    ],
+    "nextLessonId": "pos-02"
+  }
+}

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 226">
+  <title>One byte is 8 bits and holds 256 patterns</title>
+  <text class="dg-text" x="4" y="22" font-weight="700">One byte: 01000001</text>
+  <rect class="dg-box" x="4" y="30" width="38" height="44" rx="6"/>
+  <text class="dg-text" x="23" y="58" text-anchor="middle" font-weight="700">0</text>
+  <rect class="dg-on" x="46" y="30" width="38" height="44" rx="6"/>
+  <text class="dg-text-on" x="65" y="58" text-anchor="middle" font-weight="700">1</text>
+  <rect class="dg-box" x="88" y="30" width="38" height="44" rx="6"/>
+  <text class="dg-text" x="107" y="58" text-anchor="middle" font-weight="700">0</text>
+  <rect class="dg-box" x="130" y="30" width="38" height="44" rx="6"/>
+  <text class="dg-text" x="149" y="58" text-anchor="middle" font-weight="700">0</text>
+  <rect class="dg-box" x="172" y="30" width="38" height="44" rx="6"/>
+  <text class="dg-text" x="191" y="58" text-anchor="middle" font-weight="700">0</text>
+  <rect class="dg-box" x="214" y="30" width="38" height="44" rx="6"/>
+  <text class="dg-text" x="233" y="58" text-anchor="middle" font-weight="700">0</text>
+  <rect class="dg-box" x="256" y="30" width="38" height="44" rx="6"/>
+  <text class="dg-text" x="275" y="58" text-anchor="middle" font-weight="700">0</text>
+  <rect class="dg-on" x="298" y="30" width="38" height="44" rx="6"/>
+  <text class="dg-text-on" x="317" y="58" text-anchor="middle" font-weight="700">1</text>
+  <path class="dg-line" d="M4 82 V92 H336 V82"/>
+  <text class="dg-text" x="170" y="120" text-anchor="middle" font-weight="700">8 bits = 1 byte</text>
+  <text class="dg-text" x="4" y="158">256 patterns, from 0 to 255:</text>
+  <text fill="var(--text)" font-size="18" x="4" y="190" font-family="var(--font-code)">0 = 00000000</text>
+  <text fill="var(--text)" font-size="18" x="4" y="218" font-family="var(--font-code)">255 = 11111111</text>
+</svg>

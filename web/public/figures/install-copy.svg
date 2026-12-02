@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 240">
+  <title>Installing a program copies it into storage</title>
+  <rect class="dg-box" x="20" y="4" width="300" height="44" rx="6"/>
+  <text class="dg-text" x="170" y="32" text-anchor="middle">Store of your operating system</text>
+  <path class="dg-line" d="M170 48 V86"/><path class="dg-arrow" d="M162 84 H178 L170 96 Z"/>
+  <text class="dg-text" x="186" y="78" font-weight="700">1 Install: copy</text>
+  <rect class="dg-on" x="20" y="98" width="300" height="44" rx="6"/>
+  <text class="dg-text-on" x="170" y="126" text-anchor="middle" font-weight="700">Program in storage</text>
+  <path class="dg-line" d="M170 142 V180"/><path class="dg-arrow" d="M162 178 H178 L170 190 Z"/>
+  <text class="dg-text" x="186" y="172" font-weight="700">2 Run</text>
+  <rect class="dg-box" x="20" y="192" width="300" height="44" rx="6"/>
+  <text class="dg-text" x="170" y="220" text-anchor="middle">Program is running</text>
+</svg>
